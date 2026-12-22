@@ -1,0 +1,6 @@
+# Cold boot, no save: save-data notice, title, main menu, "from the start", then the hero's name entry.
+1300 -
+6 start
+300 -
+6 a
+400 -
