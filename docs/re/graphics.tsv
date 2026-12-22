@@ -1,0 +1,470 @@
+state	file	cells	size	japanese	english	notes
+todo	bg/eisuu_large	-	256x256	大文字	ABC (upper case)	name-entry keyboard key, bottom row; rest of sheet is A-Z, 0-9, Roman numerals I-X, symbols
+todo	bg/eisuu_large	-	256x256	小文字	abc (lower case)	name-entry keyboard key, bottom row
+todo	bg/eisuu_large	-	256x256	空白	Space	name-entry keyboard key, bottom right
+todo	bg/eisuu_small	-	256x256	大文字	ABC (upper case)	name-entry keyboard key, bottom row; rest of sheet is a-z, 0-9, Roman numerals I-X, symbols
+todo	bg/eisuu_small	-	256x256	小文字	abc (lower case)	name-entry keyboard key, bottom row
+todo	bg/eisuu_small	-	256x256	空白	Space	name-entry keyboard key, bottom right
+todo	bg/hiragana	-	256x256	あいうえおまみむめも゛ / かきくけこやゆよ゜ / さしすせそらりるれろー / たちつてとわをん～ / なにぬねのぁぃぅぇぉ / はひふへほっゃゅょ	(hiragana keyboard)	glyph set: full name-entry page, 6 rows
+todo	bg/hiragana	-	256x256	空白	Space	name-entry keyboard key, bottom right
+todo	bg/katakana	-	256x256	アイウエオマミムメモ゛ / カキクケコヤユヨ゜ / サシスセソラリルレロー / タチツテトワヲン～ / ナニヌネノァィゥェォ / ハヒフヘホッャュョ	(katakana keyboard)	glyph set: full name-entry page, 6 rows
+todo	bg/katakana	-	256x256	空白	Space	name-entry keyboard key, bottom right
+todo	bg/LogoTitle	-	256x256	タクティクスレイヤー	Tactics Layer	stylised title logo: small reading above the big English TACTICSLAYER
+todo	bg/LogoTitle	-	256x256	リティナガード戦記	Ritina Guard Senki	stylised title logo: subtitle on pink ribbon, touches the sword blade at its right end
+keep	bg/LogoD3P	-	256x256	-	D3 PUBLISHER	English only: company logo
+keep	bg/LogoNinja	-	256x256	-	NINJA STUDIO	English only: company logo
+keep	bg/BG_Hs_D_01	-	256x256	-	h	English only: single h at top right (probably hours)
+keep	bg/BG_Hs_D_02	-	256x256	-	Result Bonus	English only: header plate
+keep	bg/BG_Hs_D_07	-	256x256	-	complete	English only: plate at right
+keep	bg/Name_Plate	-	256x256	-	Lv. / HP:	English only: name plates
+keep	calendar/effect_nextday	1-17	88x120	-	Sunday	English only: calendar page; cells 2-16 render as scrambled tiles and 17 as a fragment, no Japanese visible
+todo	common/Common_Battle	176-177	40x40	ハイ	Yes	square stitched button, large diagonal lettering; 176 greyed, 177 bright; second character drawn small
+todo	common/Common_Battle	178-179	40x40	イイエ	No	square stitched button, large diagonal lettering; 178 greyed, 179 bright
+todo	common/Common_Battle	180-181	40x40	決定	OK	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Battle	182-183	40x40	戦闘開始	Start Battle	square stitched button, 2x2 kanji; bright / greyed pair
+todo	common/Common_Battle	194-195	68x16	オプション	Options	menu label: on orange bar (selected) / plain
+todo	common/Common_Battle	196-197	70x16	勝敗条件	Objectives	menu label: on orange bar (selected) / plain; literally win/loss conditions
+todo	common/Common_Battle	198-199	70x16	中断セーブ	Suspend	menu label: on orange bar (selected) / plain; suspend save
+todo	common/Common_Battle	200-201	70x16	タイトルへ	To Title	menu label: on orange bar (selected) / plain
+todo	common/Common_Battle	211-212	56x16	L・Rスキップ	L/R Skip	bright / greyed pair; decorative down-arrow icon at left is not lettering
+todo	common/Common_Battle	213-214	64x32	B：戻る	B: Back	wooden button; bright / greyed pair
+todo	common/Common_Battle	215-216	56x24	B：キャンセル	B: Cancel	wooden button; bright / greyed pair
+todo	common/Common_Battle	217-218	56x24	B：取り消し	B: Undo	wooden button; bright / greyed pair
+todo	common/Common_Battle	219-220	56x24	B：フリー	B: Free	wooden button; bright / greyed pair; probably free cursor
+todo	common/Common_Battle	221-222	56x24	Y：ヘルプ	Y: Help	wooden button; bright / greyed pair
+todo	common/Common_Battle	223-224	56x24	Y：範囲情報	Y: Range	wooden button; bright / greyed pair; range info, small dense kanji
+todo	common/Common_Battle	225-226	56x24	X：メニュー	X: Menu	wooden button; bright / greyed pair
+todo	common/Common_Battle	227-228	56x24	X：編成	X: Party	wooden button; bright / greyed pair; formation
+todo	common/Common_Battle	296-303,306-308	256x80	勝利条件	Victory	victory conditions; top banner, scroll-opening animation; 294-295,304-305 are partial frames without text
+todo	common/Common_Battle	311-318,321-323	256x80	敗北条件	Defeat	defeat conditions; bottom banner, scroll-opening animation; 309-310,319-320 are partial frames without text
+keep	common/Common_Battle	1-160,204-209,250-253,255-258,324-325	16x16	-	digits, A-Z, h, EXP, S/M/L, stat names (HP MP STR ... HEL), L/R arrows, Lv: HP: MP:, pt %, GO!, CANCEL	English only: summary (sizes vary)
+todo	common/Common_Contest	179-180	40x40	ハイ	Yes	square stitched button, large diagonal lettering; 179 greyed, 180 bright
+todo	common/Common_Contest	181-182	40x40	イイエ	No	square stitched button, large diagonal lettering; 181 greyed, 182 bright
+todo	common/Common_Contest	214-215	56x16	L・Rスキップ	L/R Skip	bright / greyed pair; decorative down-arrow icon at left is not lettering
+todo	common/Common_Contest	216-217	64x32	B：戻る	B: Back	wooden button; bright / greyed pair
+todo	common/Common_Contest	239	128x128	優勝商品	1st Prize	one picture with 3 captions: top header
+todo	common/Common_Contest	239	128x128	参加賞	Entry Prize	one picture with 3 captions: middle header; participation prize
+todo	common/Common_Contest	239	128x128	参加費	Entry Fee	one picture with 3 captions: bottom header
+todo	common/Common_Contest	239	128x128	円	yen	tiny currency unit in the entry-fee value box
+todo	common/Common_Contest	240-241	64x32	参加	Enter	bright / greyed pair
+todo	common/Common_Contest	249-250	40x40	出場	Go On	square stitched button, large diagonal lettering; bright / greyed pair; go on stage / compete
+todo	common/Common_Contest	251-252	40x40	準備	Prepare	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Contest	265-266	64x32	A：投げキッス	A: Blow Kiss	wooden button; bright / greyed pair
+todo	common/Common_Contest	267-268	64x32	B：宙返り	B: Flip	wooden button; bright / greyed pair; somersault
+todo	common/Common_Contest	269-270	64x32	X：スマイル	X: Smile	wooden button; bright / greyed pair
+todo	common/Common_Contest	271-272	64x32	Y：ダンス	Y: Dance	wooden button; bright / greyed pair
+todo	common/Common_Contest	282-283	40x40	戦闘開始	Start Battle	square stitched button, 2x2 kanji; bright / greyed pair
+keep	common/Common_Contest	1-157,209-212,254-258	8x8	-	A-Z, digits, symbols, L/R arrows, NO / NAME	English only: summary (sizes vary; some cell numbers absent from index)
+todo	common/Common_Hensei	191-192	40x40	ハイ	Yes	square stitched button, large diagonal lettering; 191 greyed, 192 bright
+todo	common/Common_Hensei	193-194	40x40	イイエ	No	square stitched button, large diagonal lettering; 193 greyed, 194 bright
+todo	common/Common_Hensei	208-209	68x16	着せ替え	Outfit	menu label: on orange bar (selected) / plain; change clothes
+todo	common/Common_Hensei	210-211	68x16	所持品	Items	menu label: on orange bar (selected) / plain
+todo	common/Common_Hensei	212-213	68x16	並び替え	Sort	menu label: on orange bar (selected) / plain
+todo	common/Common_Hensei	214-215	68x16	チーム名変更	Team Name	menu label: on orange bar (selected) / plain; rename team, condensed lettering
+todo	common/Common_Hensei	216-217	68x16	お別れ	Dismiss	menu label: on orange bar (selected) / plain; say goodbye to a unit
+todo	common/Common_Hensei	218-219	68x16	ユニット番号	Unit No.	menu label: on orange bar (selected) / plain
+todo	common/Common_Hensei	222-223	68x16	手動並び替え	Manual Sort	menu label: on orange bar (selected) / plain; condensed lettering
+todo	common/Common_Hensei	228-229	68x16	かな	Hiragana	menu label: on orange bar (selected) / plain; name-entry page
+todo	common/Common_Hensei	230-231	68x16	カナ	Katakana	menu label: on orange bar (selected) / plain; name-entry page
+todo	common/Common_Hensei	232-233	68x16	英数	ABC/123	menu label: on orange bar (selected) / plain; name-entry page
+todo	common/Common_Hensei	234-235	68x16	削除	Delete	menu label: on orange bar (selected) / plain
+todo	common/Common_Hensei	236-237	68x16	決定	OK	menu label: on orange bar (selected) / plain
+todo	common/Common_Hensei	253-254	64x32	B：戻る	B: Back	wooden button; bright / greyed pair
+todo	common/Common_Hensei	257-258	56x24	B：取り消し	B: Undo	wooden button; bright / greyed pair
+todo	common/Common_Hensei	259-260	64x32	Y：ヘルプ	Y: Help	wooden button; bright / greyed pair
+todo	common/Common_Hensei	261-262	64x32	X：メニュー	X: Menu	wooden button; bright / greyed pair
+todo	common/Common_Hensei	265-266	64x32	X：ソート	X: Sort	wooden button; bright / greyed pair
+todo	common/Common_Hensei	267-268	64x32	X：ステータス	X: Status	wooden button; bright / greyed pair
+todo	common/Common_Hensei	555-557	72x32	忘れる	Forget	scroll plate with red ? icon; 556-557 have a red selection frame (557 is 72x33)
+keep	common/Common_Hensei	1-163,220-221,224-227,249-252,412,496-499,506-510,535-538	8x8	-	A-Z, digits, h, LEVEL, HP, MP, L/R arrows, MASTER, /15, NO / NAME, SKILL_LIST, /5 /10 /15	English only: summary (sizes vary; some cell numbers absent from index)
+todo	common/Common_Shop	138-139	40x40	ハイ	Yes	square stitched button, large diagonal lettering; 138 greyed, 139 bright
+todo	common/Common_Shop	140-141	40x40	イイエ	No	square stitched button, large diagonal lettering; 140 greyed, 141 bright
+todo	common/Common_Shop	142-143	40x40	購入	Buy	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Shop	144-145	40x40	売却	Sell	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Shop	146-147	40x40	決定	OK	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Shop	157-158	64x32	B：戻る	B: Back	wooden button; bright / greyed pair
+todo	common/Common_Shop	159-160	56x24	B：キャンセル	B: Cancel	wooden button; bright / greyed pair
+todo	common/Common_Shop	161-162	56x24	B：取り消し	B: Undo	wooden button; bright / greyed pair
+todo	common/Common_Shop	163-164	64x32	Y：ヘルプ	Y: Help	wooden button; bright / greyed pair
+todo	common/Common_Shop	165-166	64x32	X：ステータス	X: Status	wooden button; bright / greyed pair
+todo	common/Common_Shop	194	96x32	個数変更	Quantity	header plate; change quantity
+todo	common/Common_Shop	195-196	96x64	合計金額	Total	header plate over value box; 195 also has an empty quantity box, 196 is 88x40
+todo	common/Common_Shop	195-196	96x64	円	yen	tiny currency unit in the value box; 196 is 88x40
+todo	common/Common_Shop	197-198	64x32	購入	Buy	small button; bright / greyed pair
+todo	common/Common_Shop	199-200	64x32	売却	Sell	small button; bright / greyed pair
+todo	common/Common_Shop	201-202	8x8	円	yen	single tiny glyph; bright / greyed pair
+keep	common/Common_Shop	1-118,152-155,208-212,214-239	8x8	-	A-Z, digits, symbols, L/R arrows, TOUCH!, NEW, HEAD_PARTS, BODY_PARTS, WAIST_PARTS, LEG_PARTS, FOOT_PARTS, WEPON_LIST, ITEM_LIST, CLOTH_LIST, STAGE_LIST	English only: summary (sizes vary; some cell numbers absent from index); 236 is misspelled WEPON in the original
+todo	common/Common_Title	187-188	40x40	ハイ	Yes	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Title	189-190	40x40	イイエ	No	square stitched button, large diagonal lettering; bright / greyed pair
+todo	common/Common_Title	197-198	56x24	B：戻る	B: Back	wooden button; bright / greyed pair
+todo	common/Common_Title	199-200	56x24	B：キャンセル	B: Cancel	wooden button; bright / greyed pair
+todo	common/Common_Title	201-202	56x24	B：取り消し	B: Undo	wooden button; bright / greyed pair
+todo	common/Common_Title	203-204	56x24	Y：ヘルプ	Y: Help	wooden button; bright / greyed pair
+todo	common/Common_Title	244-250	128x22	はじめから	New Game	title menu strip with red pins; 244-249 animation frames (height varies), 250 greyed lettering only (96x16)
+todo	common/Common_Title	251-257	128x22	つづきから	Continue	title menu strip with red pins; 251-256 animation frames (height varies), 257 greyed lettering only (96x16)
+todo	common/Common_Title	258-264	128x22	途中から	Resume	title menu strip with red pins; 258-263 animation frames (height varies), 264 greyed lettering only (96x16); resume suspended game
+todo	common/Common_Title	265-271	128x22	プレイデータ	Play Data	title menu strip with red pins; 265-270 animation frames (height varies), 271 greyed lettering only (96x16)
+todo	common/Common_Title	272-278	152x22	バトル	Battle	title menu strip with red pins; 272-277 animation frames (height varies), 278 greyed lettering only (128x17); every frame also holds a small black-and-white icon at right
+todo	common/Common_Title	279-285	128x22	オプション	Options	title menu strip with red pins; 279-284 animation frames (height varies), 285 greyed lettering only (96x16)
+keep	common/Common_Title	1-158,192-195,209-243,291-294	8x8	-	A-Z, digits, h, EXP, S/M/L, stat names (HP MP STR ... HEL), L/R arrows, PRESS START BUTTON (209-243 animation), Data Save, Data Load, No / Name, Play Data	English only: summary (sizes vary; some cell numbers absent from index)
+todo	common/Common_Title	297	190x170	総プレイ時間	Total Play Time	row label in one Battle Data picture that also has No, h, m, %
+todo	common/Common_Title	297	190x170	対戦数	Battles	row label in one Battle Data picture that also has No, h, m, %
+todo	common/Common_Title	297	190x170	総勝利数	Total Wins	row label in one Battle Data picture that also has No, h, m, %
+todo	common/Common_Title	297	190x170	総敗北数	Total Losses	row label in one Battle Data picture that also has No, h, m, %
+todo	common/Common_Title	297	190x170	最大連勝数	Best Win Streak	row label in one Battle Data picture that also has No, h, m, %
+todo	common/Common_Title	297	190x170	総勝率	Win Rate	row label in one Battle Data picture that also has No, h, m, %
+todo	common/Common_Title	297	190x170	回	times (or drop)	counter unit, drawn 4 times in the Battle Data picture
+todo	common/Common_Title	308	40x16	小学生	Grade Schooler	job/class name label, dark lettering
+todo	common/Common_Title	309	40x16	中学生	Middle Schooler	job/class name label, dark lettering
+todo	common/Common_Title	310	40x16	高校生	High Schooler	job/class name label, dark lettering
+todo	common/Common_Title	311	40x16	大学生	College Student	job/class name label, dark lettering
+todo	common/Common_Title	312	40x16	写真部	Photo Club	job/class name label, dark lettering
+todo	common/Common_Title	313	40x16	美術部	Art Club	job/class name label, dark lettering
+todo	common/Common_Title	314	40x16	お嬢様	Rich Girl	job/class name label, dark lettering
+todo	common/Common_Title	315	32x16	巫女	Shrine Maiden	job/class name label, dark lettering
+todo	common/Common_Title	316	48x16	アイドル	Idol	job/class name label, dark lettering
+todo	common/Common_Title	317	32x16	教師	Teacher	job/class name label, dark lettering
+todo	common/Common_Title	318	40x16	看護婦	Nurse	job/class name label, dark lettering
+todo	common/Common_Title	319	40x16	警察官	Police Officer	job/class name label, dark lettering
+todo	common/Common_Title	320	32x16	司書	Librarian	job/class name label, dark lettering
+keep	common/Common_Title	321	32x16	ＯＬ	Office Lady	job/class name label, dark lettering
+todo	common/Common_Title	322	40x16	パート	Part-Timer	job/class name label, dark lettering
+todo	common/Common_Title	323	32x16	女医	Doctor (female)	job/class name label, dark lettering
+todo	common/Common_Title	324	32x16	主婦	Housewife	job/class name label, dark lettering
+todo	common/Common_Title	325	40x16	黒騎士	Black Knight	job/class name label, dark lettering
+todo	common/Common_Title	326	32x16	暴君	Tyrant	job/class name label, dark lettering
+todo	common/Common_Title	327	32x16	混沌	Chaos	job/class name label, dark lettering
+todo	common/Common_Title	328	32x16	修羅	Asura	job/class name label, dark lettering
+todo	common/Common_Title	329	32x16	暴食	Gluttony	job/class name label, dark lettering
+todo	common/Common_Title	330	32x16	疾風	Gale	job/class name label, dark lettering
+todo	common/Common_Title	331	32x16	謀略	Schemer	job/class name label, dark lettering
+todo	common/Common_Title	332	32x16	妖艶	Enchantress	job/class name label, dark lettering
+todo	common/Common_Title	334-335	40x40	決定	OK	normal + greyed; square button, characters set diagonally
+keep	common/Common_Title	295-307	193x118	(English/digits only)	Unit Data, Name, Job, No, Costume, Block, Battle Data, h, m, %, 0-9	summary row for the cells on sheet 011; cells below 295 are on earlier sheets
+todo	common/Common_Tutorial	3-5	120x24	カチューシャ	Headband	tutorial drag animation: item bar with icon and glove
+todo	common/Common_Tutorial	10-12	120x24	ノースリー	Sleeveless	tutorial drag animation: item bar with icon and glove
+todo	common/Common_Tutorial	17-19	120x24	パンプス	Pumps	tutorial drag animation: item bar with icon and glove
+todo	common/Common_Tutorial	27-29	120x24	ブルマ	Bloomers	tutorial drag animation: item bar with icon and glove
+todo	common/Common_Tutorial	34-36	120x24	布団たたき	Futon Beater	tutorial drag animation: item bar with icon and glove; letters partly hidden by the glove
+todo	common/Common_Tutorial	39-41	120x24	ナース	Nurse	tutorial drag animation: item bar with icon and glove
+todo	common/Common_Tutorial	46-48	120x27	エンジェルキュア	Angel Cure	tutorial drag animation: item bar with icon and glove; letters partly hidden by the glove
+todo	common/Common_Wireless	220-221	40x40	ハイ	Yes	greyed + normal; square button
+todo	common/Common_Wireless	222-223	40x40	イイエ	No	greyed + normal; square button
+todo	common/Common_Wireless	224-225	40x40	決定	OK	normal + greyed; square button
+todo	common/Common_Wireless	226-227	40x40	戦闘開始	Start Battle	normal + greyed; square button, 2x2 characters
+todo	common/Common_Wireless	264-265	56x24	B: 戻る	B: Back	button; normal + greyed
+todo	common/Common_Wireless	266-267	56x24	B: キャンセル	B: Cancel	button; normal + greyed
+todo	common/Common_Wireless	268-269	56x24	B: 取り消し	B: Undo	button; normal + greyed
+todo	common/Common_Wireless	272-273	56x24	Y: ヘルプ	Y: Help	button; normal + greyed
+todo	common/Common_Wireless	278-279	56x24	X: 編成	X: Formation	button; normal + greyed
+todo	common/Common_Wireless	382-383	8x8	円	yen	normal + greyed; 8x8 single-character glyph
+todo	common/Common_Wireless	388-389	64x32	B: 攻撃	B: Attack	button; normal + greyed
+todo	common/Common_Wireless	390-391	64x32	Y: 突撃	Y: Charge	button; normal + greyed
+todo	common/Common_Wireless	392-393	64x32	A: 反撃	A: Counter	button; normal + greyed
+keep	common/Common_Wireless	1-66, 71-74, 76-78, 80-188, 255-260, 394-408	16x16	(English/digits only)	digits, A-Z, punctuation, h, EXP, S/M/L, HP, MP, STR, VIT, INT, MEN, DEX, AGI, MOV, JMP, SEN, CUE, WIC, HEL, L, R, Player, Enemy, Turn	summary row
+todo	common/Common_World	138-139	40x40	ハイ	Yes	greyed + normal; square button
+todo	common/Common_World	140-141	40x40	イイエ	No	greyed + normal; square button
+todo	common/Common_World	142-143, 287-288	40x40	決定	OK	142-143 square button normal + greyed; 287 (68x16) selected bar, 288 (32x16) plain, for name entry
+todo	common/Common_World	161-162	68x16	セーブ	Save	selected bar + plain
+todo	common/Common_World	163-164	68x16	ロード	Load	selected bar + plain
+todo	common/Common_World	165-166	68x16	オプション	Options	selected bar + plain
+todo	common/Common_World	179-180	56x16	L・R スキップ	L/R: Skip	button; normal + greyed
+todo	common/Common_World	181-182	64x32	B: 戻る	B: Back	button; normal + greyed
+todo	common/Common_World	183-184	56x24	B: キャンセル	B: Cancel	button; normal + greyed
+todo	common/Common_World	185-186	56x24	B: 取り消し	B: Undo	button; normal + greyed
+todo	common/Common_World	187-188	64x32	Y: ヘルプ	Y: Help	button; normal + greyed
+todo	common/Common_World	189-190	56x24	X: メニュー	X: Menu	button; normal + greyed
+todo	common/Common_World	191-205	248x196	編成	Formation	button; 191-197 large frames with character, 198 button alone (56x24), 199-204 greyed with speech bubble, 205 greyed alone
+todo	common/Common_World	199-204	248x196	どうしようかな？	What should I do?	speech bubble in the same frames as the greyed 編成 button
+todo	common/Common_World	219-224, 258	112x28	会話	Talk	menu banner; animation frames, 258 greyed
+todo	common/Common_World	225-228, 260	112x32	買い物	Shop	menu banner; animation frames, 260 greyed
+todo	common/Common_World	229-239, 259	112x29	スカウト	Scout	menu banner; animation frames, 259 greyed
+todo	common/Common_World	240-242, 261	136x26	時事商品?	Topical Goods?	menu banner with DS wireless icon; animation frames, 261 greyed; first character cramped, read as 時
+todo	common/Common_World	243-245, 262	136x26	Wi-Fi通信設定	Wi-Fi Setup	menu banner with DS wireless icon; animation frames, 262 greyed; condensed lettering
+todo	common/Common_World	246-248, 263	112x35	コンテスト	Contest	menu banner; animation frames, 263 greyed
+todo	common/Common_World	249-257, 264	112x33	道場	Dojo	menu banner; animation frames, 264 greyed
+todo	common/Common_World	279-280	68x16	かな	Hiragana	name entry tab; selected bar + plain
+todo	common/Common_World	281-282	68x16	カナ	Katakana	name entry tab; selected bar + plain
+todo	common/Common_World	283-284	68x16	英数	ABC/123	name entry tab; selected bar + plain
+todo	common/Common_World	285-286	68x16	削除	Delete	name entry; selected bar + plain
+keep	common/Common_World	1-44, 46-115, 171-177, 289-301	8x8	(English/digits only)	A-Z, punctuation, digits, L, R, HOME, Data Save, Data Load, No, Name	summary row
+todo	common/Sub_Contest	170	40x16	小学生	Grade Schooler	job/class name label, white lettering
+todo	common/Sub_Contest	171	40x16	中学生	Middle Schooler	job/class name label, white lettering
+todo	common/Sub_Contest	172	40x16	高校生	High Schooler	job/class name label, white lettering
+todo	common/Sub_Contest	173	40x16	大学生	College Student	job/class name label, white lettering
+todo	common/Sub_Contest	174	40x16	写真部	Photo Club	job/class name label, white lettering
+todo	common/Sub_Contest	175	40x16	美術部	Art Club	job/class name label, white lettering
+todo	common/Sub_Contest	176	40x16	お嬢様	Rich Girl	job/class name label, white lettering
+todo	common/Sub_Contest	177	40x16	巫女	Shrine Maiden	job/class name label, white lettering
+todo	common/Sub_Contest	178	48x16	アイドル	Idol	job/class name label, white lettering
+todo	common/Sub_Contest	179	32x16	教師	Teacher	job/class name label, white lettering
+todo	common/Sub_Contest	180	40x16	看護婦	Nurse	job/class name label, white lettering
+todo	common/Sub_Contest	181	40x16	警察官	Police Officer	job/class name label, white lettering
+todo	common/Sub_Contest	182	32x16	司書	Librarian	job/class name label, white lettering
+keep	common/Sub_Contest	183	32x16	ＯＬ	Office Lady	job/class name label, white lettering
+todo	common/Sub_Contest	184	40x16	パート	Part-Timer	job/class name label, white lettering
+todo	common/Sub_Contest	185	32x16	女医	Doctor (female)	job/class name label, white lettering
+todo	common/Sub_Contest	186	32x16	主婦	Housewife	job/class name label, white lettering
+todo	common/Sub_Contest	199	80x16	円	yen	tiny glyph at the right end of the money panel
+todo	common/Sub_Contest	202	128x24	イベント会場	Event Hall	place-name plate
+keep	common/Sub_Contest	1-93, 204-205	8x16	(English/digits only)	S, M, L, digits, Pt	summary row
+todo	common/Subcommon	117, 152	40x16	小学生	Grade Schooler	job/class name label; white + dark versions
+todo	common/Subcommon	118, 153	40x16	中学生	Middle Schooler	job/class name label; white + dark versions
+todo	common/Subcommon	119, 154	40x16	高校生	High Schooler	job/class name label; white + dark versions
+todo	common/Subcommon	120, 155	40x16	大学生	College Student	job/class name label; white + dark versions
+todo	common/Subcommon	121, 156	40x16	写真部	Photo Club	job/class name label; white + dark versions
+todo	common/Subcommon	122, 157	40x16	美術部	Art Club	job/class name label; white + dark versions
+todo	common/Subcommon	123, 158	40x16	お嬢様	Rich Girl	job/class name label; white + dark versions
+todo	common/Subcommon	124, 159	32x16	巫女	Shrine Maiden	job/class name label; white + dark versions
+todo	common/Subcommon	125, 160	48x16	アイドル	Idol	job/class name label; white + dark versions
+todo	common/Subcommon	126, 161	32x16	教師	Teacher	job/class name label; white + dark versions
+todo	common/Subcommon	127, 162	40x16	看護婦	Nurse	job/class name label; white + dark versions
+todo	common/Subcommon	128, 163	40x16	警察官	Police Officer	job/class name label; white + dark versions
+todo	common/Subcommon	129, 164	32x16	司書	Librarian	job/class name label; white + dark versions
+keep	common/Subcommon	130, 165	32x16	ＯＬ	Office Lady	job/class name label; white + dark versions
+todo	common/Subcommon	131, 166	40x16	パート	Part-Timer	job/class name label; white + dark versions
+todo	common/Subcommon	132, 167	32x16	女医	Doctor (female)	job/class name label; white + dark versions
+todo	common/Subcommon	133, 168	32x16	主婦	Housewife	job/class name label; white + dark versions
+todo	common/Subcommon	134, 169	40x16	黒騎士	Black Knight	job/class name label; white + dark versions
+todo	common/Subcommon	135, 170	32x16	暴君	Tyrant	job/class name label; white + dark versions
+todo	common/Subcommon	136, 171	32x16	混沌	Chaos	job/class name label; white + dark versions
+todo	common/Subcommon	137, 172	32x16	修羅	Asura	job/class name label; white + dark versions
+todo	common/Subcommon	138, 173	32x16	暴食	Gluttony	job/class name label; white + dark versions
+todo	common/Subcommon	139, 174	32x16	疾風	Gale	job/class name label; white + dark versions
+todo	common/Subcommon	140, 175	32x16	謀略	Schemer	job/class name label; white + dark versions
+todo	common/Subcommon	141, 176	32x16	妖艶	Enchantress	job/class name label; white + dark versions
+todo	common/Subcommon	142, 177	32x16	モチ	Mochi	monster name label; white + dark versions
+todo	common/Subcommon	143, 178	40x16	カエル	Frog	monster name label; white + dark versions
+todo	common/Subcommon	144, 179	48x16	クリオネ	Sea Angel	monster name label; white + dark versions
+todo	common/Subcommon	145, 180	16x16	羊	Sheep	monster name label; white + dark versions
+todo	common/Subcommon	146, 181	48x16	くわがた	Stag Beetle	monster name label; white + dark versions
+todo	common/Subcommon	147, 182	16x16	蛇	Snake	monster name label; white + dark versions
+todo	common/Subcommon	148, 183	40x16	一角獣	Unicorn	monster name label; white + dark versions
+todo	common/Subcommon	149, 184	48x16	イエティ	Yeti	monster name label; white + dark versions
+todo	common/Subcommon	150, 185	32x16	魚人	Fishman	monster name label; white + dark versions
+todo	common/Subcommon	151, 186	48x16	ふくろう	Owl	monster name label; white + dark versions
+todo	common/Subcommon	207	228x163	メッセージ	Message	row label in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subcommon	207	228x163	遅	Slow	slider end in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subcommon	207	228x163	速	Fast	slider end in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subcommon	207	228x163	小	Low	slider end (volume) in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subcommon	207	228x163	大	High	slider end (volume) in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subcommon	207	228x163	方向切替	Direction	row label in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subcommon	216	32x16	右上	Upper Right	option value
+todo	common/Subcommon	217	32x16	左上	Upper Left	option value
+todo	common/Subcommon	229-230	64x32	B: 戻る	B: Back	button; normal + greyed
+keep	common/Subcommon	5-87, 113-116, 199-200, 207, 214-215	8x16	(English/digits only)	S, M, L, digits, L, R, MAP, SKILLDATA, OPTION, BGM, SE, VOICE, ON, OFF	summary row
+todo	common/Subtitle	117	80x48	行動回数 / 残り　回	Actions / _ left	scroll-shaped panel, two lines; gap for the digit before 回
+todo	common/Subtitle	125	224x128	プレイ時間	Play Time	row label in one save-data picture that also has No, Team Name, h, m, /15
+todo	common/Subtitle	125	224x128	残り行動回数	Actions Left	row label in one save-data picture that also has No, Team Name, h, m, /15
+todo	common/Subtitle	125	224x128	仲間の数	Allies	row label in one save-data picture that also has No, Team Name, h, m, /15
+todo	common/Subtitle	125	224x128	所持金	Money	row label in one save-data picture that also has No, Team Name, h, m, /15
+todo	common/Subtitle	125	224x128	回	times (or drop)	counter unit in the save-data picture
+todo	common/Subtitle	125, 128	224x128	円	yen	unit in the save-data picture; 128 (80x16) tiny glyph at the right end of the money panel
+todo	common/Subtitle	127	167x126	味方ユニット	Ally Units	label in one picture that also has Name, Stage, Field
+todo	common/Subtitle	127	167x126	敵 ユニット	Enemy Units	label in one picture that also has Name, Stage, Field
+todo	common/Subtitle	130	128x24	平坂学園	Hirasaka Academy	place-name plate; name reading to confirm
+todo	common/Subtitle	131	128x24	秋月神社	Akizuki Shrine	place-name plate; name reading to confirm
+todo	common/Subtitle	132	128x24	平坂児童公園	Hirasaka Children's Park	place-name plate; name reading to confirm
+todo	common/Subtitle	133	128x24	瀬山クリニック	Seyama Clinic	place-name plate; name reading to confirm
+todo	common/Subtitle	134	128x24	平坂商店街	Hirasaka Shopping Street	place-name plate; name reading to confirm
+todo	common/Subtitle	135	128x24	野川クリーニング	Nogawa Cleaners	place-name plate; name reading to confirm
+todo	common/Subtitle	136	128x24	秋ヶ原電気街	Akigahara Electric Town	place-name plate; name reading to confirm
+todo	common/Subtitle	137	128x24	ゲーマーっす	Gamerssu (shop name)	place-name plate
+todo	common/Subtitle	138	128x24	イベント会場	Event Hall	place-name plate
+todo	common/Subtitle	139	128x24	河川敷	Riverbank	place-name plate
+todo	common/Subtitle	140	128x24	喫茶「ドンキホーテ」	Cafe Don Quixote	place-name plate
+todo	common/Subtitle	141	128x24	住宅街	Residential Area	place-name plate
+todo	common/Subtitle	142	128x24	秋月道場	Akizuki Dojo	place-name plate; name reading to confirm
+todo	common/Subtitle	143	128x24	平坂図書館	Hirasaka Library	place-name plate; name reading to confirm
+todo	common/Subtitle	151	228x163	メッセージ	Message	row label in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subtitle	151	228x163	遅	Slow	slider end in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subtitle	151	228x163	速	Fast	slider end in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subtitle	151	228x163	小	Low	slider end (volume) in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subtitle	151	228x163	大	High	slider end (volume) in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subtitle	151	228x163	方向切替	Direction	row label in one OPTION screen picture that also has OPTION, BGM, SE, VOICE
+todo	common/Subtitle	160	32x16	右上	Upper Right	option value
+todo	common/Subtitle	161	32x16	左上	Upper Left	option value
+todo	common/Subtitle	173-174	64x32	B: 戻る	B: Back	button; normal + greyed
+todo	common/Subtitle	175, 176	192x144	ユニットデータ	Unit Data	menu plate; 175 holds all four plates, 176 (192x24) is this one alone
+todo	common/Subtitle	175, 177	192x144	コスチュームデータ	Costume Data	menu plate; 175 holds all four plates, 177 (192x24) is this one alone
+todo	common/Subtitle	175, 178	192x144	イベントデータ	Event Data	menu plate; 175 holds all four plates, 178 (192x24) is this one alone
+todo	common/Subtitle	175, 179	192x144	戦績データ	Battle Record	menu plate; 175 holds all four plates, 179 (192x24) is this one alone
+todo	common/Subtitle	196	24x32	日	Sun	calendar day icon; tiny illegible line under the character
+todo	common/Subtitle	197	24x32	月	Mon	calendar day icon; tiny illegible line under the character
+todo	common/Subtitle	198	24x32	火	Tue	calendar day icon; tiny illegible line under the character
+todo	common/Subtitle	199	24x32	水	Wed	calendar day icon; tiny illegible line under the character
+todo	common/Subtitle	200	24x32	木	Thu	calendar day icon; tiny illegible line under the character
+todo	common/Subtitle	201	24x32	金	Fri	calendar day icon; tiny illegible line under the character
+todo	common/Subtitle	202	24x32	土	Sat	calendar day icon; tiny illegible line under the character
+keep	common/Subtitle	8-87, 113-116, 118-123, 125, 127, 144, 151, 158-159, 185-195	8x8	(English/digits only)	digits, %, L, R, No, Team Name, h, m, /15, Name, Stage, Field, SKILLDATA, OPTION, BGM, SE, VOICE, ON, OFF	summary row
+todo	common/Subwireless	204	32x16	リサ	Risa	character name label
+todo	common/Subwireless	205	32x16	ユウ	Yuu	character name label
+todo	common/Subwireless	206	40x16	エリコ	Eriko	character name label
+todo	common/Subwireless	207	32x16	ユカ	Yuka	character name label
+todo	common/Subwireless	208	40x16	キリコ	Kiriko	character name label
+todo	common/Subwireless	209	48x16	シズカ	Shizuka	character name label
+todo	common/Subwireless	210	64x16	イルミナ	Illumina	character name label
+todo	common/Subwireless	211	40x16	ユリカ	Yurika	character name label
+todo	common/Subwireless	212	32x16	ルミ	Rumi	character name label
+todo	common/Subwireless	213	32x16	ミミ	Mimi	character name label
+todo	common/Subwireless	214	40x16	エイミ	Eimi	character name label
+todo	common/Subwireless	215	40x16	ミソラ	Misora	character name label
+todo	common/Subwireless	216	32x16	ナナ	Nana	character name label
+todo	common/Subwireless	217	32x16	ヌエ	Nue	character name label
+todo	common/Subwireless	218	32x16	アイ	Ai	character name label
+todo	common/Subwireless	219	32x16	ミオ	Mio	character name label
+todo	common/Subwireless	220	48x16	ミズキ	Mizuki	character name label
+todo	common/Subwireless	221	32x16	マミ	Mami	character name label
+todo	common/Subwireless	222	40x16	リリカ	Ririka	character name label
+todo	common/Subwireless	223	40x16	ノエル	Noel	character name label
+todo	common/Subwireless	224	40x16	レンカ	Renka	character name label
+keep	common/Subwireless	8-87, 113-116, 203	8x8	(English/digits only)	digits, L, R, HP:	summary row
+keep	town/Sprite_T_Icon	20-32	32x40	(English/digits only)	?, EVENT, SUB, !NEXT	summary row; ? on unknown-character markers 20-29, 30 EVENT, 31 SUB, 32 !NEXT
+todo	town/Sprite_Town	3	32x16	神社	Shrine	town map place label
+todo	town/Sprite_Town	6	32x16	病院	Hospital	town map place label
+todo	town/Sprite_Town	9	32x16	学校	School	town map place label
+todo	town/Sprite_Town	12	45x16	河川敷	Riverbank	town map place label
+todo	town/Sprite_Town	15	44x16	商店街	Shopping Street	town map place label
+todo	town/Sprite_Town	18	44x16	武道館	Martial Arts Hall	town map place label
+todo	town/Sprite_Town	21	44x16	住宅街	Residential Area	town map place label
+todo	town/Sprite_Town	24	44x16	喫茶店	Cafe	town map place label
+todo	town/Sprite_Town	27	45x16	図書館	Library	town map place label
+todo	town/Sprite_Town	30	32x16	公園	Park	town map place label
+todo	town/Sprite_Town	33	70x16	イベント会場	Event Hall	town map place label
+todo	town/Sprite_Town	36	63x18	ゲーマーっす	Gamerssu (shop name)	town map place label
+todo	town/Sprite_Town	39	44x16	電気街	Electric Town	town map place label
+todo	town/Sprite_Town	42	76x16	クリーニング屋	Cleaners	town map place label
+keep	mes_efe/mes_efe_22	1-7	16x16	(English/digits only)	Z	summary row; sleep effect
+keep	mes_efe/mes_efe_26	1-2	16x32	(English/digits only)	!	summary row; exclamation effect
+keep	mes_efe/mes_efe_32	1-3	32x32	(English/digits only)	?	summary row; question effect
+keep	item/002/item	1	64x64	(English/digits only)	M	letter painted on the engine cover; part of the art
+keep	item/005/item	1	64x64	(unreadable)?	-	scroll with two larger characters at the right edge and columns of scribbled writing; too small to read, part of the art
+keep	item/006/item	1	64x64	(unreadable)?	-	folded letter with columns of scribbled writing; too small to read, part of the art
+keep	bgimg/BG_Hs_A_00	-	256x192	-	Lv. / SIZE: / HP: / MP: / EXP: / STR: / VIT: / INT: / MEN: / DEX: / AGI: / MOV: / JMP: / EQUIP / SEXY: / CUTE: / WICKED: / HEALTH:	already English; status screen background
+keep	bgimg/contest/BG_Entery_Sub	-	256x192	-	Lv. / SIZE: / SEXY: / CUTE: / WICKED: / HEALTH:	already English; contest entry screen
+scenery	bgimg/event/EventImg03_LZ	-	256x192	□の中に適当な言葉を入?	Fill in the blanks with suitable words	scenery; very faint chalk on blackboard, end hidden behind character; the other lines are faint English (Grandfather goes... / Grandmother... / The peach...)
+todo	bgimg/place/Place00_LZ	-	256x192	校庭	School Yard	place-name title, stylised; baked English subtitle below: "School Yard"
+todo	bgimg/place/Place01_LZ	-	256x192	教室	Classroom	place-name title, stylised; baked English subtitle below: "School Room"
+todo	bgimg/place/Place02_LZ	-	256x192	屋上	Rooftop	place-name title, stylised; baked English subtitle below: "Roof"
+todo	bgimg/place/Place03_LZ	-	256x192	廊下	Hallway	place-name title, stylised; baked English subtitle below: "Hallway"
+todo	bgimg/place/Place04_LZ	-	256x192	生徒会室	Student Council Room	place-name title, stylised; baked English subtitle below: "Student Council Room"
+todo	bgimg/place/Place05_LZ	-	256x192	秋月神社	Akizuki Shrine	place-name title, stylised; baked English subtitle below: "Akizuki Shrine"
+todo	bgimg/place/Place06_LZ	-	256x192	公園	Park	place-name title, stylised; baked English subtitle below: "Park"
+todo	bgimg/place/Place07_LZ	-	256x192	受け付け	Reception Desk	place-name title, stylised; baked English subtitle below: "Reception Desk"
+todo	bgimg/place/Place08_LZ	-	256x192	診察室	Consulting Room	place-name title, stylised; baked English subtitle below: "Consulting Room"
+todo	bgimg/place/Place09_LZ	-	256x192	平坂商店街	Hirasaka Shopping Street	place-name title, stylised; baked English subtitle below: "Hirasaka Shopping Mall"
+todo	bgimg/place/Place10_LZ	-	256x192	野川クリーニング	Nogawa Cleaners	place-name title, stylised; baked English subtitle below: "Nogawa Laundry"
+todo	bgimg/place/Place11_LZ	-	256x192	秋ヶ原電気街	Akigahara Electric Town	place-name title, stylised; baked English subtitle below: "Akigahara Electric Street"
+todo	bgimg/place/Place12_LZ	-	256x192	ゲーマーっす	Gamerssu	place-name title, stylised; baked English subtitle below: "Gamerssu"
+todo	bgimg/place/Place13_LZ	-	256x192	コンテスト会場	Contest Hall	place-name title, stylised; baked English subtitle below: "Contest Hall"
+todo	bgimg/place/Place14_LZ	-	256x192	河川敷	Riverside	place-name title, stylised; baked English subtitle below: "Riverbed"
+todo	bgimg/place/Place15_LZ	-	256x192	喫茶店	Cafe	place-name title, stylised; baked English subtitle below: "Coffee Bar"
+todo	bgimg/place/Place16_LZ	-	256x192	厨房	Kitchen	place-name title, stylised; baked English subtitle below: "Kitchen"
+todo	bgimg/place/Place17_LZ	-	256x192	住宅街	Residential Street	place-name title, stylised; baked English subtitle below: "Street"
+todo	bgimg/place/Place18_LZ	-	256x192	自宅	Home	place-name title, stylised; baked English subtitle below: "Home"
+todo	bgimg/place/Place19_LZ	-	256x192	自室	My Room	place-name title, stylised; baked English subtitle below: "My Room"
+todo	bgimg/place/Place20_LZ	-	256x192	秋月道場	Akizuki Dojo	place-name title, stylised; baked English subtitle below: "Akiduki Dojo"; Place05 subtitle spells the same name Akizuki
+todo	bgimg/place/Place21_LZ	-	256x192	平坂図書館	Hirasaka Library	place-name title, stylised; baked English subtitle below: "Hirasaka Library"
+todo	bgimg/place/Place22_LZ	-	256x192	グラウンド	Sports Field	place-name title, stylised; baked English subtitle below: "Playground"
+todo	bgimg/place/Place23_LZ	-	256x192	エリコの部屋	Eriko's Room	place-name title, stylised; baked English subtitle below: "Eriko's Room"
+todo	bgimg/place/Place24_LZ	-	256x192	森の広場	Forest Clearing	place-name title, stylised; baked English subtitle below: "Open Space of Forest"
+todo	bgimg/place/Place25_LZ	-	256x192	平坂総合病院	Hirasaka General Hospital	place-name title, stylised; baked English subtitle below: "Hirasaka General Hospital"
+todo	bgimg/place/Place26_LZ	-	256x192	舞台裏	Backstage	place-name title, stylised; baked English subtitle below: "Backstage"
+todo	bgimg/place/Place27_LZ	-	256x192	路地裏	Back Alley	place-name title, stylised; baked English subtitle below: "Back Alley"
+keep	bgimg/place/Place28_LZ	-	256x192	？？？	???	place-name title, no kana or kanji; baked English subtitle below: "???"
+todo	bgimg/place/Place31_LZ	-	256x192	練武の丘	Hill of Training	place-name title, stylised; baked English subtitle below: "Drill Martial Art Hill"
+todo	bgimg/place/Place32_LZ	-	256x192	風宿り海岸	Winddwell Shore	place-name title, stylised; baked English subtitle below: "Wind Dwelling Shore"; mapname.dat spells it 風宿りの海岸
+todo	bgimg/place/Place33_LZ	-	256x192	双璧の丘	Twin Precipice Hill	place-name title, stylised; baked English subtitle below: "Twin Precipice Hill"
+todo	bgimg/place/Place34_LZ	-	256x192	土枯の川	Parched Soil River	place-name title, stylised; baked English subtitle below: "Parched Soil River"
+todo	bgimg/place/Place35_LZ	-	256x192	強風の谷	Gale Canyon	place-name title, stylised; baked English subtitle below: "Gale Canyon"
+todo	bgimg/place/Place36_LZ	-	256x192	夢想の川	Dream River	place-name title, stylised; baked English subtitle below: "Dream River"
+todo	bgimg/place/Place37_LZ	-	256x192	悠久の平原	Eternal Plain	place-name title, stylised; baked English subtitle below: "Eternal Plain"
+todo	bgimg/place/Place38_LZ	-	256x192	静寂の湿地	Silent Marsh	place-name title, stylised; baked English subtitle below: "Silence Swamp"
+todo	bgimg/place/Place39_LZ	-	256x192	強者の森林	Forest of the Strong	place-name title, stylised; baked English subtitle below: "Survival Forest"
+todo	bgimg/place/Place40_LZ	-	256x192	繁栄の街	Prosperity Town	place-name title, stylised; baked English subtitle below: "Prosperity Town"
+todo	bgimg/place/Place41_LZ	-	256x192	リティナシェル	Ritina Shell	place-name title, stylised; baked English subtitle below: "Litina Shell"; subtitle spelling differs from project title (Ritina)
+todo	bgimg/place/Place42_LZ	-	256x192	リティナシェル－通路	Ritina Shell - Passage	place-name title, stylised; baked English subtitle below: "Litina Shell - Passage"; subtitle spelling differs from project title (Ritina)
+keep	bgimg/place/Place43_LZ	-	256x192	？？？	???	place-name title, no kana or kanji; baked English subtitle below: "???"
+todo	bgimg/place/Place46_LZ	-	256x192	滅びの城	Castle of Ruin	place-name title, stylised; baked English subtitle below: "Putra Castle"; baked word "Putra" is odd
+todo	bgimg/place/Place47_LZ	-	256x192	帰天回廊	Death Corridor	place-name title, stylised; baked English subtitle below: "Death Corridor"
+todo	bgimg/place/Place48_LZ	-	256x192	暴虐の間	Tyranny Room	place-name title, stylised; baked English subtitle below: "Tyranny Room"
+todo	bgimg/place/Place49_LZ	-	256x192	混沌の間	Chaos Room	place-name title, stylised; baked English subtitle below: "Chaos Room"
+keep	bgimg/place/Place50_LZ	-	256x192	？？？	???	place-name title, no kana or kanji; baked English subtitle below: "???"
+scenery	bgimg/town/bg09_LZ	-	256x192	八書店? / 本 / オメガナルド ハンバーガー	...Bookstore / Books / Omeganald Hamburgers	scenery; shopping street signs; first bookstore character cut off at top; brown shop sign, arch, far signs and menu board unreadable; faint English Omeganald on the window strip
+scenery	bgimg/town/bg10_LZ	-	256x192	即日受渡? 可能！? / 割引?	Same-day pickup available! / Discount	scenery; laundry counter posters, readings are guesses; small print and wall posters unreadable
+scenery	bgimg/town/bg11_LZ	-	256x192	ラジコン会館?	RC Hall	scenery; yellow sign, first red characters hidden by tree; other billboards and signs unreadable
+keep	bgimg/town/bg12_LZ	-	256x192	?	-	scenery; game shop posters and standees with title lettering, unreadable at this size
+scenery	bgimg/town/bg20_LZ	-	256x192	気?	Spirit	scenery; dojo framed calligraphy, reading is a guess; two hanging scrolls unreadable
+todo	bgimg/tutorial/Tutorial000_LZ	-	256x192	ラビット / カチューシャ / チャオ / 要 / セリコ	Rabbit / Headdress / Ciao / Kaname / Seriko	baked menu screenshot, names must match the script; header already English: HEAD_PARTS; list darkened; same list as Tutorial001, 002
+todo	bgimg/tutorial/Tutorial001_LZ	-	256x192	ラビット / カチューシャ / チャオ / 要 / セリコ	Rabbit / Headdress / Ciao / Kaname / Seriko	baked menu screenshot, names must match the script; header already English: HEAD_PARTS; same list as Tutorial000, 002
+todo	bgimg/tutorial/Tutorial002_LZ	-	256x192	ラビット / カチューシャ / チャオ / 要 / セリコ	Rabbit / Headdress / Ciao / Kaname / Seriko	baked menu screenshot, names must match the script; header already English: HEAD_PARTS; same list as Tutorial000, 001
+todo	bgimg/tutorial/Tutorial003_LZ	-	256x192	イーグルウェア / 負け犬ジャージ / テニスウェア / ストレッチ / ノースリー	Eagle Wear / Loser Tracksuit / Tennis Wear / Stretch / Sleeveless	baked menu screenshot, names must match the script; header already English: BODY_PARTS; same list as Tutorial004
+todo	bgimg/tutorial/Tutorial004_LZ	-	256x192	イーグルウェア / 負け犬ジャージ / テニスウェア / ストレッチ / ノースリー	Eagle Wear / Loser Tracksuit / Tennis Wear / Stretch / Sleeveless	baked menu screenshot, names must match the script; header already English: BODY_PARTS; same list as Tutorial003
+todo	bgimg/tutorial/Tutorial005_LZ	-	256x192	装備無し / パンプス / シューズ / ブルーシューズ / 上履き	No Equipment / Pumps / Shoes / Blue Shoes / Indoor Shoes	baked menu screenshot, names must match the script; header already English: FOOT_PARTS; same list as Tutorial006; ブルーシューズ not found in protectordata.dat
+todo	bgimg/tutorial/Tutorial006_LZ	-	256x192	装備無し / パンプス / シューズ / ブルーシューズ / 上履き	No Equipment / Pumps / Shoes / Blue Shoes / Indoor Shoes	baked menu screenshot, names must match the script; header already English: FOOT_PARTS; same list as Tutorial005; ブルーシューズ not found in protectordata.dat
+todo	bgimg/tutorial/Tutorial007_LZ	-	256x192	野球 / ジャージ / テニス / 教師 / バニーガール	Baseball / Tracksuit / Tennis / Teacher / Bunny Girl	baked menu screenshot, names must match the script; header already English: CLOTH_LIST
+todo	bgimg/tutorial/Tutorial008_LZ	-	256x192	中学生 / 小学生 / 幼稚園児 / ブルマ / 柔道	Middle Schooler / Grade Schooler / Kindergartener / Bloomers / Judo	baked menu screenshot, names must match the script; header already English: CLOTH_LIST; same list as Tutorial009
+todo	bgimg/tutorial/Tutorial009_LZ	-	256x192	中学生 / 小学生 / 幼稚園児 / ブルマ / 柔道	Middle Schooler / Grade Schooler / Kindergartener / Bloomers / Judo	baked menu screenshot, names must match the script; header already English: CLOTH_LIST; same list as Tutorial008
+todo	bgimg/tutorial/Tutorial010_LZ	-	256x192	装備無し / 新聞紙 / 布団たたき / 竹刀 / ブレード	No Equipment / Newspaper / Futon Beater / Bamboo Sword / Blade	baked menu screenshot, names must match the script; header already English: WEAPON_LIST
+todo	bgimg/tutorial/Tutorial100_LZ	-	256x192	巫女 / ナース / 医者 / 女王様 / ニット	Shrine Maiden / Nurse / Doctor / Queen / Knit	baked menu screenshot, names must match the script; header already English: CLOTH_LIST; same list as Tutorial101, 102
+todo	bgimg/tutorial/Tutorial101_LZ	-	256x192	巫女 / ナース / 医者 / 女王様 / ニット	Shrine Maiden / Nurse / Doctor / Queen / Knit	baked menu screenshot, names must match the script; header already English: CLOTH_LIST; same list as Tutorial100, 102
+todo	bgimg/tutorial/Tutorial102_LZ	-	256x192	エンジェルキュアを覚えました / 巫女 / ナース / 医者 / 女王様 / ニット	Learned Angel Cure / Shrine Maiden / Nurse / Doctor / Queen / Knit	baked menu screenshot, names must match the script; header already English: CLOTH_LIST; message band covers 医者 and part of 女王様; same list as Tutorial100, 101
+todo	bgimg/tutorial/Tutorial103_LZ	-	256x192	装備無し / エンジェルキュア / エンジェルヒール / 忘れる	No Equipment / Angel Cure / Angel Heal / Forget	baked menu screenshot, names must match the script; header already English: SKILL_LIST; 忘れる is a button graphic; same list as Tutorial104
+todo	bgimg/tutorial/Tutorial104_LZ	-	256x192	装備無し / エンジェルキュア / エンジェルヒール / 忘れる	No Equipment / Angel Cure / Angel Heal / Forget	baked menu screenshot, names must match the script; header already English: SKILL_LIST; エンジェルキュア also in right-hand list; 忘れる is a button graphic; same list as Tutorial103
+todo	contest/ContestBoard001	1,2	160x112	2年B組 ミス平坂	Class 2-B Miss Hirasaka	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName001; chalk doodle beside it is not lettering
+todo	contest/ContestBoard002	1,2	160x112	お姉さま、争奪バトル	Battle for Big Sis	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName002; contestdata.dat: お姉様争奪バトル
+todo	contest/ContestBoard003	1,2	160x112	グラマーVSスリム	Curvy VS Slim	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName003; VS already English
+todo	contest/ContestBoard004	1,2	160x112	巫子コンテスト	Shrine Maiden Contest	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName004; contestdata.dat: 巫女コンテスト
+todo	contest/ContestBoard005	1,2	160x112	春風コンテスト	Spring Breeze Contest	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName005
+todo	contest/ContestBoard006	1,2	160x112	夏風コンテスト	Summer Breeze Contest	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName006
+todo	contest/ContestBoard007	1,2	160x112	秋風コンテスト	Autumn Breeze Contest	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName007
+todo	contest/ContestBoard008	1,2	160x112	冬風コンテスト	Winter Breeze Contest	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName008
+todo	contest/ContestBoard009	1,2	160x112	萌えっ子NO.1	No. 1 Moe Girl	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName009; NO.1 already English
+todo	contest/ContestBoard010	1,2	160x112	COOLグランプリ	Cool Grand Prix	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName010; COOL already English; contestdata.dat: クールグランプリ
+todo	contest/ContestBoard011	1,2	160x112	ゴージャスショー	Gorgeous Show	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName011; dot-matrix sign lettering
+todo	contest/ContestBoard012	1,2	160x112	チャームクィーン	Charm Queen	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName012; contestdata.dat: チャームクイーン
+todo	contest/ContestBoard013	1,2	160x112	ミス・ドンキホーテ	Miss Don Quixote	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName013
+todo	contest/ContestBoard014	1,2	160x112	ミス ゲーマーっす。	Miss Gamerssu	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName014; shop name, see Place12
+todo	contest/ContestBoard015	1,2	160x112	ヤマトナデシコ	Yamato Nadeshiko	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName015
+todo	contest/ContestBoard016	1,2	160x112	ミス 俺の嫁。	Miss My Waifu	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName016
+todo	contest/ContestBoard017	1,2	160x112	ミス ビッグボイン	Miss Big Boobs	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName017
+todo	contest/ContestBoard018	1,2	160x112	男の浪漫	A Man's Romance	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName018; contestdata.dat: ミス男の浪漫
+todo	contest/ContestBoard019	1,2	160x112	EDF入隊試験	EDF Enlistment Exam	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName019; EDF already English
+todo	contest/ContestBoard020	1,2	160x112	チャンバラ講習会	Swordplay Workshop	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName020
+todo	contest/ContestBoard021	1,2	160x112	アイドルの入門試験	Idol Entrance Exam	stylised logo; cell 2 is the lower part of the same logo (160x48); same text as ContestName021; contestdata.dat: アイドル入門試験
+todo	contest/ContestName001	0	128x32	2年B組 ミス平坂	Class 2-B Miss Hirasaka	stylised logo; small banner; same text as ContestBoard001; chalk doodle beside it is not lettering
+todo	contest/ContestName002	0	128x32	お姉さま、争奪バトル	Battle for Big Sis	stylised logo; small banner; same text as ContestBoard002; contestdata.dat: お姉様争奪バトル
+todo	contest/ContestName003	0	128x32	グラマーVSスリム	Curvy VS Slim	stylised logo; small banner; same text as ContestBoard003; VS already English
+todo	contest/ContestName004	0	128x32	巫子コンテスト	Shrine Maiden Contest	stylised logo; small banner; same text as ContestBoard004; vertical lettering turned 90 degrees, reads sideways; contestdata.dat: 巫女コンテスト
+todo	contest/ContestName005	0	128x32	春風コンテスト	Spring Breeze Contest	stylised logo; small banner; same text as ContestBoard005
+todo	contest/ContestName006	0	128x32	夏風コンテスト	Summer Breeze Contest	stylised logo; small banner; same text as ContestBoard006
+todo	contest/ContestName007	0	128x32	秋風コンテスト	Autumn Breeze Contest	stylised logo; small banner; same text as ContestBoard007
+todo	contest/ContestName008	0	128x32	冬風コンテスト	Winter Breeze Contest	stylised logo; small banner; same text as ContestBoard008
+todo	contest/ContestName009	0	128x32	萌えっ子NO.1	No. 1 Moe Girl	stylised logo; small banner; same text as ContestBoard009; NO.1 already English
+todo	contest/ContestName010	0	128x32	COOLグランプリ	Cool Grand Prix	stylised logo; small banner; same text as ContestBoard010; COOL already English; contestdata.dat: クールグランプリ
+todo	contest/ContestName011	0	128x32	ゴージャスショー	Gorgeous Show	stylised logo; small banner; same text as ContestBoard011; dot-matrix sign lettering
+todo	contest/ContestName012	0	128x32	チャームクィーン	Charm Queen	stylised logo; small banner; same text as ContestBoard012; contestdata.dat: チャームクイーン
+todo	contest/ContestName013	0	128x32	ミス・ドンキホーテ	Miss Don Quixote	stylised logo; small banner; same text as ContestBoard013
+todo	contest/ContestName014	0	128x32	ミス ゲーマーっす。	Miss Gamerssu	stylised logo; small banner; same text as ContestBoard014; shop name, see Place12
+todo	contest/ContestName015	0	128x32	ヤマトナデシコ	Yamato Nadeshiko	stylised logo; small banner; same text as ContestBoard015; vertical lettering turned 90 degrees, reads sideways
+todo	contest/ContestName016	0	128x32	ミス 俺の嫁。	Miss My Waifu	stylised logo; small banner; same text as ContestBoard016
+todo	contest/ContestName017	0	128x32	ミス ビッグボイン	Miss Big Boobs	stylised logo; small banner; same text as ContestBoard017
+todo	contest/ContestName018	0	128x32	男の浪漫	A Man's Romance	stylised logo; small banner; same text as ContestBoard018; contestdata.dat: ミス男の浪漫
+todo	contest/ContestName019	0	128x32	EDF入隊試験	EDF Enlistment Exam	stylised logo; small banner; same text as ContestBoard019; EDF already English
+todo	contest/ContestName020	0	128x32	チャンバラ講習会	Swordplay Workshop	stylised logo; small banner; same text as ContestBoard020
+todo	contest/ContestName021	0	128x32	アイドルの入門試験	Idol Entrance Exam	stylised logo; small banner; same text as ContestBoard021; contestdata.dat: アイドル入門試験
+keep	effect/bad_state	5,17,18	16x16	-	Zzz / POW UP / POW DWN?	already English; status icons, other cells are pictures only
+todo	effect/034/effect	15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38	96x72	わ	WA!	battle effect: a shouted sound as a big white kana with red outline, partly covered by burst spikes; large version in 15-17,21-23,27-29,33-35 and small version in 18-20,24-26,30-32,36-38; size is cell 23, cells vary 56x50 to 96x72
+todo	effect/181/effect	15,21,22,23,24,25,26,27,28,29,30	32x16	ビシッ	SMACK!	battle effect: slap sound effect; alone in 15 and 21 (32x16 each), repeated together with バシッ in 22-30 (up to 80x56)
+todo	effect/181/effect	16,22,23,24,25,26,27,28,29,30	32x16	バシッ	WHACK!	battle effect: slap sound effect; alone in 16 (32x16), repeated together with ビシッ in 22-30 (up to 80x56)
+keep	effect/053/effect	19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64	176x96	-	-	looks like Siddham (bonji) seed syllables, not Japanese; decorative mantra chain of about 10 different purple glyphs growing along two diagonals; leave as is; single glyph in 19 and 46 (16x16), longest chain 176x96 in 29-37 and 96x176 in 56-64
+keep	effect/081/effect	31,32,33,34,35,36,37,38,39,40,41,42,43,44	96x28	-	-	looks like Siddham (bonji) seed syllables, not Japanese; same glyph style as effect/053, wavy row; decorative, leave as is; single glyph in 31 (16x16)
+keep	effect/082/effect	31	112x112	-	-	looks like Siddham (bonji) seed syllables, not Japanese; 8 glyphs in a ring; decorative, leave as is
+keep	effect/024/effect	15,16,17,18,19,20,21,22,23,24	96x240	-	-	unreadable: small black vertical label on the bamboo steamer (dim sum attack), about 6x14 px of blocky marks, no real characters; scenery, leave as is; partly covered in 21
+todo	calendar/effect_nextday	1	88x120	日	Sunday	next-day calendar page: big kanji for the weekday with small English 'Sunday' already printed under it; from work/gfx/xfer sheet 001
+todo	calendar/effect_nextday	2	88x120	月	Monday	next-day calendar page: big kanji for the weekday with small English 'Monday' already printed under it; from work/gfx/xfer sheet 001
+todo	calendar/effect_nextday	3	88x120	火	Tuesday	next-day calendar page: big kanji for the weekday with small English 'Tuesday' already printed under it; from work/gfx/xfer sheet 001
+todo	calendar/effect_nextday	4	88x120	水	Wednesday	next-day calendar page: big kanji for the weekday with small English 'Wednesday' already printed under it; from work/gfx/xfer sheet 001
+todo	calendar/effect_nextday	5	88x120	木	Thursday	next-day calendar page: big kanji for the weekday with small English 'Thursday' already printed under it; from work/gfx/xfer sheet 001
+todo	calendar/effect_nextday	6	88x120	金	Friday	next-day calendar page: big kanji for the weekday with small English 'Friday' already printed under it; from work/gfx/xfer sheet 001
+todo	calendar/effect_nextday	7	88x120	土	Saturday	next-day calendar page: big kanji for the weekday with small English 'Saturday' already printed under it; from work/gfx/xfer sheet 001

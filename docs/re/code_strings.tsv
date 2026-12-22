@@ -1,0 +1,99 @@
+binary	address	refs	kind	text
+arm9	0205c858	9	text	あ
+arm9	0205d708	1	text	メッセージの速度です　　　　　　
+arm9	0206ae08	1	text	タクミ
+arm9	0206ae0f	1	text	リティナガーズ
+arm9	0206f7c0	6	text	　
+arm9	0206f7c3	2	text	大文字
+arm9	0206f7ca	2	text	小文字
+arm9	0206f7d1	1	text	゛
+arm9	0206f7d4	1	text	゜
+arm9	0206f7d7	2	text	空白
+arm9	0206fc05	1	debug	バストアップ[%d]: アニメーション終了\n
+arm9	0206fc2b	1	debug	バストアップ[%d]: キャラ消去\n
+arm9	0206fc49	1	debug	バストアップ[%d]: キャラ(%d)ロード\n
+arm9	0206fcc3	1	debug	バストアップ[%d]: IN  キャラ%d\n
+arm9	0206fce3	1	debug	バストアップ[%d]: キャラ(%d)退場開始Type%d\n
+ov0	020cf088	2	data	ｃ
+ov0	020cfb65	1	wifi	エラーコード： %06d
+ov0	020cfb79	1	wifi	エラーコード： %06d
+ov0	020d37e8	1	wifi	通信エラーが発生しました。
+ov0	020d3803	1	wifi	ダウンロードに失敗しました。
+ov0	020d3820	1	wifi	相手からの応答がありません。
+ov0	020d383d	1	wifi	相手からの応答がなくなりました。
+ov0	020d385e	1	wifi	Wi-Fiコネクションから切断しました。
+ov0	020d3882	1	wifi	Wi-Fiコネクションから切断しています。
+ov0	020d38e4	1	wifi	Wi-Fiコネクションに接続しています。\nしばらくお待ちください。
+ov0	020d3921	1	wifi	Wi-Fiコネクションに\n接続できません。\n詳しくはガイドブックを\nご覧ください。
+ov0	020d396c	1	wifi	このソフトの\nWi-Fiコネクションサービスは\n終了しました。\nご利用ありがとうございました。
+ov0	020d39c3	1	wifi	アクセスポイントが混み合っているため\n接続できません。\nしばらく待ってやり直してください。
+ov0	020d3a1c	1	wifi	アクセスポイントが見つかりません。\nアクセスポイントに近づいて\nもう一度おためしください。
+ov0	020d3a75	1	wifi	Wi-Fiコネクションに\n接続できません。\nWi-Fiコネクション設定で\n接続先の設定をご確認ください。
+ov0	020d3ad1	1	wifi	エラーが発生したため、\nWi-Fiコネクションの機能を使用できません。\n電源を切ってやり直してください。
+ov0	020d3b33	1	wifi	接続できるアクセスポイントが\n見つかりません。\nWi-Fiコネクション設定で\n接続先の設定をご確認ください。
+ov0	020d3b98	1	wifi	本体のWi-Fiユーザー情報が\n消えた可能性があります。\nWi-Fiコネクション設定で\n接続先の設定をご確認ください。
+ov0	020d3c02	1	wifi	お客様のWi-FiコネクションIDは長い間\n使用されなかったため削除されました。\n詳しくはガイドブックをご覧ください。
+ov0	020d3c70	1	wifi	Wi-Fiコネクションが混み合っているか\nサービスが停止しているために\n接続できません。\nしばらく待ってやり直してください。
+ov0	020d3ce5	1	wifi	ニンテンドーWi-Fi USBコネクタに\n接続できません。\nWi-Fiコネクション設定で\nニンテンドーWi-Fi USBコネクタの\n接続をご確認ください。
+ov0	020d3d65	1	wifi	相手からの応答がありません。\n既に相手がWi-Fiコネクションに\n接続していないか、相手の友達リストから\n登録がなくなった可能性があります。
+ov1	020cc9f7	1	text	通信エラーが発生しました。\nデータが受信できません。\nＡボタンでタイトルに戻ります。
+ov1	020cca90	1	text	%sさんが\nチーム選択中です
+ov1	020ccaaa	1	text	%sさんが操作中です\nお待ちください
+ov1	020cd721	1	text	報酬
+ov2	020bb698	1	text	草原
+ov2	020bb6a8	0	text	海岸
+ov2	020bb6b8	0	text	廃墟
+ov2	020bb6c8	0	text	山
+ov2	020bb6d8	0	text	砂漠
+ov2	020bb6e8	0	text	沼地
+ov2	020bb6f8	0	text	森
+ov2	020bb708	0	text	荒野
+ov2	020bb718	0	text	学校
+ov2	020bb728	0	text	城
+ov2	020bb738	0	text	ランダム
+ov2	020bbd80	1	text	%sを取得しました。
+ov2	020bbfbd	1	text	スキルがいっぱいでこれ以上覚えられません。
+ov2	020bc04b	1	text	通信エラーが発生しました。\nデータが受信できません。\nＡボタンでタイトルに戻ります。
+ov2	020bc0bc	1	text	ルームセレクト
+ov2	020bc107	2	text	通信中です・・・
+ov2	020bc11e	1	text	バトルフィールドを選択してください
+ov2	020bc1d0	1	text	裏切り
+ov2	020bc1de	1	text	だから？
+ov2	020bc1e7	1	text	謎の少女
+ov2	020bc1f0	1	text	女王誘拐
+ov2	020bc1f9	1	text	暴君と覇王
+ov2	020bc204	1	text	修行の成果
+ov2	020bc20f	1	text	犬猿の仲？
+ov2	020bc21a	1	text	女は度胸!?
+ov2	020bc225	1	text	ずっと、友達
+ov2	020bc232	1	text	美女と野獣？
+ov2	020bc23f	1	text	いつもの日常
+ov2	020bc24c	1	text	お家でお勉強
+ov2	020bc259	1	text	一途な想いを
+ov2	020bc266	1	text	積み重ねた想い
+ov2	020bc275	1	text	変わらないもの
+ov2	020bc284	1	text	黒騎士の正体？
+ov2	020bc293	1	text	異世界の科学者
+ov2	020bc2a2	1	text	胸に秘めた想い
+ov2	020bc2b1	1	text	置いていくわよ？
+ov2	020bc2c2	1	text	？？？？？？？？
+ov2	020bc2d3	1	text	トラブルメイカー
+ov2	020bc2e4	1	text	ウェイトレス修行
+ov2	020bc2f5	1	text	コスプレ力（リサ）
+ov2	020bc308	1	text	コスプレ力（由宇）
+ov2	020bc31b	1	text	コスプレ力（霧子）
+ov2	020bc32e	1	text	コスプレ力（結花）
+ov2	020bc341	1	text	付き合って欲しいの１
+ov2	020bc356	1	text	死んで欲しくないから
+ov2	020bc36b	1	text	付き合って欲しいの２
+ov2	020bc380	1	text	コスプレ力（エリコ）
+ov2	020bc395	1	text	帰ってきちゃった……
+ov2	020bc3aa	1	text	プトラガードの支配者
+ov2	020bc49c	2	text	？？？
+ov2	020bc4a3	2	text	？？？？？
+ov2	020bc4b3	2	text	？？？？？？？？？？？？？？？？？？？？
+ov2	020bc4dc	1	text	－－－－－－－
+ov2	020bc87e	1	text	タクミ
+ov2	020bc885	1	text	リティナガーズ
+ov2	020bc95b	1	text	セーブデータを初期化しています。\n\n電源を切らずにお待ちください\n
+ov2	020bc99b	1	text	システムデータが破損しているため、\nシステムデータを初期化しています。\n電源を切らずにお待ちください\n

@@ -12,4 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, fonts, scenario bytecode, `@` codes, dialogue renderers, line limits | verified, guesses marked |
+| [tables.md](tables.md) | text in `data/`, in code and in the banner, field widths | verified |
+| [layout.md](layout.md) | ROM and RAM map, compression, free space | map verified; hook space is a candidate |
+| [graphics.md](graphics.md) | text drawn as graphics, how it was surveyed, format notes | survey complete, limits listed |
+| [graphics.tsv](graphics.tsv) | the 469 graphics-text rows | reviewed renders |
+| [code_strings.tsv](code_strings.tsv) | the 98 Japanese strings in ARM9 and overlays | verified by `tests/test_recon.py` |

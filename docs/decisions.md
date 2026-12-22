@@ -16,3 +16,4 @@ D1-D8 come from the owner's standing answers in the harness prompt (2026-12-23),
 | D6 | 2026-12-23 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. Never run `gh release create` or change the repo's visibility; the run ends at a built and verified release zip. |
 | D7 | 2026-12-23 | Existing saves or savestates | list | None provided; build the debug tool as usual. |
 | D8 | 2026-12-23 | Review agent | `agent[:model[:effort]]` | `claude:claude-opus-5-6:high`. |
+| D9 | 2026-12-23 | リティナ in game text | Litina, Ritina | Litina, applied from D2, not asked: the game's own location cards say "Litina Shell". The repo and README title still say Ritina; asked in `docs/status.md`. |
