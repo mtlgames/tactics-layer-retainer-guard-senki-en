@@ -32,3 +32,11 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
 - `platform-nds.md`: `ndsrom.py` proves only the image layer. Recompress every file and module too, and boot an image whose
   files have all moved: both catch bugs before any English exists.
 - `setup.md`: Git Bash rewrites an argument like `/map/` into a Windows path. Leave out the leading slash.
+- `pipeline.md` Extract: blank every extracted span, then search the rest for two double-byte characters in a row or a lone one
+  padded like a field. A search for three kana had missed 枯れ木, 王座 and a whole table of placed objects in the stage files.
+- `pipeline.md` Extract: a listed string with many references can be the first cell of a table reached by index (a name-entry
+  keyboard here). Look at what follows it before calling it one string.
+- `platform-nds.md`: a name plate that loads one picture file per character freezes on a character without a file. Try one
+  English name in every plate early, and make the inserter refuse the others.
+- `emulator-qa.md`: two DeSmuME runs of one ROM differ frame by frame, so equal shots are no proof that a string is unused.
+  Run the original twice as a control and look for marker names instead.

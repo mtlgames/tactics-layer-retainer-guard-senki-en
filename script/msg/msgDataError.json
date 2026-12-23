@@ -1,0 +1,12 @@
+[
+{"id": "msgDataError_000", "box": "msgDataError", "jp": "データを読めませんでした。", "en": ""},
+{"id": "msgDataError_002", "box": "msgDataError", "jp": "接触不良の可能性も考えられますので、", "en": ""},
+{"id": "msgDataError_003", "box": "msgDataError", "jp": "お手数ですが一度電源をOFFにしていただき、", "en": ""},
+{"id": "msgDataError_004", "box": "msgDataError", "jp": "カードを差し込み直した後、", "en": ""},
+{"id": "msgDataError_005", "box": "msgDataError", "jp": "再度電源をONにしてください。", "en": ""},
+{"id": "msgDataError_007", "box": "msgDataError", "jp": "データを書けませんでした。", "en": ""},
+{"id": "msgDataError_009", "box": "msgDataError", "jp": "接触不良の可能性も考えられますので、", "en": ""},
+{"id": "msgDataError_010", "box": "msgDataError", "jp": "お手数ですが一度電源をOFFにしていただき、", "en": ""},
+{"id": "msgDataError_011", "box": "msgDataError", "jp": "カードを差し込み直した後、", "en": ""},
+{"id": "msgDataError_012", "box": "msgDataError", "jp": "再度電源をONにしてください。", "en": ""}
+]

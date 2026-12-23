@@ -1,0 +1,16 @@
+[
+{"id": "msgDataOption_000", "box": "msgDataOption", "jp": "メッセージの表示速度を変更します。", "en": ""},
+{"id": "msgDataOption_001", "box": "msgDataOption", "jp": "６段階。", "en": ""},
+{"id": "msgDataOption_002", "box": "msgDataOption", "jp": "ＢＧＭの音量を変更します。", "en": ""},
+{"id": "msgDataOption_003", "box": "msgDataOption", "jp": "６段階。", "en": ""},
+{"id": "msgDataOption_004", "box": "msgDataOption", "jp": "ＳＥの音量を変更します。", "en": ""},
+{"id": "msgDataOption_005", "box": "msgDataOption", "jp": "６段階。", "en": ""},
+{"id": "msgDataOption_006", "box": "msgDataOption", "jp": "ＶＯＩＣＥの再生状態を切替ます。", "en": ""},
+{"id": "msgDataOption_007", "box": "msgDataOption", "jp": "現在、再生する状態です。", "en": ""},
+{"id": "msgDataOption_008", "box": "msgDataOption", "jp": "ＶＯＩＣＥの再生状態を切替ます。", "en": ""},
+{"id": "msgDataOption_009", "box": "msgDataOption", "jp": "現在、再生しない状態です。", "en": ""},
+{"id": "msgDataOption_010", "box": "msgDataOption", "jp": "戦闘でのカーソル移動方向を切替ます。", "en": ""},
+{"id": "msgDataOption_011", "box": "msgDataOption", "jp": "十字ボタンの上で左上に移動します。", "en": ""},
+{"id": "msgDataOption_012", "box": "msgDataOption", "jp": "戦闘でのカーソル移動方向を切替ます。", "en": ""},
+{"id": "msgDataOption_013", "box": "msgDataOption", "jp": "十字ボタンの上で右上に移動します。", "en": ""}
+]

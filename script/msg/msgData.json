@@ -1,0 +1,16 @@
+[
+{"id": "msgData_001", "box": "msgData", "jp": "データなし", "en": ""},
+{"id": "msgData_002", "box": "msgData", "jp": "セーブ中．．．", "en": ""},
+{"id": "msgData_003", "box": "msgData", "jp": "ロード中．．．", "en": ""},
+{"id": "msgData_004", "box": "msgData", "jp": "セーブが完了しました", "en": ""},
+{"id": "msgData_005", "box": "msgData", "jp": "ロードが完了しました。", "en": ""},
+{"id": "msgData_006", "box": "msgData", "jp": "正常にセーブが完了しました。", "en": ""},
+{"id": "msgData_007", "box": "msgData", "jp": "タイトルへ戻ります。", "en": ""},
+{"id": "msgData_008", "box": "msgData", "jp": "誠に申し訳御座いませんが、", "en": ""},
+{"id": "msgData_009", "box": "msgData", "jp": "データが破損しているため", "en": ""},
+{"id": "msgData_010", "box": "msgData", "jp": "データを削除しなければなりません。", "en": ""},
+{"id": "msgData_011", "box": "msgData", "jp": "セーブデータの削除が完了しました。", "en": ""},
+{"id": "msgData_012", "box": "msgData", "jp": "このデータは", "en": ""},
+{"id": "msgData_013", "box": "msgData", "jp": "まだバトルで使用できません。", "en": ""},
+{"id": "msgData_014", "box": "msgData", "jp": "データが壊れています", "en": ""}
+]

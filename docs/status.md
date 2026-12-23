@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Phase 3 (identity build) passed 2026-12-23:
-  `python -X utf8 -m pytest -q tests/test_identity.py tests/test_lz11.py` exits 0 (about 25 seconds).
+- **Phase:** 5. Engine spike and marker build, not started. Phase 4 (extract) passed 2026-12-24:
+  `python -X utf8 -m pytest -q tests/test_script.py` exits 0 (about 20 seconds).
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: notes in `docs/re/` (index: `docs/re/README.md`). Text is plain Shift-JIS in named files, the scenarios are
@@ -19,17 +19,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3: `tools/build.py` unpacks and repacks the image, byte-identical. All 3,078 LZ11 files, ARM9 and the three overlays
     also recompress byte for byte (`tools/lz11.py`, `tools/blz.py`). Files may grow and move: 56 debug scenes ran on an image
     with every file moved.
-- **Next, phase 4:** extract to `script/`. Layouts: `docs/re/text.md` (scenarios) and `docs/re/tables.md` (data files, code
-  strings, banner). `tests/test_recon.py` already walks them all. Done when every string round-trips and the text ranges are covered.
-- **Putting edits in:** `repack.repack(orig, files={name: bytes}, code={"arm9": bytes})` in `tools/build.py` compresses what needs it.
-  Code modules keep their length. All edits together may add 309 KB before the cartridge is full (`docs/re/layout.md`).
+  - Phase 4: `tools/script.py` extracts 23,510 strings to `script/` (184 JSON files), speakers included, and `tools/build.py` puts
+    every filled `en` back. All strings written back as their own translation give the original image. The coverage tests fail on
+    any string left out of `scenario/`, `data/` or code; the other files were scanned once and hold only pixel noise.
+- **Next, phase 5:** decide on the font and wider names, then a marker build: `build.build(orig, {id: text})` takes any text per
+  id, so markers need no change to `script/`. Measure a box for each `box` value (58) and set the width gate. Then fit
+  `tools/batches.py` from the skill: one entry per line (`script.dump`), `[n]` as the line break, `@..>` codes and `%s` as tokens.
+- **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`). Code strings and table fields keep
+  their size; `script.edits` names every line that does not fit.
 - **For phase 5 and later:**
-  - The speaker name plate and the name entry take full-width letters only, 10 at most; unit names have 12 bytes, other names 16;
-    message lines have 63 bytes including codes. See `docs/re/text.md`.
+  - The speaker plate, the battle's name plate (`enemydata`, 6 letters) and the name entry take full-width letters only. Any
+    character without a picture freezes the battle, so the build refuses it. Full English names need new plate code.
+  - Unit names have 12 bytes, other names 16; message lines have 63 bytes including codes. See `docs/re/text.md`.
+  - 1,321 names (`stage`, `characterdata`, `objectdata`, `namelist_enemy`) may never be drawn: see `docs/re/tables.md`, and let the
+    marker build decide before translating them.
   - Master tables and scripts are parsed into RAM: changed text needs a cold boot, never an old state.
   - Battle scripts load only in their own battle, so the viewer types them into the box of `battle_01`: right for width, but
     portraits and `@` timing are those of that box. Check a few in their real battle.
-  - `view.py --file` is the quickest way to try English wrapping before the build can insert text.
+  - `view.py --file` is the quickest way to try English wrapping without a build.
 - **Not reachable in one console:** the wireless battle (scene 10) stays black without a partner, and the Wi-Fi shop stops at its
   connect prompt. Their text must be checked from the files.
 - **Open bugs:** none.

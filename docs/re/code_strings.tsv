@@ -1,14 +1,14 @@
 binary	address	refs	kind	text
-arm9	0205c858	9	text	あ
+arm9	0205c858	9	key	あ
 arm9	0205d708	1	text	メッセージの速度です　　　　　　
 arm9	0206ae08	1	text	タクミ
 arm9	0206ae0f	1	text	リティナガーズ
-arm9	0206f7c0	6	text	　
-arm9	0206f7c3	2	text	大文字
-arm9	0206f7ca	2	text	小文字
-arm9	0206f7d1	1	text	゛
-arm9	0206f7d4	1	text	゜
-arm9	0206f7d7	2	text	空白
+arm9	0206f7c0	6	key	　
+arm9	0206f7c3	2	key	大文字
+arm9	0206f7ca	2	key	小文字
+arm9	0206f7d1	1	key	゛
+arm9	0206f7d4	1	key	゜
+arm9	0206f7d7	2	key	空白
 arm9	0206fc05	1	debug	バストアップ[%d]: アニメーション終了\n
 arm9	0206fc2b	1	debug	バストアップ[%d]: キャラ消去\n
 arm9	0206fc49	1	debug	バストアップ[%d]: キャラ(%d)ロード\n

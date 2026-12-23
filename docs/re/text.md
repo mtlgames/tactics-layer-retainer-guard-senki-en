@@ -29,6 +29,9 @@ Stored advance: ASCII 6 (Font12) and 5 (Font10) for every letter, full-width 12 
 - Loader `02027ae0`, event parser `02027894`, opcode factory `02026648` (0x00-0x65), runner `02027944`. Each command is an
   object: vtable +8 parses its arguments, +0x20 runs it. The raw file is freed after parsing, so nothing can hold a byte
   offset into it. The lengths in ARGS came from running those parsers over all files in an emulated CPU.
+- `04` names the speaker of the messages after it: its last two bytes are a line number of `namelist.dat` (1 = the hero).
+  Every message has one before it in its event. (verified: played `story_003_01`; the plate changed as the files say. The
+  viewer does not run `04`, so its name plate stays on the first speaker.)
 
 **Limits:** `01` copies each line into a 64-byte buffer (`0202cbac`), codes included: 63 bytes at most. `02` copies each
 option with a limit of 0x22 bytes (`0202b7c8`). A longer line needs a code change.
@@ -64,8 +67,12 @@ The dialogue renderers multiply a **byte count** by 6 and ignore the font's adva
 or 32 half-width characters. A proportional font means changing that arithmetic in both dialogue functions.
 
 **Name plate:** full-width characters only, and only the 244 that have a picture (kana, A-Z, a-z, 0-9, I-X, a few signs;
-full-width space is skipped). A name longer than 10 letters, or half-width text, needs a code change. The same applies to
-the name-entry screen, whose keyboards are pictures (`bg/hiragana`, `katakana`, `eisuu_large`, `eisuu_small`) over the
-kana tables at `0205ee9a` and `0205ef5a`.
+full-width space is skipped). A name longer than 10 letters, or half-width text, needs a code change. The battle's status
+plate works the same way, for `enemydata` names, the player's own units included. There a character without a picture
+**freezes the battle** (verified: `enemydata_001` as `Lisa` and as 魚人 froze `fight_deploy`, `Ｌｉｓａ` drew), so
+`tools/script.py` refuses one. The same limit applies to the name-entry screen, whose keyboards are pictures (`bg/hiragana`, `katakana`, `eisuu_large`, `eisuu_small`) over the key
+table at `0205c858`: 8 pages of 66 keys, 7 bytes each (three pages of hiragana, three of katakana, capitals, small letters).
+The keys `大文字`, `小文字`, `空白`, `゛`, `゜` and the blank are compared (`02016b18`) with the strings at `0206f7c0`, so a
+change must be made in both places. The sorted characters around `0205d900`-`0206a600` are a Unicode to Shift-JIS table.
 
 Not yet traced: which functions draw item lists, help lines, the prologue crawl and the staff roll (phase 5, marker build).

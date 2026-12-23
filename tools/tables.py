@@ -25,8 +25,8 @@ TABLES = {
     "data/character/characterdata*.dat": (47, {"name": (0x00, 12, 1)}),
 }
 # data/stage/stage*.dat: 16-byte developer label (S2, F1:..., not seen on screen), header, unit count at 0x25, then
-# 25-byte units whose first 12 bytes are the name.
-STAGE_COUNT, STAGE_UNITS, STAGE_UNIT, STAGE_NAME = 0x25, 0x26, 25, 12
+# 25-byte units, u8 object count, 15-byte objects. Units and objects start with a 12-byte name.
+STAGE_COUNT, STAGE_UNITS, STAGE_UNIT, STAGE_OBJECT, STAGE_NAME = 0x25, 0x26, 25, 15, 12
 
 # One string per CRLF-ended line, addressed by line number.
 LISTS = ["data/namelist.dat", "data/namelist_enemy.dat"] + [f"data/msg/{n}.dat" for n in (
@@ -88,12 +88,27 @@ def scenario(d):
     return events
 
 
+def layout(name):
+    return next((v for k, v in TABLES.items() if re.fullmatch(re.escape(k).replace(r"\*", r"\d+"), name)), None)
+
+
+def has_fields(name):
+    return name.startswith("data/stage/") or layout(name) is not None
+
+
 def fields(name, d):
-    """[(record, field, line, offset, bytes)] of one table file; the raw fixed-width field, NUL padding included."""
+    """[(record, field, line, offset, bytes)] of one table file; the raw fixed-width field, NUL padding included.
+    StopIteration for a file without a layout."""
     if name.startswith("data/stage/"):
-        ends = [STAGE_UNITS + i * STAGE_UNIT for i in range(d[STAGE_COUNT])]
-        return [(-1, "label", 0, 0, d[:16])] + [(i, "name", 0, o, d[o:o + STAGE_NAME]) for i, o in enumerate(ends)]
-    size, spec = next(v for k, v in TABLES.items() if re.fullmatch(re.escape(k).replace(r"\*", r"\d+"), name))
+        end = STAGE_UNITS + d[STAGE_COUNT] * STAGE_UNIT  # of the units; the object count is here
+        if end + 1 + d[end] * STAGE_OBJECT != len(d):
+            raise ValueError(f"{name}: objects do not end the file")
+        at = [(i, "name", STAGE_UNITS + i * STAGE_UNIT) for i in range(d[STAGE_COUNT])]
+        at += [(i, "object", end + 1 + i * STAGE_OBJECT) for i in range(d[end])]
+        return [(-1, "label", 0, 0, d[:16])] + [(i, f, 0, o, d[o:o + STAGE_NAME]) for i, f, o in at]
+    if not layout(name):
+        raise StopIteration(name)
+    size, spec = layout(name)
     if len(d) % size:
         raise ValueError(f"{name}: {len(d)} bytes is not a multiple of {size:#x}")
     return [(r, f, i, r * size + at + i * n, d[r * size + at + i * n:r * size + at + i * n + n])

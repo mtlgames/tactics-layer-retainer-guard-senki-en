@@ -26,11 +26,17 @@ file; the item, skill, weapon, armour and cloth getters copy them to 21- and 41-
 | staffrolldata | 0xB8 | 125 | 9 fields of 20 |
 | enemy/enemydata000..377 | 62 | 1 each | name, **12** bytes |
 | character/characterdata000..083 | 47 | 1 each | name, 12 bytes |
-| stage/stage000..071 | see tables.py | - | 16-byte developer label, then units of 25 bytes, name 12 |
+| stage/stage000..071 | see tables.py | - | 16-byte developer label, units of 25 bytes, name 12; then u8 count and objects of 15 bytes, name 12 |
+| object/objectdata000..005 | 0x1A | 1 each | never loaded (no path to them in code): old copies of objectdata |
 
 A 12-byte name holds 11 half-width letters (12 if the reader does not need the NUL: untested). Longer names or lines mean
-bigger records, so new sizes in the loaders. Whether the names in the stage files are drawn or only compared is unknown:
-find out before translating them, and keep them equal to the enemy and character files.
+bigger records, so new sizes in the loaders.
+
+**Which names are drawn** (verified with a marker name per source, in the battle status, attack preview and play data):
+the battle plate shows `enemydata`, in full-width letters only, so 12 bytes are 6 letters. `characterdata`, `stage`,
+`objectdata` and `namelist_enemy` did not show on those screens, and changing them broke nothing. The stage names look
+like developer notes (`EV_リサ`, `出撃配置`). Let the marker build confirm it before anyone translates them. The play data
+takes its names from `Playdata_Chara`.
 
 ## Line lists (`namelist`, `namelist_enemy`, 18 files in `data/msg/`)
 CRLF-separated Shift-JIS, addressed by line number: never add or drop a line. Some hold `%s` and `%d`, and `msgDialog` has
@@ -39,7 +45,8 @@ bare 0x0A bytes as line breaks inside an entry. `namelist` is read as 142 lines 
 
 ## Strings in code
 `docs/re/code_strings.tsv`: 98 rows (binary, address, pointer count, kind, text). Kinds: `text` to translate, `wifi`
-connection errors in overlay 0, `debug` log lines never drawn, `data` not text. The eleven battlefield names at
+connection errors in overlay 0, `debug` log lines never drawn, `key` name-entry keys compared by code (text.md), `data` not
+text. Strings follow each other without gaps, so English in place gets the Japanese byte length; longer needs moving. The eleven battlefield names at
 `020bb698` in overlay 2 are 16-byte slots reached through one base pointer, so only the first has a reference.
 
 ## Elsewhere

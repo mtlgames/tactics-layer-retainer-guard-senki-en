@@ -1,0 +1,23 @@
+[
+{"id": "msgWorldMap_000", "box": "msgWorldMap", "jp": "移動する場所を選択してください", "en": ""},
+{"id": "msgWorldMap_002", "box": "msgWorldMap", "jp": "いらっしゃい。", "en": ""},
+{"id": "msgWorldMap_004", "box": "msgWorldMap", "jp": "どれが欲しいんだい？", "en": ""},
+{"id": "msgWorldMap_006", "box": "msgWorldMap", "jp": "それを買うのかい？", "en": ""},
+{"id": "msgWorldMap_008", "box": "msgWorldMap", "jp": "どれを売りたいんだい。", "en": ""},
+{"id": "msgWorldMap_010", "box": "msgWorldMap", "jp": "それを売るのかい？", "en": ""},
+{"id": "msgWorldMap_012", "box": "msgWorldMap", "jp": "よくきたわね。", "en": ""},
+{"id": "msgWorldMap_014", "box": "msgWorldMap", "jp": "好きなものを選びなさい。", "en": ""},
+{"id": "msgWorldMap_016", "box": "msgWorldMap", "jp": "それでいいの？", "en": ""},
+{"id": "msgWorldMap_018", "box": "msgWorldMap", "jp": "いらないものを選びなさい。", "en": ""},
+{"id": "msgWorldMap_020", "box": "msgWorldMap", "jp": "それでいいの？", "en": ""},
+{"id": "msgWorldMap_022", "box": "msgWorldMap", "jp": "いらっしゃ～い。", "en": ""},
+{"id": "msgWorldMap_024", "box": "msgWorldMap", "jp": "何が欲しいのかしらぁ～ん。", "en": ""},
+{"id": "msgWorldMap_026", "box": "msgWorldMap", "jp": "本当にそれだけで、", "en": ""},
+{"id": "msgWorldMap_027", "box": "msgWorldMap", "jp": "いいのぉ～ん？", "en": ""},
+{"id": "msgWorldMap_028", "box": "msgWorldMap", "jp": "何を売ってくれるのかしらぁ～ん。", "en": ""},
+{"id": "msgWorldMap_030", "box": "msgWorldMap", "jp": "それを売ってくれるのぉ～ん？", "en": ""},
+{"id": "msgWorldMap_032", "box": "msgWorldMap", "jp": "その場所でよいのじゃな？", "en": ""},
+{"id": "msgWorldMap_034", "box": "msgWorldMap", "jp": "%sに参加するんだな？", "en": ""},
+{"id": "msgWorldMap_036", "box": "msgWorldMap", "jp": "よく来たな。", "en": ""},
+{"id": "msgWorldMap_038", "box": "msgWorldMap", "jp": "出場者を選択してください。", "en": ""}
+]

@@ -3,6 +3,7 @@
 repack(orig, files={"data/x.dat": bytes}, code={"arm9": bytes, "ov1": bytes}) -> image
     files: contents as the game uses them; a file stored as LZ11 is compressed again here
     code:  the whole module, decompressed ("arm9", "ov0", "ov1", "ov2")
+    banner: the icon and titles block, checksum included
 
 Files may change size: every later file moves and the file table follows. Growing a code module into the RAM after it is
 not handled: ARM9 and the overlays must keep their length (new code goes to the hook space in docs/re/layout.md)."""
@@ -66,8 +67,10 @@ def set_code(rom, name, d):
     rom.files[n] = stored
 
 
-def repack(orig, files=None, code=None):
+def repack(orig, files=None, code=None, banner=None):
     rom = ndspy.rom.NintendoDSRom(orig)
+    if banner:
+        rom.iconBanner = banner
     for name, d in (files or {}).items():
         i = file_id(rom, name)
         rom.files[i] = lz11.compress(d) if is_lz(name, rom.files[i]) else bytes(d)
