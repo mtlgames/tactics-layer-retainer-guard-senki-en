@@ -13,4 +13,16 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
 - `graphics.md` Survey: after the sweep, compare the image files on disk with the sheet index. A bad path filter had left
   out six banner files here.
 - `emulator-qa.md`: a savestate can hold an already parsed script, so a text edit does not show until a cold boot.
+- `emulator-qa.md` Debug tool: `KEYS` is a global of `emu.py`'s Lua driver; a warp variable of that name breaks it ("bad
+  argument #1 to 'pairs'"). Name it something else (`PRESS` here).
+- `emulator-qa.md` Debug tool: `L.dump_ram` on the last frame, or on a frame that also takes a shot, ends in a Lua error.
+- `emulator-qa.md` Debug tool: a string viewer that logs "line drawn" can still show a black screen (the event expects a scene
+  around it). Take a shot every so often and fail the block when the box area is blank.
+- `emulator-qa.md` Debug tool: check that the viewer's ids belong to the scenario asked for. A set-up event here jumped to
+  another scenario inside the loader, and the viewer drew that one's lines without an error.
+- `emulator-qa.md` Debug tool: pick scene flags from two runs. Contests draw entrants at random, and a flag from one run failed.
+- `emulator-qa.md` Debug tool: to find a scene's flag, dump RAM at the end of every scene and take the still words that no
+  other scene of the kind shares (`tools/debug/flags.py`): 68 menus in minutes, no disassembly.
+- `emulator-qa.md` Saves: when the save is bit-packed under a CRC, poke the running game and let it save.
+- `platform-nds.md`: a blank `--sav` must have the chip's real size (8 KB here). At 256 KB the game rejects its own save.
 - `setup.md`: Git Bash rewrites an argument like `/map/` into a Windows path. Leave out the leading slash.

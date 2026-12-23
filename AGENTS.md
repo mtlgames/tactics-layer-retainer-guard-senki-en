@@ -9,7 +9,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Read the ROM: `python -X utf8 tools/unpack.py` -> work/unpack; then `tools/armdis.py` (code, xrefs), `tools/nitro.py sheets` (pictures)
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua`, `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE=[[battle_03]]" --frames 1500 --sheet --shot-every 150` (any scene of `tools/debug/scenes.tsv`; options in the script's header; never ask the user to play to a scene)
+- Viewer:   `python -X utf8 tools/debug/view.py 005_01_068 --shots` (any line in the game's own box; scenario numbers, `all`, or `--file my.tsv`)
+- Saves:    `python -X utf8 tools/debug/save.py NAME --all --money 99999999` (edited save, written by the game itself)
+- Debug tool check: `python -X utf8 tools/debug/check.py` (every scene, saves, viewer sample; run after engine changes)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

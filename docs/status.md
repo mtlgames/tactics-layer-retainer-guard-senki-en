@@ -2,21 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phase 1 (recon) passed 2026-12-23: `python -X utf8 -m pytest -q tests/test_recon.py`
-  exits 0.
+- **Phase:** 3. Identity build, not started. Phase 2 (debug tool) passed 2026-12-23: `python -X utf8 tools/debug/check.py`
+  exits 0 (about 7 minutes: 280 scenes, 4 saves, viewer sample).
 - **Done:**
   - Phase 0: repo, build, check, emulator. `tools/build.py` still copies the original image.
   - Phase 1: notes in `docs/re/` (index: `docs/re/README.md`). Text is plain Shift-JIS in named files, the scenarios are
     uncompressed bytecode with no byte offsets, and the dialogue box already draws half-width English. 469 graphics-text
     rows are listed, 424 of them to redraw. No earlier English patch turned up in three web searches.
-- **Next, phase 2:** warp to any scenario, stage or menu from a cold boot. Leads:
-  - `02027ae0` loads `scenario/scenario%03d.dat` by number; `020205d4` loads `data/stage/stage%03d.dat`.
-  - `data/msg/chapter_title.dat` and `stagename.dat` give chapter and stage names to label the scenes.
-  - `scenario000.dat` holds the "skip this story scene?" choice. L or R skips story scenes in the game itself.
-  - `tools/routes/new_game.txt` goes from a cold boot to the prologue; then `--mash 20` for about 12,000 frames reaches the
-    first battle. A scenario is parsed when it loads, so states taken after that keep the old text.
-- **Engine work already known (phase 5):** the speaker name plate and the name entry take full-width letters only, 10 at
-  most; unit names have 12 bytes, other names 16; message lines have 63 bytes including codes. See `docs/re/text.md`.
+  - Phase 2: any scene from a cold boot. `docs/re/scenes.md` explains the game's scene and progress objects.
+    - `tools/debug/warp.lua`: 280 proven scenes in `scenes.tsv` (73 menus and battle screens, all story scenarios with a scene of
+      their own, 72 stages, 29 contests). Cheats: `ALL`, `GOD`, `WEAK`, `WIN`, `LOSE`, `EXP`, `SETVARS`, `POKE`.
+    - `tools/debug/view.py`: any of the 18,509 script lines, or your own text (`--file`), in the game's box.
+    - `tools/debug/save.py`: edited saves, written by the game itself. `--cases` makes the four stress saves.
+    - `tools/debug/explore.py`: many warps from a job file into one picture. `flags.py`, `scene_list.py`: rebuild the scene list.
+- **Next, phase 3:** unpack and repack with no edits, byte-identical. `ndsrom.py` from the skill does a byte-exact ndspy save.
+- **For phase 5 and later:**
+  - The speaker name plate and the name entry take full-width letters only, 10 at most; unit names have 12 bytes, other names 16;
+    message lines have 63 bytes including codes. See `docs/re/text.md`.
+  - Master tables and scripts are parsed into RAM: changed text needs a cold boot, never an old state.
+  - Battle scripts load only in their own battle, so the viewer types them into the box of `battle_01`: right for width, but
+    portraits and `@` timing are those of that box. Check a few in their real battle.
+  - `view.py --file` is the quickest way to try English wrapping before the build can insert text.
+- **Not reachable in one console:** the wireless battle (scene 10) stays black without a partner, and the Wi-Fi shop stops at its
+  connect prompt. Their text must be checked from the files.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocks.
   - Title spelling: the game's own location cards write リティナ as "Litina", so in-game text will use Litina (D9). Should the
