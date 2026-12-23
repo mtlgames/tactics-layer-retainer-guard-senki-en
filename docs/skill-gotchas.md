@@ -25,4 +25,10 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
   other scene of the kind shares (`tools/debug/flags.py`): 68 menus in minutes, no disassembly.
 - `emulator-qa.md` Saves: when the save is bit-packed under a CRC, poke the running game and let it save.
 - `platform-nds.md`: a blank `--sav` must have the chip's real size (8 KB here). At 256 KB the game rejects its own save.
+- `platform-nds.md` Compression: a retail LZ11 file came back byte-exact with: longest match, farthest on ties, distance 2 to 4096,
+  length to 0x10110, zero padding to 4 (3,078 of 3,078 files; `tools/lz11.py`, `bytes.find`, no C needed).
+- `platform-nds.md` Compression: ndspy's `codeCompression.compress` is not always byte-exact. It cuts at the best saving; the
+  original cuts after the first token where the unwritten data is shorter than the unread stream (`tools/blz.py`).
+- `platform-nds.md`: `ndsrom.py` proves only the image layer. Recompress every file and module too, and boot an image whose
+  files have all moved: both catch bugs before any English exists.
 - `setup.md`: Git Bash rewrites an argument like `/map/` into a Windows path. Leave out the leading slash.

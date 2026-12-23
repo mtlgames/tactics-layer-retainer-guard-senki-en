@@ -53,8 +53,8 @@ def lz11(d):
                 i += 2
             if disp + 1 > len(out):
                 raise ValueError("back-reference before start")
-            for _ in range(length):
-                out.append(out[-disp - 1])
+            src = out[-disp - 1:][:length]  # shorter than the match when it overlaps itself: then it repeats
+            out += (src * (length // len(src) + 1))[:length]
     return bytes(out[:n])
 
 
