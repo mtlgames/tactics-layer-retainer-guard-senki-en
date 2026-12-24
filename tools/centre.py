@@ -66,15 +66,15 @@ def lines(rows, bpp):
     return [r for r in out if r[0][3] >= 6]
 
 
-def measure(shot, rects, **how):
-    """[what is off] of the rects of one shot."""
+def measure(shot, rects, blank=0, **how):
+    """[what is off] of the rects of one shot; blank: empty columns that belong to the last letter."""
     _, _, bpp, rows = shot
     bad = []
     for rect, ink in rects:
         m = margins(rows, bpp, rect, **(how or {"ink": ink, "diff": 90}))
         if m is None:
             bad.append(f"{rect}: no text")
-        elif abs(m[0] - m[1]) > TOL:
+        elif min(abs(m[0] - m[1]), abs(m[0] - m[1] + blank)) > TOL:
             bad.append(f"{rect}: {m[0]} px left, {m[1]} px right")
     return bad
 
@@ -87,6 +87,7 @@ def load(path):
 def main():
     rows = [r for rs in script.load().values() for r in rs if r["en"]]
     choices = {r["id"]: r["en"].count(script.NL) + 1 for r in rows if r["box"] == "choice"}
+    ends = {r["id"]: r["en"] for r in rows}
     bad, seen = [], {}
     shots = {p.stem: p for p in (QA / "dlg").glob("*/*.png") if p.parent.name != "sheets"}
     for i, n in choices.items():
@@ -108,7 +109,9 @@ def main():
             here = rects or lines(shot[3], shot[2])
             if name == "town":  # some messages have one line
                 here = [r for r in here if margins(shot[3], shot[2], r[0], ink=BLACK, diff=90)] or here[:1]
-            bad += [f"{name} {p.stem}: {w}" for w in measure(shot, here)]
+            # the game centres by the letters' widths, and "?" ends in two empty columns
+            blank = 2 if ends.get(p.stem, "").endswith("?") else 0
+            bad += [f"{name} {p.stem}: {w}" for w in measure(shot, here, blank)]
             seen[name] = seen.get(name, 0) + 1
     files = sorted((QA / "tour/run/en").glob("resume_*/f[0-9]*.png"))
     if not files:

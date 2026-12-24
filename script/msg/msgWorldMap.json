@@ -1,5 +1,5 @@
 [
-{"id": "msgWorldMap_000", "box": "msgWorldMap", "jp": "移動する場所を選択してください", "en": "Select a place to go"},
+{"id": "msgWorldMap_000", "box": "msgWorldMap", "jp": "移動する場所を選択してください", "en": "Select a destination"},
 {"id": "msgWorldMap_002", "box": "msgWorldMap", "jp": "いらっしゃい。", "en": "Come on in, hon."},
 {"id": "msgWorldMap_004", "box": "msgWorldMap", "jp": "どれが欲しいんだい？", "en": "So, which one d'you want?"},
 {"id": "msgWorldMap_006", "box": "msgWorldMap", "jp": "それを買うのかい？", "en": "You're buyin' that one?"},

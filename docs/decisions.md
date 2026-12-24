@@ -39,3 +39,5 @@ D1-D8 come from the owner's standing answers in the harness prompt (2026-12-23),
 | D29 | 2026-12-25 | Job class ＯＬ | keep "OL", Office Lady | Office Lady: English readers do not know the abbreviation (not asked). |
 | D30 | 2026-12-25 | Contest button 出場 | Go On Stage, Join, Enter | Enter: every letter keeps its bars at three quarters of the size, and the judge asks "Why did you enter this contest?" (not asked). |
 | D31 | 2026-12-25 | 住宅街 on the town map | Residential Area in thin letters, Residential in bold | Residential on the map, like the other one-word labels; Residential Area on the plate and card (not asked). |
+| D32 | 2026-12-25 | Map name 平坂学園-屋上 | Hirasaka Academy Rooftop, Hirasaka Academy - Roof, Academy Rooftop | Academy Rooftop: the full name touches the border of the page of a suspended battle (not asked). |
+| D33 | 2026-12-25 | Town prompt 移動する場所を選択してください | Select a place to go, Select a destination | Select a destination: the small font has no room for the tails of p and g, so "place to go" read "Place to 90" (not asked). |

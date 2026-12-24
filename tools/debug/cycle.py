@@ -33,7 +33,8 @@ from pool import run_cmd  # noqa: E402
 
 GEAR = "u+be", "u+166", "u+16e", "s+2be"  # a unit's four skill numbers: every copy the battle keeps
 PLATE = (12, 8, 152, 28)  # the letters of the name plate
-EFFECT, SHAPE = 0xA8, 0xB0  # in a skill record: the effect (texts 2n and 2n+1 of msgPursuit1 and 2), the shape (msgRange)
+# in a skill record: effect and special effect (line 2n of msgPursuit1 and 2, line 2n+1 when the strength 4 bytes on is below 0), shape
+EFFECTS, SHAPE = (0xA0, 0xA8), 0xB0
 SKILL, SKILL_SIZE = 0x139AC, 0xD0  # the skill records in the progress object, from the name on; record 0 is "No Equipment"
 PART = 110  # entries per emulator run; the runs go side by side
 
@@ -63,9 +64,15 @@ def skills(fs):
 def effects(fs):
     for i in range(1, 190):
         yield f"effect_{i:03d}", f"c+{SKILL + i * SKILL_SIZE:x}={SKILL:08x}{SKILL_SIZE:x}"
-    for e in range(63):  # every effect and shape there is a text for, also those no skill has
-        yield f"code_{e:02d}", (f"c+{SKILL + SKILL_SIZE:x}={SKILL:08x}{SKILL_SIZE:x};g+{SKILL + EFFECT:x}={e:02x};"
-                                f"g+{SKILL + SHAPE:x}={e % 8:02x}")
+    have = {r["id"] for rs in script.load().values() for r in rs if r["en"] or r["jp"] == "-"}
+    for down in (0, 1):  # every effect and shape there is a text for, also those no skill has
+        for e in range(63):
+            codes = [e if f"msgPursuit{k}_{2 * e + down:03d}" in have else None for k in (1, 2)]
+            if codes != [None, None]:
+                pokes = [f"g+{SKILL + at:x}={(c or 0):02x}000000{'0100' if c is None or not down else 'ffff'}"
+                         for at, c in zip(EFFECTS, codes)]
+                yield f"code_{e:02d}{'_down' if down else ''}", ";".join(
+                    [f"c+{SKILL + SKILL_SIZE:x}={SKILL:08x}{SKILL_SIZE:x}", *pokes, f"g+{SKILL + SHAPE:x}={e % 8:02x}"])
 
 
 def read_effects(fs, shots, log):

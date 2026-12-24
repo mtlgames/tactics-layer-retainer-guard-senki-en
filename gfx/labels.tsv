@@ -11,9 +11,9 @@ common/Common_Battle	200,201	272+7	new	-	menu	bold	c	54	To Title
 common/Common_Battle	211,212	289+7	26,2,28,12	r222222222222	skip	bold/small	c	-	Skip
 common/Common_Battle	213,214	296+16	button	r444444448884	button	bold	c	-	B: Back
 common/Common_Battle	215,216	312+5	new	-	button	bold/small	l	34	Cancel
-common/Common_Battle	217,218	330+5	new	-	button	small	l	34	Undo
-common/Common_Battle	219,220	335+5	new	-	button	bold/small	l	34	Free
-common/Common_Battle	221,222	340+5	new	-	button	bold/small	l	34	Help
+common/Common_Battle	217,218	330+5	new	-	button	small	l+3	34	Undo
+common/Common_Battle	219,220	335+5	new	-	button	bold/small	l+3	34	Free
+common/Common_Battle	221,222	340+5	new	-	button	bold/small	l+3	34	Help
 common/Common_Battle	223,224	347+5	new	-	button	bold/small	l	34	Range
 common/Common_Battle	225,226	352+5	new	-	button	bold/small	l	34	Menu
 common/Common_Battle	227,228	359+4	new	-	button	small	l-3	34	Party
@@ -86,7 +86,7 @@ common/Common_Title	189,190	182+13	5,5,30,30	187=169+13/c34	square	big	c	-	No
 common/Common_Title	197,198	221+4	new	-	button	bold/small	l	34	Back
 common/Common_Title	199,200	238+5	new	-	button	bold/small	l	34	Cancel
 common/Common_Title	201,202	243+5	new	-	button	bold/small	l	34	Undo
-common/Common_Title	203,204	248+5	new	-	button	bold/small	l	34	Help
+common/Common_Title	203,204	248+5	new	-	button	bold/small	l+3	34	Help
 common/Common_Title	244-250	277+12	new	-	title	big	c	82	New Game
 common/Common_Title	251-257	314+12	new	-	title	big	c	82	Continue
 common/Common_Title	258-264	326+12	new	-	title	big	c	82	Resume
@@ -133,8 +133,8 @@ common/Common_Wireless	224,225	203+13	5,5,30,30	220=177+13/c34	square	big	c	-	OK
 common/Common_Wireless	226,227	216+13	5,5,30,30	220=177+13/c34	square	stamp	c	-	Start|Fight
 common/Common_Wireless	264,265	239+4	new	-	button	bold/small	l	34	Back
 common/Common_Wireless	266,267	256+5	new	-	button	bold/small	l	34	Cancel
-common/Common_Wireless	268,269	261+5	new	-	button	small	l	34	Undo
-common/Common_Wireless	272,273	266+5	new	-	button	bold/small	l	34	Help
+common/Common_Wireless	268,269	261+5	new	-	button	small	l+3	34	Undo
+common/Common_Wireless	272,273	266+5	new	-	button	bold/small	l+3	34	Help
 common/Common_Wireless	278,279	273+4	new	-	button	small	l-3	34	Party
 common/Common_Wireless	382,383	286+1	1,1,6,6	c1	icon	sign	c	-	\
 common/Common_Wireless	388,389	287+16	button	r444444448884	button	bold/small	c	-	B: Attack
@@ -256,9 +256,9 @@ common/Subtitle	137	371+10	new	-	place	bold/small/tiny	l^-2	120	Gamerssu
 common/Subtitle	138	381+10	new	-	place	bold/small/tiny	l	120	Event Hall
 common/Subtitle	139	391+6	new	-	place	bold/small/tiny	l	120	Riverbank
 common/Subtitle	140	397+16	new	-	place	bold/small/tiny	l	120	Cafe Don Quixote
-common/Subtitle	141	413+5	new	-	place	bold/small/tiny	l	120	Residential Area
+common/Subtitle	141	413+5	new	-	place	bold/small/tiny	l^-1	120	Residential Area
 common/Subtitle	142	418+7	new	-	place	bold/small/tiny	l	120	Akizuki Dojo
-common/Subtitle	143	425+9	new	-	place	bold/small/tiny	l	120	Hirasaka Library
+common/Subtitle	143	425+9	new	-	place	bold/small/tiny	l^-2	120	Hirasaka Library
 common/Subtitle	151	477+8	new	-	option	bold	l	72	Controls
 common/Subtitle	151	485+2	new	-	option	bold	c	32	High
 common/Subtitle	151	487+2	new	-	option	bold	c	32	Low
@@ -313,5 +313,5 @@ town/Sprite_Town	27	464+12	new	-	town	bold	c	84	Library
 town/Sprite_Town	30	524+8	new	-	town	bold	c	84	Park
 town/Sprite_Town	33	588+24	new	-	town	bold	c	84	Event Hall
 town/Sprite_Town	36	668+20	new	-	town	bold	c	84	Gamerssu
-town/Sprite_Town	39	736+12	new	-	town	bold	c	84	Electric Town
+town/Sprite_Town	39	736+12	new	-	town	bold	c-17	84	Electric Town
 town/Sprite_Town	42	796+28	new	-	town	bold	c	84	Laundry

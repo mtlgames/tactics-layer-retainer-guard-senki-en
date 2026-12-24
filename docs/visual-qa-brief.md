@@ -56,7 +56,18 @@ Not a defect, `ok`:
 - a portrait that belongs to someone else than the plate says, or an empty plate, in these lines of the original: 002_03_073,
   016_06_174, 018_05_071 to 018_05_092, 019_03_183 to 019_03_207, 020_01_272, 020_01_296, 029_02_008, 052_09_029, 059_04_018,
   103_09_053, 119_07_034, 119_14_020;
-- short tails: in the game's font "p" and "q" go one pixel below the line, "g" and "y" up to three. Not cut, in any row;
+- short tails: in the game's font "p" and "q" go one pixel below the line, "g" and "y" up to three. Not cut, in any row: a
+  tool has compared every letter of these boxes with the font, pixel by pixel;
+- "p", "q", "g" and "y" that stand on the line without any tail in the small font (help texts, lists, descriptions, prompts): capitals
+  fill all nine rows of that font, there is no row below them;
+- a town map label that jumps in smaller or thinner than it stands later, with a column of pixels missing: a quarter of a second,
+  the original's do the same;
+- "No Save Data" beside a name in the save slots of `sav_*`: these test saves are in episode 0, which no real save is; the empty slot
+  says "No data", as in the original;
+- the row of brown marks along the lower (and upper) edge of the data pages: the painted edge of the paper;
+- "Electric Town" left of the middle of its place: the map ends at its right;
+- a last line with only the hero's name in it (Takumi, Takumi-kun, Takumi-senpai): the player may enter eight wide letters, and
+  the line above has no room for those;
 - the plate at the top left of the town: "Actions Left" has no number inside a shop, the EVENT badges and the arrows cover names on
   the map, places at the edge of the map are cut there until it scrolls;
 - one frame while the next unit or costume loads: the name of the unit before, a half-drawn letter, a head without hair;

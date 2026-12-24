@@ -1,4 +1,4 @@
 [
-{"id": "000_00_204", "speaker": "", "box": "message", "jp": "[n]第１話をスキップしますか？", "en": "Skip Episode 1?"},
+{"id": "000_00_204", "speaker": "", "box": "message", "jp": "[n]第１話をスキップしますか？", "en": "[n]Skip Episode 1?"},
 {"id": "000_00_205", "speaker": "(choice)", "box": "choice", "jp": "スキップする。[n]スキップしない。", "en": "Skip it.[n]Don't skip it."}
 ]
