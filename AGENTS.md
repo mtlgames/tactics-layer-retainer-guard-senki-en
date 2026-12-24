@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Fresh clone: `git config core.hooksPath tools/hooks`; `pip install ndspy keystone-engine unicorn capstone pillow pytest`; `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5` (same for `xdelta3`, without `--version`)
 - Build:    `python -X utf8 tools/build.py`        -> build/tactics-layer_en.nds (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests, lint, boxes, polish list, only our files changed; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Read the ROM: `python -X utf8 tools/unpack.py` -> work/unpack; then `tools/armdis.py` (code, xrefs), `tools/nitro.py sheets` (pictures)
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)

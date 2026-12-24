@@ -34,6 +34,7 @@ def build(orig, english=None, with_engine=True):
     if with_engine:
         fs = unpack.files(rom)
         code["arm9"] = engine.install(code.get("arm9") or repack.get_code(rom, "arm9"), fs, pool)
+        code["ov2"] = bytes(engine.patched(code.get("ov2") or repack.get_code(rom, "ov2"), engine.OV2, engine.OV2_SITES))
         new |= {n: nftr.english(fs[n], size) for n, size in FONTS.items()}
         new = art.edits(fs, new | gfx.edits(fs))
     return repack.repack(orig, files=new, code=code, banner=banner)

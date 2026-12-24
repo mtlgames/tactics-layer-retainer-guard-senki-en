@@ -218,7 +218,7 @@ is the default.
 - STR上昇10% -> `STR +10%`. ＋　魅了 -> `+ Charm`. HP回復（小/中/大） -> restores a little / some / a lot of HP.
 - Names of items, equipment and skills: title case, no article, at most the letters the limit column gives. Real-world things get their
   everyday English name (布団たたき Futon Beater), puns get a pun. The same Japanese word has the same English in every table.
-- Monster species: モチ Mochi, カエル Frog, クリオネ Sea Angel, ひつじ巻き/羊巻き Sheep Roll, くわがた Stag Beetle (weapondata_095 "Stagbeetle 1 Arms": one pixel short, until phase 7's small letters), ヘビ魚/蛇魚 Snakefish, イッカク/一角獣 Narwhal,
+- Monster species: モチ Mochi, カエル Frog, クリオネ Sea Angel, ひつじ巻き/羊巻き Sheep Roll, くわがた Stag Beetle, ヘビ魚/蛇魚 Snakefish, イッカク/一角獣 Narwhal,
   イエティ Yeti, ギョジン/魚人 Fishman, ふくろう Owl. A number after it stays: `Mochi 1`.
 - Names of single monsters (enemydata, namelist_enemy) are jokes on food, bands and brands: use the known word when the katakana is one
   (キナコ Kinako, サーモン Salmon, ミカエル Michael), else Hepburn without macrons.

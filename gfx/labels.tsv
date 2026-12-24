@@ -165,59 +165,59 @@ common/Common_World	283,284	587+4	new	-	menu	big	l	66	123
 common/Common_World	285,286	591+4	new	-	menu	big	l	66	Delete
 common/Common_World	287,288	595+4	new	-	menu	big	l	66	OK
 # --- contest, lower screen
-common/Sub_Contest	170	103+5	new	-	class	bold/small/tiny	c	68	Grade Schooler
-common/Sub_Contest	171	108+5	new	-	class	bold/small/tiny	c	68	Middle Schooler
-common/Sub_Contest	172	113+5	new	-	class	bold/small/tiny	c	68	High Schooler
-common/Sub_Contest	173	118+5	new	-	class	bold/small/tiny	c	70	College Student
-common/Sub_Contest	174	123+5	new	-	class	bold/small/tiny	c	68	Photo Club
-common/Sub_Contest	175	128+5	new	-	class	bold/small/tiny	c	68	Art Club
-common/Sub_Contest	176	133+5	new	-	class	bold/small/tiny	c	68	Rich Girl
-common/Sub_Contest	177	138+5	new	-	class	bold/small/tiny	c	68	Shrine Maiden
-common/Sub_Contest	178	143+6	new	-	class	bold/small/tiny	c	68	Idol
-common/Sub_Contest	179	149+4	new	-	class	bold/small/tiny	c	68	Teacher
-common/Sub_Contest	180	153+5	new	-	class	bold/small/tiny	c	68	Nurse
-common/Sub_Contest	181	158+5	new	-	class	bold/small/tiny	c	68	Police Officer
-common/Sub_Contest	182	163+4	new	-	class	bold/small/tiny	c	68	Librarian
-common/Sub_Contest	184	171+5	new	-	class	bold/small/tiny	c	68	Part-Timer
-common/Sub_Contest	185	176+4	new	-	class	bold/small/tiny	c	68	Doctor
-common/Sub_Contest	186	180+4	new	-	class	bold/small/tiny	c	68	Housewife
+common/Sub_Contest	170	103+5	new	-	class	bold/small/tiny	l	68	Grade Schooler
+common/Sub_Contest	171	108+5	new	-	class	bold/small/tiny	l	68	Middle Schooler
+common/Sub_Contest	172	113+5	new	-	class	bold/small/tiny	l	68	High Schooler
+common/Sub_Contest	173	118+5	new	-	class	bold/small/tiny	l	70	College Student
+common/Sub_Contest	174	123+5	new	-	class	bold/small/tiny	l	68	Photo Club
+common/Sub_Contest	175	128+5	new	-	class	bold/small/tiny	l	68	Art Club
+common/Sub_Contest	176	133+5	new	-	class	bold/small/tiny	l	68	Rich Girl
+common/Sub_Contest	177	138+5	new	-	class	bold/small/tiny	l-12	68	Shrine Maiden
+common/Sub_Contest	178	143+6	new	-	class	bold/small/tiny	l+5	68	Idol
+common/Sub_Contest	179	149+4	new	-	class	bold/small/tiny	l-11	68	Teacher
+common/Sub_Contest	180	153+5	new	-	class	bold/small/tiny	l	68	Nurse
+common/Sub_Contest	181	158+5	new	-	class	bold/small/tiny	l	68	Police Officer
+common/Sub_Contest	182	163+4	new	-	class	bold/small/tiny	l-11	68	Librarian
+common/Sub_Contest	184	171+5	new	-	class	bold/small/tiny	l-5	68	Part-Timer
+common/Sub_Contest	185	176+4	new	-	class	bold/small/tiny	l-11	68	Doctor
+common/Sub_Contest	186	180+4	new	-	class	bold/small/tiny	l-11	68	Housewife
 common/Sub_Contest	199	205+10	69,5,8,7	c67	price	sign	c	-	\
 common/Sub_Contest	202	215+10	new	-	place	bold	l	120	Event Hall
 # --- lower screens
-common/Subcommon	117,152	144+5	new	-	class	bold/small/tiny	c	68	Grade Schooler
-common/Subcommon	118,153	149+5	new	-	class	bold/small/tiny	c	68	Middle Schooler
-common/Subcommon	119,154	154+5	new	-	class	bold/small/tiny	c	68	High Schooler
-common/Subcommon	120,155	159+5	new	-	class	bold/small/tiny	c	70	College Student
-common/Subcommon	121,156	164+5	new	-	class	bold/small/tiny	c	68	Photo Club
-common/Subcommon	122,157	169+5	new	-	class	bold/small/tiny	c	68	Art Club
-common/Subcommon	123,158	174+5	new	-	class	bold/small/tiny	c	68	Rich Girl
-common/Subcommon	124,159	179+4	new	-	class	bold/small/tiny	c	68	Shrine Maiden
-common/Subcommon	125,160	183+6	new	-	class	bold/small/tiny	c	68	Idol
-common/Subcommon	126,161	189+4	new	-	class	bold/small/tiny	c	68	Teacher
-common/Subcommon	127,162	193+5	new	-	class	bold/small/tiny	c	68	Nurse
-common/Subcommon	128,163	198+5	new	-	class	bold/small/tiny	c	68	Police Officer
-common/Subcommon	129,164	203+4	new	-	class	bold/small/tiny	c	68	Librarian
-common/Subcommon	131,166	211+5	new	-	class	bold/small/tiny	c	68	Part-Timer
-common/Subcommon	132,167	216+4	new	-	class	bold/small/tiny	c	68	Doctor
-common/Subcommon	133,168	220+4	new	-	class	bold/small/tiny	c	68	Housewife
-common/Subcommon	134,169	224+5	new	-	class	bold/small/tiny	c	68	Black Knight
-common/Subcommon	135,170	229+4	new	-	class	bold/small/tiny	c	68	Tyrant
-common/Subcommon	136,171	233+4	new	-	class	bold/small/tiny	c	68	Chaos
-common/Subcommon	137,172	237+4	new	-	class	bold/small/tiny	c	68	Asura
-common/Subcommon	138,173	241+4	new	-	class	bold/small/tiny	c	68	Glutton
-common/Subcommon	139,174	245+4	new	-	class	bold/small/tiny	c	68	Gale
-common/Subcommon	140,175	249+4	new	-	class	bold/small/tiny	c	68	Schemer
-common/Subcommon	141,176	253+4	new	-	class	bold/small/tiny	c	68	Enchantress
-common/Subcommon	142,177	257+4	new	-	class	bold/small/tiny	c	68	Mochi
-common/Subcommon	143,178	261+5	new	-	class	bold/small/tiny	c	68	Frog
-common/Subcommon	144,179	266+6	new	-	class	bold/small/tiny	c	68	Sea Angel
-common/Subcommon	145,180	272+2	new	-	class	bold/small/tiny	c	68	Sheep
-common/Subcommon	146,181	274+6	new	-	class	bold/small/tiny	c	68	Stag Beetle
-common/Subcommon	147,182	280+2	new	-	class	bold/small/tiny	c	68	Snake
-common/Subcommon	148,183	282+5	new	-	class	bold/small/tiny	c	68	Narwhal
-common/Subcommon	149,184	287+6	new	-	class	bold/small/tiny	c	68	Yeti
-common/Subcommon	150,185	293+4	new	-	class	bold/small/tiny	c	68	Fishman
-common/Subcommon	151,186	297+6	new	-	class	bold/small/tiny	c	68	Owl
+common/Subcommon	117,152	144+5	new	-	class	bold/small/tiny	l	68	Grade Schooler
+common/Subcommon	118,153	149+5	new	-	class	bold/small/tiny	l	68	Middle Schooler
+common/Subcommon	119,154	154+5	new	-	class	bold/small/tiny	l	68	High Schooler
+common/Subcommon	120,155	159+5	new	-	class	bold/small/tiny	l	70	College Student
+common/Subcommon	121,156	164+5	new	-	class	bold/small/tiny	l	68	Photo Club
+common/Subcommon	122,157	169+5	new	-	class	bold/small/tiny	l	68	Art Club
+common/Subcommon	123,158	174+5	new	-	class	bold/small/tiny	l	68	Rich Girl
+common/Subcommon	124,159	179+4	new	-	class	bold/small/tiny	l-4	68	Shrine Maiden
+common/Subcommon	125,160	183+6	new	-	class	bold/small/tiny	l-3	68	Idol
+common/Subcommon	126,161	189+4	new	-	class	bold/small/tiny	l-3	68	Teacher
+common/Subcommon	127,162	193+5	new	-	class	bold/small/tiny	l	68	Nurse
+common/Subcommon	128,163	198+5	new	-	class	bold/small/tiny	l	68	Police Officer
+common/Subcommon	129,164	203+4	new	-	class	bold/small/tiny	l-3	68	Librarian
+common/Subcommon	131,166	211+5	new	-	class	bold/small/tiny	l-5	68	Part-Timer
+common/Subcommon	132,167	216+4	new	-	class	bold/small/tiny	l-3	68	Doctor
+common/Subcommon	133,168	220+4	new	-	class	bold/small/tiny	l-3	68	Housewife
+common/Subcommon	134,169	224+5	new	-	class	bold/small/tiny	l	68	Black Knight
+common/Subcommon	135,170	229+4	new	-	class	bold/small/tiny	l-4	68	Tyrant
+common/Subcommon	136,171	233+4	new	-	class	bold/small/tiny	l-4	68	Chaos
+common/Subcommon	137,172	237+4	new	-	class	bold/small/tiny	l-4	68	Asura
+common/Subcommon	138,173	241+4	new	-	class	bold/small/tiny	l-4	68	Glutton
+common/Subcommon	139,174	245+4	new	-	class	bold/small/tiny	l-4	68	Gale
+common/Subcommon	140,175	249+4	new	-	class	bold/small/tiny	l-4	68	Schemer
+common/Subcommon	141,176	253+4	new	-	class	bold/small/tiny	l-4	68	Enchantress
+common/Subcommon	142,177	257+4	new	-	class	bold/small/tiny	l-5	68	Mochi
+common/Subcommon	143,178	261+5	new	-	class	bold/small/tiny	l-3	68	Frog
+common/Subcommon	144,179	266+6	new	-	class	bold/small/tiny	l-4	68	Sea Angel
+common/Subcommon	145,180	272+2	new	-	class	bold/small/tiny	l	68	Sheep
+common/Subcommon	146,181	274+6	new	-	class	bold/small/tiny	l-1	68	Stag Beetle
+common/Subcommon	147,182	280+2	new	-	class	bold/small/tiny	l	68	Snake
+common/Subcommon	148,183	282+5	new	-	class	bold/small/tiny	l	68	Narwhal
+common/Subcommon	149,184	287+6	new	-	class	bold/small/tiny	l-4	68	Yeti
+common/Subcommon	150,185	293+4	new	-	class	bold/small/tiny	l-4	68	Fishman
+common/Subcommon	151,186	297+6	new	-	class	bold/small/tiny	l-2	68	Owl
 common/Subcommon	207	415+8	new	-	option	bold	l	72	Controls
 common/Subcommon	207	423+2	new	-	option	bold	c	32	High
 common/Subcommon	207	425+2	new	-	option	bold	c	32	Low

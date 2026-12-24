@@ -2,9 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 (translate) passed 2026-12-24: `python -X utf8 tools/review.py check`
-  exits 0. It reads the review reports and verdicts in `work/` (not in git); a clone without them has to run
-  `tools/review.py batches` and `story` again.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 (insert, fit, check) passed 2026-12-24: `python -X utf8 tools/check.py`
+  exits 0. The phase 6 check (`tools/review.py check`) reads the review reports and verdicts in `work/` (not in git); a clone
+  without them has to run `tools/review.py batches` and `story` again. After any text change run `tools/review.py fixed`, and
+  `story CHAPTER` for the chapters it names: chapters 24 and 25 hold all tables and take the longest.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: notes in `docs/re/` (index: `docs/re/README.md`). Text is plain Shift-JIS in named files, the scenarios are
@@ -34,14 +35,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     dropped and two cards at odds with the map: fixed, and `review.py` now fails on any line it cannot read. Chapters 20 and 22
     to 25 were reviewed again: no Critical or Important. Seen in the built game: title, menus, name entry (all three keyboard pages
     type what they show), calendar, one location card, town, party, battle, three contests. The rest is for the phase 8 tour.
-- **Next, phase 7:**
-  1. Make `tools/check.py` the phase's one command: tests, `batches.py lint`, `textboxes.py`, `gfx.py rows`, `docs/polish.md` ticked,
-     and `romdiff.py` or its like for files (only the files we edit differ from the original).
-  2. Fix the header of party, contest and battle (top right): a long costume name such as "High Schooler" runs under its icon.
-     It is right-aligned with the icon at a fixed place: move the icon, or draw the name in small letters.
-  3. In the same place, small letters for costume names that are too wide, so that Space Knight Murasame, Space Samurai Masamune and
-     Earth Defense Force come back in full (D20). The same for "Stag Beetle 1 Arms" (`weapondata_095_name`, one pixel too wide).
-  4. Look at the "Actions Left" heading in the town (top left).
+  - Phase 7: `tools/check.py` runs the tests, `batches.py lint`, `textboxes.py` and the polish list at once (about 40 seconds).
+    `tests/test_changes.py` compares the built image with the original: only the files we edit differ and all of them do, code
+    changes only at listed places, every string reads back as its English, no Japanese is left in them. The costume name in the
+    status header no longer runs under its icon (`docs/re/engine.md`; seen in party, battle and contest). "Actions Left" is
+    right with its number (variable 117). The three short costume names stay (D21).
+- **Next, phase 8** (skill: `references/emulator-qa.md`):
+  1. Tour every scene of `tools/debug/scenes.tsv` and the dialogue in the game's box; sheets to the review agent
+     (`qa_gate.py`, `vqa.py`), then set the real command as the phase's check in `docs/status.json`.
+  2. The four stress saves (`tools/debug/save.py --cases`), `inkbox.py` for centred boxes, `textcover.py` for unseen strings.
+  3. Not seen yet: the costume labels of `common/Common_Title` (cells 308-, dark letters, still centred on the old word), and
+     `Stag Beetle 1 Arms` on an enemy's status screen (83 px, wider than the lists' 82 but it shows only there).
 - **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`): the 947 KB of dialogue may grow by about
   a third. The build stops with an error when the image is too big. `script.edits` names every line that does not fit.
 - **For phase 6 and later:**
@@ -54,7 +58,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `view.py --file` is the quickest way to try English wrapping without a build.
 - **Not reachable in one console:** the wireless battle (scene 10) stays black without a partner, and the Wi-Fi shop stops at its
   connect prompt. Their text must be checked from the files.
-- **Open bugs:** "High Schooler" under its icon (phase 7, item 2; shot: scene `party`).
+- **Open bugs:** none known.
 - **Waiting on the user:** nothing blocks.
   - Title spelling: the game's own location cards write リティナ as "Litina", so in-game text will use Litina (D9). Should the
     repo and README title change from "Ritina Guard Senki" to "Litina Guard Senki" as well? Until answered they stay.

@@ -64,7 +64,15 @@ SITES = [
     (0x02048D68, "bl #0x20047f0", "bl {%d}" % WIDEN),
     (0x02048D48, "mov r0, #6", "mov r0, #8"),
     (0x0204B1A4, "bl #0x20047f0", "bl {%d}" % NARROW),
+    # status screen, top right: the costume's icon and its name (common/Subcommon 117-) start 12 pixels further left
+    (0x02042388, "mov r1, #0xb2", "mov r1, #0xa6"),
+    (0x02042524, "mov r1, #0xb2", "mov r1, #0xa6"),
 ]
+OV2_SITES = [  # the same header on the contest's status screen
+    (0x0208CBAC, "mov r1, #0xb2", "mov r1, #0xa6"),
+    (0x0208D334, "mov r1, #0xb2", "mov r1, #0xa6"),
+]
+OV2 = 0x02084380
 HERO_LETTERS, TEAM_LETTERS = 8, 10
 
 # The name-entry keys: 8 pages of 66 (6 rows of 11), 7 bytes each. Tab かな shows pages 0-2, カナ 3-5, 英数 6 and 7. The
@@ -216,17 +224,23 @@ def block(fs, pool):
     return out, bss, {str(i): HEAP + 4 * i for i in range(NARROW + 1)}
 
 
-def install(arm9, fs, pool):
-    """The ARM9 module (decompressed) with the patches and the block."""
-    d = bytearray(arm9)
-    data, bss, hooks = block(fs, pool)
-    for addr, old, new in SITES:
-        at = addr - RAM
+def patched(code, base, sites, hooks=()):
+    """A module (decompressed, loaded at `base`) with the instructions of `sites` replaced."""
+    d = bytearray(code)
+    for addr, old, new in sites:
+        at = addr - base
         if d[at:at + 4] != asm(old, addr):
             raise ValueError(f"{addr:08x}: expected {old}, found {d[at:at + 4].hex()}")
-        for k, v in hooks.items():
+        for k, v in dict(hooks).items():
             new = new.replace("{%s}" % k, f"#{v:#x}")
         d[at:at + 4] = asm(new, addr)
+    return d
+
+
+def install(arm9, fs, pool):
+    """The ARM9 module (decompressed) with the patches and the block."""
+    data, bss, hooks = block(fs, pool)
+    d = patched(arm9, RAM, SITES, hooks)
     table = keys()
     d[KEYS - RAM:KEYS - RAM + len(table)] = table
     first, last, _ = struct.unpack_from("<3I", d, PARAMS)

@@ -121,7 +121,7 @@ def width(line, entry):
 
 def width_problems(entry, en):
     box, advance = measure()
-    out = [m for _, m in textboxes.problems([{"id": "", "box": entry["box"], "en": en}], advance, "en", box)]
+    out = [m for _, m in textboxes.problems([{"id": entry["id"], "box": entry["box"], "en": en}], advance, "en", box)]
     if entry["box"] == "message":
         out += [f"{len(line)} bytes with codes, a line holds {script.MESSAGE_BYTES}: {line}" for line in en.split(NEWLINE)
                 if len(line) > script.MESSAGE_BYTES]

@@ -39,6 +39,9 @@ JP_OVER = {  # id: why its Japanese may be wider than the box. Seen in the origi
     **dict.fromkeys(("004_06_306", "005_04_135", "007_01_146", "008_08_047", "009_06_058", "011_01_128", "013_10_016",
                      "018_07_335", "019_04_080", "020_04_165", "020_04_401", "182_03_015"),
                     "17 letters: the last one touches the edge of the screen in the original")}
+WIDER = {  # id: pixels its English may take, where a string never shows in the narrowest place of its box
+    "weapondata_095_name": 100,  # an enemy's weapon: the status screen only (x 156 to the edge), no shop and no bag
+}
 
 
 def boxes():
@@ -78,6 +81,7 @@ def problems(rows, advance, field="en", box=None):
         if not r[field] or r["box"] not in box or r["box"] == "banner":
             continue
         px, count, size, _ = box[r["box"]]
+        px = WIDER.get(r["id"], px)
         lines = r[field].split(script.NL)
         if len(lines) > count:
             out.append((r["id"], f"{len(lines)} lines, {r['box']} has {count}"))

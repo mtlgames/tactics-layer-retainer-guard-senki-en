@@ -44,6 +44,12 @@ The editor works on two-byte letters. `widen` turns the stored half-width name i
 turns it back when it closes. The hero may have 8 letters (6 before), the team 10. The key table holds Latin letters on every
 page, and the keyboard pictures show the same letters (`tools/letter.py`): change one, change the other.
 
+## Status header
+Top right on the status screens: the costume's icon and its name, a sprite (`common/Subcommon` 117-151, in contests
+`common/Sub_Contest`). Both are placed at x 178 by four instructions, `02042388` and `02042524` in ARM9 (party, battle),
+`0208cbac` and `0208d334` in ov2 (contest); they say 166 now. Each name starts 18 pixels in, behind the icon (`l+N` in
+`gfx/labels.tsv`), and the longest ends at x 252. `tools/debug/spritelog.lua` logs which code gives a sprite its cell and place.
+
 ## Heap room
 Free heap in RAM dumps of the marker build (`tools/debug/heap.py`, block in place, 2026-12-24): battle of stage 50 764 KB,
 battle of stage 0 980 KB, bag 1,060 KB, story 1,145 KB, party 1,203 KB, town and shops 1,260 KB, contest 1,300 KB, title
