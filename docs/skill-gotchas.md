@@ -40,3 +40,13 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
   English name in every plate early, and make the inserter refuse the others.
 - `emulator-qa.md`: two DeSmuME runs of one ROM differ frame by frame, so equal shots are no proof that a string is unused.
   Run the original twice as a control and look for marker names instead.
+- `platform-nds.md`: DeSmuME's exec hooks miss calls on the JIT core. Run hook scripts with `emu.py --debugger` (about ten times
+  slower), and plain tours without it.
+- `platform-nds.md`: formatted strings live on the stack in DTCM (`027exxxx`), so a string logger must not accept main RAM only.
+- `pipeline.md` Marker: the SDK's text canvas has one low-level draw function. One hook there logs place, alignment and text of every
+  string, which gives the box list faster than reading shots.
+- `pipeline.md` Marker: a window that needs a second console, progress or a broken save opens by forcing one register at its jump
+  table (`tools/debug/force.lua`).
+- `pipeline.md` Marker: a marker with every line full can be bigger than the cartridge. Fill one dialogue in four.
+- `emulator-qa.md`: several projects may run emulators on one machine. Cap workers at half the cores, and tests that load the ROM
+  at six: fifteen at once ended in MemoryError.

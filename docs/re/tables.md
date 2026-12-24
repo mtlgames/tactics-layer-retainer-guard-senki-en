@@ -29,14 +29,19 @@ file; the item, skill, weapon, armour and cloth getters copy them to 21- and 41-
 | stage/stage000..071 | see tables.py | - | 16-byte developer label, units of 25 bytes, name 12; then u8 count and objects of 15 bytes, name 12 |
 | object/objectdata000..005 | 0x1A | 1 each | never loaded (no path to them in code): old copies of objectdata |
 
-A 12-byte name holds 11 half-width letters (12 if the reader does not need the NUL: untested). Longer names or lines mean
-bigger records, so new sizes in the loaders.
+A 12-byte name holds 11 half-width letters (12 if the reader does not need the NUL: untested). Longer names or lines go to
+the string pool (engine.md); the record keeps its size.
 
-**Which names are drawn** (verified with a marker name per source, in the battle status, attack preview and play data):
-the battle plate shows `enemydata`, in full-width letters only, so 12 bytes are 6 letters. `characterdata`, `stage`,
-`objectdata` and `namelist_enemy` did not show on those screens, and changing them broke nothing. The stage names look
-like developer notes (`EV_リサ`, `出撃配置`). Let the marker build confirm it before anyone translates them. The play data
-takes its names from `Playdata_Chara`.
+**Which names are drawn** (verified in phase 5 with the marker build and the plate hook of `tools/debug/drawlog.lua`):
+- Story stages (0, 13, 36) show `enemydata` on the battle plate. Free battles (41, 50) show `namelist_enemy`: set-up
+  (`0209ed44` in overlay 1) copies a random line, 16 bytes, over the enemy's name.
+- `stage` names and objects, `characterdata` and `objectdata` are developer's labels (`EV_リサ`, `出撃配置`, `オウマ最終`,
+  `S18-石柱`) and stay out of the script (`LABELS` in `tools/script.py`). They are in RAM during a battle, but no plate or text
+  showed one: cursor sweeps over stages 0, 13, 36, 41 and 50, and 75 menu scenes. With the object of stage 36 loaded, a read
+  watch on its name saw no read. `characterdata` rests on the scenes alone.
+- The play data takes its names from `Playdata_Chara`, the kana one (`.short`) in the list and on the plate. No screen was seen
+  to draw the full name; it stays in the script because it gives the characters' real names.
+- `data/msg/msgWiFi.dat` has no path to it in any code module: never loaded, not in the script.
 
 ## Line lists (`namelist`, `namelist_enemy`, 18 files in `data/msg/`)
 CRLF-separated Shift-JIS, addressed by line number: never add or drop a line. Some hold `%s` and `%d`, and `msgDialog` has

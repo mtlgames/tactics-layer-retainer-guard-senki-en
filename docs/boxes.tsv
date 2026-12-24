@@ -1,0 +1,81 @@
+# One row per text box: name, wrap (px: tools/textboxes.py owns the width), widest line in pixels, a shot of it, a note.
+# The note names the font, the number of lines and where the text starts; x and y are screen pixels, "middle N" = centred on N.
+# Positions: tools/debug/drawlog.py. Right edges: read off shots of the marker ROM. Shots: tools/debug/boxshots.py makes them again.
+message	px	192	work/qa/shots/message.png	Font12, 3 lines, 192 px: x 56, 14 apart, beside the portrait. Centred without one
+choice	px	180	work/qa/shots/choice.png	Font12, 5 lines, 180 px: one button a line, middle 128
+msgDialog	px	240	work/qa/shots/msgDialog.png	Font12, 2 lines, 240 px: middle 128, band across the screen
+msgData	px	240	work/qa/shots/msgData.png	Font12, 1 line, 240 px: middle 128, band across the screen
+msgDataError	px	246	work/qa/shots/msgDataError.png	Font12, 1 line, 246 px: middle 128, six lines from y 24, 16 apart
+msgDataOption	px	244	work/qa/shots/msgDataOption.png	Font12, 1 line, 244 px: x 4, y 154 and 168
+notice	px	240	work/qa/shots/notice.png	Font12, 4 lines, 240 px: middle 128, middle of the screen
+wifi	px	240	work/qa/shots/notice.png	Font12, 5 lines, 240 px: middle 128, y 24, 46 or 96 (read from the code at 020ca9c4, 020cace4, 020cb270: it needs a network). The shot is the same kind of band
+wifi_code	px	240	work/qa/shots/notice.png	Font12, 1 line, 240 px: middle 128, y 112 (read from the code at 020cad60). The shot is the same kind of band
+msgWireless	px	240	work/qa/shots/room_title.png	Font12, 1 line, 240 px: middle 128, y 96 (read from the code at 02087c00, 0208a050: it needs a second console)
+room_title	px	100	work/qa/shots/room_title.png	Font12, 1 line, 100 px: x 16, y 13
+room_wait	px	150	work/qa/shots/room_title.png	Font12, 1 line, 150 px: x 80, y 96 (read from the code at 02098f0c: it needs a second console)
+room_prompt	px	240	work/qa/shots/room_title.png	Font12, 1 line, 240 px: middle 128, y 154 (read from the code at 020999c0: it needs a second console)
+battlefield	px	80	work/qa/shots/room_title.png	Font12, 1 line, 80 px: list of the room window (read from the code at 020999dc: it needs a second console)
+option_sample	px	120	work/qa/shots/msgDataOption.png	Font12, 1 line, 120 px: x 108, the message-speed sample
+hero	px	48	work/qa/shots/hero.png	Font12, 1 line, 48 px: the hero's default name, at most 8 letters
+team	px	118	work/qa/shots/team.png	Font12, 1 line, 118 px: the team's default name on its plate
+prize	px	240	work/qa/shots/msgDialog.png	Font12, 1 line, 240 px: contest prize, the band of msgDialog (read from the code at 02087d58)
+skills_full	px	216	work/qa/shots/msgDialog.png	Font10, 1 line, 216 px: x 32, y 90 in a band across the screen (read from the code at 02096a6c)
+event_title	px	122	work/qa/shots/event_title.png	Font12, 1 line, 122 px: x 32, list of the event data
+event_help	px	205	work/qa/shots/event_title.png	Font10, 1 line, 205 px: x 28, help of an event not seen yet
+chapter_title	px	240	work/qa/shots/chapter_title.png	Font12, 1 line, 240 px: middle 128, save slot
+mapname	px	144	work/qa/shots/mapname.png	Font12, 1 line, 144 px: middle 172, suspended battle, paper ends at 246
+stagename	px	240	work/qa/shots/mapname.png	Font12, 1 line, 240 px: middle 128, y 64, suspended battle
+prologue	px	240	work/qa/shots/prologue.png	Font12, 1 line, 240 px: middle 128
+staffrolldata.lines	px	120	work/qa/shots/staffrolldata.lines.png	Font12, 9 lines, 120 px: the 128 px column beside the picture, slides in from the side
+posdata.desc	px	240	work/qa/shots/posdata.desc.png	Font10, 2 lines, 240 px: x 4, help of a place in town
+msgWorldMap	px	240	work/qa/shots/msgWorldMap.png	Font12, 1 line, 240 px: x 4 or middle 128, y 154 and 168
+msgMission	px	200	work/qa/shots/msgMission.png	Font12, 1 line, 200 px: middle 144 (to win) and middle 112 (to lose)
+namelist	px	86	work/qa/shots/message.png	Font12, 1 line, 86 px: speaker plate
+namelist_enemy	px	84	work/qa/shots/namelist_enemy.png	Font12, 1 line, 84 px: plate of a unit, 110 px in battle, 84 px in lists
+enemydata.name	px	84	work/qa/shots/enemydata.name.png	Font12, 1 line, 84 px: plate of a unit, 110 px in battle, 84 px in lists
+contestcharadata.name	px	84	work/qa/shots/contestcharadata.name.png	Font12, 1 line, 84 px: plate of a contestant
+contestdata.name	px	96	work/qa/shots/contestdata.name.png	Font12, 1 line, 96 px: x 25, contest list
+contestdata.desc	px	240	work/qa/shots/contestdata.name.png	Font12, 3 lines, 240 px: x 14, help of the contest list
+contestdata.intro	px	192	work/qa/shots/contestdata.intro.png	Font12, 3 lines, 192 px: x 56, beside the host
+judge.intro	px	192	work/qa/shots/judge.intro.png	Font12, 3 lines, 192 px: x 56, beside the judge
+judge.comment	px	192	work/qa/shots/judge.intro.png	Font12, 3 lines, 192 px: x 56, beside the judge
+msgJudge	px	192	work/qa/shots/judge.intro.png	Font12, 1 line, 192 px: x 56, y 144, 158 and 172, beside the host
+questiondata.question	px	192	work/qa/shots/questiondata.question.png	Font12, 3 lines, 192 px: x 56, beside the judge
+questiondata.answer1	px	180	work/qa/shots/questiondata.question.png	Font12, 1 line, 180 px: middle 128, button
+questiondata.answer2	px	180	work/qa/shots/questiondata.question.png	Font12, 1 line, 180 px: middle 128, button
+questiondata.answer3	px	180	work/qa/shots/questiondata.question.png	Font12, 1 line, 180 px: middle 128, button
+freemapdata.name	px	96	work/qa/shots/freemapdata.name.png	Font12, 1 line, 96 px: x 25, free battle list
+freemapdata.desc	px	240	work/qa/shots/freemapdata.name.png	Font12, 3 lines, 240 px: x 14, help of the free battle list
+weapondata.name	px	82	work/qa/shots/weapondata.name.png	Font10, 1 line, 82 px: x 41 in shops, 35 in the bag, 156 on the status screen
+weapondata.desc	px	230	work/qa/shots/weapondata.name.png	Font10, 3 lines, 230 px: x 14, help
+protectordata.name	px	82	work/qa/shots/protectordata.name.png	Font10, 1 line, 82 px: the lists of weapondata.name
+protectordata.desc	px	230	work/qa/shots/protectordata.name.png	Font10, 3 lines, 230 px: x 14, help
+itemdata.name	px	82	work/qa/shots/itemdata.name.png	Font10, 1 line, 82 px: the lists of weapondata.name, battle list x 160
+itemdata.desc	px	230	work/qa/shots/itemdata.name.png	Font10, 3 lines, 230 px: x 14, help
+skilldata.name	px	80	work/qa/shots/skilldata.name.png	Font10, 1 line, 80 px: the lists of weapondata.name, battle list x 160, x 176 on the page of an equipment
+skilldata.desc	px	230	work/qa/shots/skilldata.name.png	Font10, 3 lines, 230 px: x 14, help
+clothdata.name	px	80	work/qa/shots/clothdata.name.png	Font10, 1 line, 80 px: x 36 in lists, x 148 on the costume page
+clothdata.desc	px	205	work/qa/shots/clothdata.name.png	Font10, 3 lines, 205 px: x 14 in help, x 28 on the costume page
+Playdata_Chara.name	px	100	work/qa/shots/Playdata_Chara.desc.png	Font12, 1 line, 100 px: the full name. No screen was seen to draw it: the page shows .short in both places
+Playdata_Chara.short	px	100	work/qa/shots/Playdata_Chara.desc.png	Font12, 1 line, 100 px: x 32 in the list, plate "Name" on the character page
+Playdata_Chara.desc	px	205	work/qa/shots/Playdata_Chara.desc.png	Font10, 3 lines, 205 px: x 28, character page
+reward	px	62	work/qa/shots/reward.png	Font10, 1 line, 62 px: x 38, y 51, results of a battle, the sum starts at 104
+msgNonEquip.reward	px	62	work/qa/shots/reward.png	Font10, 1 line, 62 px: x 38, y 51, results of a battle, the sum starts at 104
+msgNonEquip.reward_help	px	230	work/qa/shots/reward.png	Font10, 1 line, 230 px: x 14, help of the results
+msgNonEquip.equip	px	82	work/qa/shots/weapondata.name.png	Font10, 1 line, 82 px: x 156, empty place on the status screen
+msgNonEquip.hidden	px	74	work/qa/shots/msgNonEquip.hidden.png	Font10, 1 line, 74 px: x 32, 48, 160 and 176, skill not learned yet
+msgNonEquip.no_skill	px	120	work/qa/shots/msgStatus.png	Font10, 1 line, 120 px: x 32, y 64, equipment without a skill
+msgNonEquip.learned	px	215	work/qa/shots/itemdata.name.png	Font12, 1 line, 215 px: middle 136, band across the screen (read from the code at 020a4d94)
+msgPursuit1	px	125	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 125 px: after "effect:", x 78 to 250
+msgPursuit2	px	125	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 125 px: after "special effect:", x 8 to 250
+msgRange	px	52	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 52 px: after "shape:", x 148 to 250
+msgStatus.number	px	26	work/qa/shots/msgStatus.png	Font10, 1 line, 26 px: 25 px after its label
+msgStatus.label	px	24	work/qa/shots/msgStatus.png	Font10, 1 line, 24 px: the number starts 25 px further on
+msgStatus.label_low	px	35	work/qa/shots/msgStatus.png	Font10, 1 line, 35 px: x 8, 58, 113 and 173, number 30 to 40 px further on
+msgStatus.range	px	68	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 68 px: x 8 to 78
+msgStatus.area	px	68	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 68 px: x 78 to 148
+msgStatus.cost	px	68	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 68 px: x 8 to 78
+msgStatus.effect	px	172	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 172 px: x 78 to 250
+msgStatus.shape	px	105	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 105 px: x 148 to 253
+msgStatus.special	px	242	work/qa/shots/msgStatus.skill.png	Font10, 1 line, 242 px: x 8 to 250
+msgStatus.weapon	px	43	work/qa/shots/msgStatus.png	Font10, 1 line, 43 px: x 8 and 53, weapons

@@ -25,7 +25,7 @@
 | up to `023e0000` | heap |
 | `01ff8000`-`01ff8f60` | ITCM code; the rest of ITCM (28 KB) is the SDK's ITCM arena, start literal at `02005d04` |
 
-**Space for hooks (candidate, untested):** the ITCM arena, after raising the literal at `02005d04`. Check first that nothing
-allocates there (fill with a trap value and tour the game).
+**Space for our code:** the bottom of the heap, from `020d93e0` (verified: [engine.md](engine.md)). The ITCM arena, after raising
+the literal at `02005d04`, was the other candidate; it is untested and not used.
 
 Overlay use (guess, from their strings): ov0 town, story and Wi-Fi; ov1 battle; ov2 title, menus and wireless.

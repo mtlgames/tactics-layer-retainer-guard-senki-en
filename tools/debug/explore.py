@@ -7,6 +7,7 @@ A scene written @path/to/state.dst starts from that savestate instead of a cold 
 The montage (DIR/montage.png) shows the last N shots of each run, F frames apart (default 1 shot, 200 frames).
 Prints each run's exit code and last logged state. Scene names: tools/debug/warp.lua."""
 import argparse
+import os
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -67,8 +68,10 @@ def main():
     ap.add_argument("--out", default=str(ROOT / "work/debug/explore"))
     a = ap.parse_args()
     js = list(jobs(a.jobs))
-    with ThreadPoolExecutor(10) as ex:
-        res = list(ex.map(lambda j: run(j, a), js))
+    order = sorted(range(len(js)), key=lambda i: -js[i][3])  # longest first, so none is left running alone at the end
+    with ThreadPoolExecutor(max(1, (os.cpu_count() or 4) // 2)) as ex:  # other projects' emulators share the machine
+        done = dict(zip(order, ex.map(lambda i: run(js[i], a), order)))
+    res = [done[i] for i in range(len(js))]
     cols = max(1, a.cols // a.shots)
     rows = (len(js) + cols - 1) // cols
     im = Image.new("RGB", (W * a.shots * cols, (H + 12) * rows), "#402")

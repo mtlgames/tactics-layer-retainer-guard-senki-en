@@ -1,0 +1,38 @@
+# boxes.txt: one run for every proof shot of docs/boxes.tsv, in the format of explore.py. The label is the shot's name.
+# boxshots.py runs them. The jobs with FORCE open windows that need progress, a second console or a broken save (force.lua).
+message | story_002 | | 1500 |
+choice | skip_chapter | | 1200 |
+msgDialog | name_confirm | | 2300 |
+msgData | title_load_empty | | 1900 |
+msgDataError | title_logo | | 1100 | --script=tools/debug/force.lua --debugger FORCE=[[020a998c:r0=1]]
+msgDataOption | title_options | | 1900 |
+notice | title_logo | 100 - | 260 |
+room_title | title_menu | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;300 - | 2000 | --script=tools/debug/force.lua --debugger FORCE=[[020a8b00:r0=6]]
+hero | name_letters | | 2300 |
+team | party | | 900 |
+event_title | data_events | | 2300 |
+chapter_title | title_load_empty | | 1900 | --sav=work/saves/stress_full.dsv
+mapname | fight_resume | | 5000 |
+prologue | prologue | | 3000 |
+staffrolldata.lines | staff_roll | | 1500 |
+posdata.desc | town_map | | 900 |
+msgWorldMap | cleaner | | 1400 |
+msgMission | fight_goals | | 2700 |
+namelist_enemy | battle_50 | 700 -;6 a;60 -;6 a;60 -;6 a;60 -;6 t229,141;200 -;6 left;40 -;6 a;750 -;6 b;60 -;50 left;6 -;8 up;8 -;50 right;6 -;8 up;8 -;50 left;6 -;8 up;8 -;50 right;6 -;8 up;8 -;50 left;6 -;8 up;8 -;50 right;6 -;8 up;200 - | 2950 |
+enemydata.name | party | | 900 |
+contestcharadata.name | contest_scores | | 6350 |
+contestdata.name | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 - | 1600 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]]
+contestdata.intro | contest_open | | 1200 |
+judge.intro | contest_judges | | 2100 |
+questiondata.question | contest_scores | | 3200 |
+freemapdata.name | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 - | 1600 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=7]] SETVARS=[[118=21,0=1,190=1,191=1,121=40]]
+weapondata.name | bag_weapon | | 1500 |
+protectordata.name | gamer_buy_help | | 1900 |
+itemdata.name | bag_item | | 1450 |
+skilldata.name | fight_skill_help | | 2800 |
+clothdata.name | data_costumes | | 2200 |
+Playdata_Chara.desc | data_units | | 2100 |
+reward | fight_won | | 3100 |
+msgNonEquip.hidden | gamer | 200 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;30 -;6 a;60 -;6 down;30 -;6 a;300 -;6 left;40 -;6 a;200 -;6 up;40 -;6 up;40 -;6 a;100 -;6 x;100 - | 2100 |
+msgStatus | party_weapon | 300 -;6 a;150 -;6 down;40 -;6 down;40 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;60 -;6 x;100 - | 1500 |
+msgStatus.skill | party_dress_stats | | 1300 | --script=tools/debug/force.lua --debugger FORCE=[[020b528c:r2=1a0]]

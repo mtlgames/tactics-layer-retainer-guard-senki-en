@@ -14,7 +14,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [text.md](text.md) | encoding, fonts, scenario bytecode, `@` codes, dialogue renderers, line limits | verified, guesses marked |
 | [tables.md](tables.md) | text in `data/`, in code and in the banner, field widths | verified |
-| [layout.md](layout.md) | ROM and RAM map, compression, free space | map verified; hook space is a candidate |
+| [layout.md](layout.md) | ROM and RAM map, compression, free space | verified |
+| [engine.md](engine.md) | what the translation adds: code block, proportional text, string pool, name plates, name entry, heap room, how boxes were measured | verified by `tests/test_engine.py` and the marker tour |
 | [scenes.md](scenes.md) | scene manager, progress data, story, battle and save objects, how the warp works | verified by the warp's scene list, guesses marked |
 | [graphics.md](graphics.md) | text drawn as graphics, how it was surveyed, format notes | survey complete, limits listed |
 | [graphics.tsv](graphics.tsv) | the 469 graphics-text rows | reviewed renders |

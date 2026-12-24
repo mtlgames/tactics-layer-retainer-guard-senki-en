@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| fonts/latin.txt | drawn for this project | MIT, same as repo | yes | letters of Font12 and Font10 that the game's own did not do well, signs of the name plates | - |
+
+All other letters are the game's own glyphs (`font/Font12.NFTR`, `font/Font10.NFTR`, `gra/font/name/`) with new widths, made
+from the player's ROM by `tools/nftr.py` and `tools/engine.py`.

@@ -17,3 +17,6 @@ D1-D8 come from the owner's standing answers in the harness prompt (2026-12-23),
 | D7 | 2026-12-23 | Existing saves or savestates | list | None provided; build the debug tool as usual. |
 | D8 | 2026-12-23 | Review agent | `agent[:model[:effort]]` | `claude:claude-opus-5-6:high`. |
 | D9 | 2026-12-23 | リティナ in game text | Litina, Ritina | Litina, applied from D2, not asked: the game's own location cards say "Litina Shell". The repo and README title still say Ritina; asked in `docs/status.md`. |
+| D10 | 2026-12-24 | English lettering | proportional, half-width 6 px, full-width | Proportional, from the game's own fonts with new widths (applied from D4, not asked): about 36 letters a line where 6 px cells give 32. |
+| D11 | 2026-12-24 | Names longer than their field or plate | abbreviate, bigger records, string pool | String pool for fields, plates drawn as one strip and in small letters when too long (applied from D4, not asked). |
+| D12 | 2026-12-24 | Developer's labels in `stage`, `characterdata`, `objectdata` | translate, leave out | Left out: never drawn (`docs/re/tables.md`). |

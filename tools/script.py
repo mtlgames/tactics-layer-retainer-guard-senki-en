@@ -30,8 +30,30 @@ CODE_BASE = {"arm9": 0x02000000, "ov0": 0x02084380, "ov1": 0x02084380, "ov2": 0x
 TRANSLATED_KINDS = ("text", "wifi")  # of code_strings.tsv; the others are never drawn, or compared with a key press
 FIELD_NAMES = (0x020BB698, 0x020BB748)  # ov2: battlefield names, 16-byte slots
 MESSAGE_BYTES, CHOICE_BYTES = 63, 33  # longest line the parsers of commands 01 and 02 keep
-PLATES = ("namelist", "enemydata.name")  # drawn from one picture per letter (docs/re/text.md, Name plate)
-BANNER_TITLES = [(0x240 + i * 0x100, 0x340 + i * 0x100) for i in range(6)]
+PLATES = ("namelist", "namelist_enemy", "enemydata.name")  # drawn from one picture per letter (docs/re/text.md, Name plate)
+UNUSED = ("data/msg/msgWiFi.dat",)
+# Developer's labels of units, sprites and scenery ("出撃配置", "EV_リサ", "S18-石柱"): loaded, never drawn. docs/re/tables.md
+LABELS = ("stage.name", "stage.object", "characterdata.name", "objectdata.name")
+# Boxes of the strings in code: module, first and last address, box. Positions: docs/boxes.tsv
+CODE_BOXES = (
+    ("arm9", 0x0205D708, 0x0205D708, "option_sample"),
+    ("arm9", 0x0206AE08, 0x0206AE08, "hero"), ("arm9", 0x0206AE0F, 0x0206AE0F, "team"),
+    ("ov0", 0x020CFB65, 0x020CFB79, "wifi_code"), ("ov0", 0x020D37E8, 0x020D3D65, "wifi"),
+    ("ov1", 0x020CC9F7, 0x020CCAAA, "notice"), ("ov1", 0x020CD721, 0x020CD721, "reward"),
+    ("ov2", 0x020BB698, 0x020BB738, "battlefield"),
+    ("ov2", 0x020BBD80, 0x020BBD80, "prize"), ("ov2", 0x020BBFBD, 0x020BBFBD, "skills_full"),
+    ("ov2", 0x020BC04B, 0x020BC04B, "notice"), ("ov2", 0x020BC0BC, 0x020BC0BC, "room_title"),
+    ("ov2", 0x020BC107, 0x020BC107, "room_wait"), ("ov2", 0x020BC11E, 0x020BC11E, "room_prompt"),
+    ("ov2", 0x020BC1D0, 0x020BC4A3, "event_title"), ("ov2", 0x020BC4B3, 0x020BC4B3, "event_help"),
+    ("ov2", 0x020BC4DC, 0x020BC4DC, "event_title"),
+    ("ov2", 0x020BC87E, 0x020BC87E, "hero"), ("ov2", 0x020BC885, 0x020BC885, "team"),
+    ("ov2", 0x020BC95B, 0x020BC99B, "notice"))
+LIST_BYTES = {"namelist": 20, "namelist_enemy": 15}  # copied to fixed buffers: 0201f568, 0209ef00 in ov1
+LINE_BOXES = {  # lists whose lines go to different places: last line number of each box
+    "msgNonEquip": ((13, "equip"), (15, "hidden"), (16, "reward"), (19, "reward_help"), (21, "learned"), (22, "no_skill")),
+    "msgStatus": ((3, "number"), (13, "label"), (17, "label_low"), (18, "range"), (19, "area"), (20, "cost"), (21, "effect"),
+                  (22, "shape"), (23, "special"), (25, "weapon"))}
+BANNER_TITLES =[(0x240 + i * 0x100, 0x340 + i * 0x100) for i in range(6)]
 JUDGE_BOXES = ("intro", "comment")  # judge.dat: six lines, two boxes of three
 
 
@@ -57,8 +79,9 @@ class Slot:
             lines.pop()
         return NL.join(lines)
 
-    def write(self, text):
-        """[(start, end, bytes)] that put `text` into the source. ValueError when it does not fit."""
+    def write(self, text, pool=None):
+        """[(start, end, bytes)] that put `text` into the source. A line too long for its place goes to `pool`
+        (tools/engine.py) where the game draws the string through its text canvas. ValueError when it does not fit."""
         if self.src == "banner":
             raw = text.replace(NL, "\n").encode("utf-16le")
             if len(raw) > 0xFE:
@@ -70,6 +93,10 @@ class Slot:
         out = []
         for (s, e), line in zip(self.spans, lines + [""] * len(self.spans)):
             raw = line.encode("cp932")
+            if len(raw) > self.limit and pool and self.box != "message":
+                if "%" in line:
+                    raise ValueError(f"{self.id}: a format string cannot go to the pool, at most {self.limit} bytes: {line}")
+                raw = pool.token(line)
             if len(raw) > self.limit:
                 raise ValueError(f"{self.id}: {len(raw)} bytes, at most {self.limit}: {line}")
             out.append((s, e, raw.ljust(e - s, b"\0") if self.fixed else raw))
@@ -100,7 +127,7 @@ def table_slots(name, d):
     out = "data/" + base
     rows = {}
     for rec, field, line, at, raw in tables.fields(name, d):
-        if field == "label":  # see skipped()
+        if field == "label" or f"{base}.{field}" in LABELS:  # see skipped()
             continue
         if base == "judge":
             field = JUDGE_BOXES[line // 3]
@@ -117,7 +144,9 @@ def list_slots(name, d):
     stem = name.rsplit("/", 1)[1][:-4]
     o = 0
     for i, line in enumerate(d.split(b"\r\n")):
-        yield Slot(f"{stem}_{i:03d}", f"msg/{stem}", name, stem, [(o, o + len(line))], 20 if stem == "namelist" else 0x400)
+        part = next((f".{b}" for last, b in LINE_BOXES.get(stem, ()) if i <= last), "")
+        yield Slot(f"{stem}_{i:03d}", f"msg/{stem}", name, stem + part, [(o, o + len(line))],
+                   LIST_BYTES.get(stem, 0x400))
         o += len(line) + 2
 
 
@@ -131,14 +160,19 @@ def code_slots():
         size = len(text.replace("\\n", "\n").encode("cp932"))
         field = module == "ov2" and FIELD_NAMES[0] <= a < FIELD_NAMES[1]
         o = a - CODE_BASE[module]
-        yield Slot(f"{module}_{addr}", "code", module, "battlefield" if field else kind, [(o, o + (16 if field else size))],
+        box, = [b for m, first, last, b in CODE_BOXES if m == module and first <= a <= last]
+        yield Slot(f"{module}_{addr}", "code", module, box, [(o, o + (16 if field else size))],
                    15 if field else size, fixed=True)
 
 
 def skipped(fs):
     """[(file, start, end, reason)]: strings left out of the script. tests/test_script.py fails on any other."""
     return [(n, 0, 16, "developer's stage label (S1, F1:...)") for n in fs if n.startswith("data/stage/")] + \
-           [(n, 0, 16, "never loaded: the game reads data/objectdata.dat") for n in fs if n.startswith("data/object/")]
+           [(n, 0, 16, "never loaded: the game reads data/objectdata.dat") for n in fs if n.startswith("data/object/")] + \
+           [(n, 0, len(fs[n]), "never loaded: no path to it in the code") for n in UNUSED] + \
+           [(n, at, at + len(raw), "developer's label, never drawn") for n in fs if tables.has_fields(n)
+            for _, field, _, at, raw in tables.fields(n, fs[n])
+            if f"{re.sub(r'[0-9]+$', '', n.rsplit('/', 1)[1][:-4])}.{field}" in LABELS]
 
 
 def slots(fs):
@@ -148,6 +182,8 @@ def slots(fs):
     for name, d in fs.items():
         if name.startswith("scenario/"):
             yield from scenario_slots(name, d, names)
+        elif name in UNUSED:
+            continue
         elif name in tables.LISTS:
             yield from list_slots(name, d)
         elif tables.has_fields(name):
@@ -193,8 +229,17 @@ def plate_letters(fs):
     return {bytes.fromhex(c).decode("cp932") for c in codes} | {"　"}
 
 
-def edits(rom, english):
-    """{source name: new bytes} for {id: text}; every line that does not fit is named in one ValueError."""
+def plate_problem(text, letters):
+    """Why a name plate cannot show `text`: hooks.s draws half-width names, the game's own code full-width ones."""
+    if text.isascii():
+        return "" if text.isprintable() else "a control character"
+    no = sorted(set(text) - letters)
+    return f"no name-plate picture for {no}, the game freezes (all half-width, or full-width letters it has)" if no else ""
+
+
+def edits(rom, english, pool=None):
+    """{source name: new bytes} for {id: text}; every line that does not fit is named in one ValueError. pool: takes the
+    lines too long for their place."""
     fs = unpack.files(rom)
     writes, bad, left, letters = {}, [], dict(english), plate_letters(fs)
     for s in slots(fs):
@@ -202,9 +247,9 @@ def edits(rom, english):
         if not text:
             continue
         try:
-            if s.box in PLATES and text != s.read(fs[s.src]) and (no := sorted(set(text) - letters)):
-                raise ValueError(f"{s.id}: no name-plate picture for {no}, the game freezes (full-width letters only)")
-            writes.setdefault(s.src, []).extend(s.write(text))
+            if s.box in PLATES and text != s.read(fs[s.src]) and (why := plate_problem(text, letters)):
+                raise ValueError(f"{s.id}: {why}")
+            writes.setdefault(s.src, []).extend(s.write(text, pool))
         except ValueError as e:  # UnicodeEncodeError is one too
             bad.append(str(e) if s.id in str(e) else f"{s.id}: {e}")
     bad += [f"{i}: no such string in the ROM" for i, t in left.items() if t]

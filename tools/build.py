@@ -1,6 +1,7 @@
 """build.py: rom/<dump> -> build/tactics-layer_en.nds. Refuses any dump not listed in rom.sha1.
 
-Puts the English of script/ into the image (tools/script.py); a string without English stays as it was."""
+Puts the English of script/ into the image (tools/script.py), the code changes (tools/engine.py) and the proportional fonts
+(tools/nftr.py). A string without English stays as it was."""
 import sys
 from pathlib import Path
 
@@ -8,19 +9,30 @@ import ndspy.rom
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_rom
+import engine
+import nftr
 import repack
 import script
+import unpack
 
+FONTS = {"font/Font12.NFTR": 12, "font/Font10.NFTR": 10}
 ROOT = Path(__file__).resolve().parents[1]
 ROM = ROOT / "rom" / "Tactics Layer - Retainer Guard Senki (JP)(Caravan).nds"
 OUT = ROOT / "build" / "tactics-layer_en.nds"
 
 
-def build(orig, english=None):
-    """The patched image for the original image `orig`. english: {id: text}, by default what script/ holds."""
-    new = script.edits(ndspy.rom.NintendoDSRom(orig), script.english() if english is None else english)
+def build(orig, english=None, with_engine=True):
+    """The patched image for the original image `orig`. english: {id: text}, by default what script/ holds.
+    with_engine=False leaves the game's code and fonts alone (then only text that fits its place goes in)."""
+    rom = ndspy.rom.NintendoDSRom(orig)
+    pool = engine.Pool() if with_engine else None
+    new = script.edits(rom, script.english() if english is None else english, pool)
     banner = new.pop("banner", None)
     code = {n: new.pop(n) for n in script.CODE_BASE if n in new}
+    if with_engine:
+        fs = unpack.files(rom)
+        code["arm9"] = engine.install(code.get("arm9") or repack.get_code(rom, "arm9"), fs, pool)
+        new |= {n: nftr.english(fs[n], size) for n, size in FONTS.items()}
     return repack.repack(orig, files=new, code=code, banner=banner)
 
 

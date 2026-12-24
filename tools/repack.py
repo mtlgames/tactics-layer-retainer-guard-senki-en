@@ -52,9 +52,9 @@ def get_code(rom, name):
 
 def set_code(rom, name, d):
     old = blz.unpacked_len(stored_code(rom, name))
-    if len(d) != old:
+    if len(d) != old and (name != "arm9" or len(d) < old):
         raise ValueError(f"{name}: {len(d)} bytes, must stay {old}")
-    if name == "arm9":
+    if name == "arm9":  # may grow by an autoload block (tools/engine.py), which moves its own parameters
         a = bytearray(blz.compress(d, blz.ARM9_PLAIN))
         struct.pack_into("<I", a, ARM9_END, rom.arm9RamAddress + len(a))
         rom.arm9 = bytes(a)

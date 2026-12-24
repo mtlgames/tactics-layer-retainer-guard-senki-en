@@ -54,10 +54,11 @@ def test_every_string_reads_and_writes_back(slots, sources):
 
 
 def test_all_strings_inserted_give_the_original_image(rom):
-    """The whole script written back as its own translation, through the build: the image comes out identical."""
+    """The whole script written back as its own translation, through the build without our code and fonts: the image comes
+    out identical."""
     orig = unpack.ROM.read_bytes()
     text = {r["id"]: r["jp"] for rows in script.entries(rom).values() for r in rows}
-    assert build.build(orig, text) == orig
+    assert build.build(orig, text, with_engine=False) == orig
 
 
 def test_files_in_script_are_the_extraction(rom):
@@ -79,7 +80,7 @@ def test_nothing_that_looks_like_text_is_left_out_of_the_files(fs, slots):
             for a, b in s.spans:
                 masked[s.src][a:b] = b"\1" * (b - a)
     skipped = script.skipped(fs)
-    assert len({n for n, *_ in skipped}) == 72 + 6  # stages, unused object files
+    assert len({n for n, *_ in skipped}) == 72 + 6 + 1 + 84 + 1  # stages, unused object files, msgWiFi, characters, objectdata
     for n, a, b, _ in skipped:
         masked[n][a:b] = b"\1" * (b - a)
     text = re.compile(WIDE + rb"{2,}|(?<![^\0\1])" + WIDE + rb"\0{5,}")
@@ -129,8 +130,8 @@ def test_a_changed_line_lands_and_the_rest_stays(rom, fs):
 
 
 def test_lines_that_cannot_go_in_are_all_named(rom):
-    """Too long, a half-width name on a plate (freezes the battle), an unknown id."""
-    bad = {"itemdata_001_name": "x" * 17, "enemydata_001": "Lisa", "001_01_013": "x" * 64, "nowhere": "x"}
+    """Too long, half-width letters among full-width ones on a plate (freezes the battle), an unknown id."""
+    bad = {"itemdata_001_name": "x" * 17, "enemydata_001": "Ｌisa","001_01_013": "x" * 64, "nowhere": "x"}
     with pytest.raises(ValueError, match="4 lines cannot") as e:
         script.edits(rom, bad)
     assert all(f"\n{i}: " in str(e.value) for i in bad)

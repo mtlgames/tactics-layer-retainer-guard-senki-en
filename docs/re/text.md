@@ -66,6 +66,8 @@ next `>`, so text between them vanishes in the original too: keep them out of th
 The dialogue renderers multiply a **byte count** by 6 and ignore the font's advance. A box line is 192 px: 16 full-width
 or 32 half-width characters. A proportional font means changing that arithmetic in both dialogue functions.
 
+This section is the original game. The translation changes both the arithmetic and the plates: [engine.md](engine.md).
+
 **Name plate:** full-width characters only, and only the 244 that have a picture (kana, A-Z, a-z, 0-9, I-X, a few signs;
 full-width space is skipped). A name longer than 10 letters, or half-width text, needs a code change. The battle's status
 plate works the same way, for `enemydata` names, the player's own units included. There a character without a picture
@@ -75,4 +77,5 @@ table at `0205c858`: 8 pages of 66 keys, 7 bytes each (three pages of hiragana, 
 The keys `大文字`, `小文字`, `空白`, `゛`, `゜` and the blank are compared (`02016b18`) with the strings at `0206f7c0`, so a
 change must be made in both places. The sorted characters around `0205d900`-`0206a600` are a Unicode to Shift-JIS table.
 
-Not yet traced: which functions draw item lists, help lines, the prologue crawl and the staff roll (phase 5, marker build).
+All other text (lists, help lines, prologue, staff roll) goes through the SDK's text canvas at `02037bc0` (verified: every
+string of the marker tour was logged there). Its place on the screen: `docs/boxes.tsv`.

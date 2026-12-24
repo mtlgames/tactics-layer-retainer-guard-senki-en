@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `python tools/skill.py` prints its folder). Read its SKILL.md before ROM, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Fresh clone: `git config core.hooksPath tools/hooks`; `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5` (same for `xdelta3`, without `--version`)
+- Fresh clone: `git config core.hooksPath tools/hooks`; `pip install ndspy keystone-engine unicorn capstone pillow pytest`; `python -X utf8 "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5` (same for `xdelta3`, without `--version`)
 - Build:    `python -X utf8 tools/build.py`        -> build/tactics-layer_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
@@ -11,6 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE=[[battle_03]]" --frames 1500 --sheet --shot-every 150` (any scene of `tools/debug/scenes.tsv`; options in the script's header; never ask the user to play to a scene)
 - Viewer:   `python -X utf8 tools/debug/view.py 005_01_068 --shots` (any line in the game's own box; scenario numbers, `all`, or `--file my.tsv`)
+- Boxes:    `python -X utf8 tools/textboxes.py` (every line fits its box, `docs/boxes.tsv`); shots again: `tools/debug/marker.py`, then `tools/debug/boxshots.py`; who draws what where: `tools/debug/drawlog.py JOBS.txt`
 - Saves:    `python -X utf8 tools/debug/save.py NAME --all --money 99999999` (edited save, written by the game itself)
 - Debug tool check: `python -X utf8 tools/debug/check.py` (every scene, saves, viewer sample; run after engine changes)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
