@@ -13,7 +13,7 @@
 {"id": "msgJudge_019", "box": "msgJudge", "jp": "エントリーNo.３　%s", "en": "Entry No. 3: %s"},
 {"id": "msgJudge_022", "box": "msgJudge", "jp": "エントリーNo.４　%s", "en": "Entry No. 4: %s"},
 {"id": "msgJudge_024", "box": "msgJudge", "jp": "以上の４人になります。", "en": "Those are our four contestants."},
-{"id": "msgJudge_025", "box": "msgJudge", "jp": "それでは互いの健闘を期待する。", "en": "May you all put up a good fight."},
+{"id": "msgJudge_025", "box": "msgJudge", "jp": "それでは互いの健闘を期待する。", "en": "May each of you put up a good fight."},
 {"id": "msgJudge_027", "box": "msgJudge", "jp": "エントリーNo.１", "en": "Entry No. 1"},
 {"id": "msgJudge_028", "box": "msgJudge", "jp": "%sの審査を行います！", "en": "Now judging %s!"},
 {"id": "msgJudge_030", "box": "msgJudge", "jp": "エントリーNo.２", "en": "Entry No. 2"},
@@ -45,5 +45,5 @@
 {"id": "msgJudge_070", "box": "msgJudge", "jp": "次のコンテストで、また会おう。", "en": "See you at the next contest."},
 {"id": "msgJudge_071", "box": "msgJudge", "jp": "さらばだ！！", "en": "Farewell!!"},
 {"id": "msgJudge_072", "box": "msgJudge", "jp": "以上の２人になります。", "en": "Those are our two contestants."},
-{"id": "msgJudge_073", "box": "msgJudge", "jp": "それでは互いの健闘を期待する。", "en": "May you all put up a good fight."}
+{"id": "msgJudge_073", "box": "msgJudge", "jp": "それでは互いの健闘を期待する。", "en": "May each of you put up a good fight."}
 ]
