@@ -196,10 +196,14 @@ plate_limit:
     cmp r2, #0
     cmpne r2, r1
     bne plate_limit
+; the high half: empty columns before the name
+    ldr r5, lit_pitch
+    lsr r1, r3, #16
+    str r1, [r5, #8]
+    bic r3, r3, r1, lsl #16
     add r1, r11, r11, lsl #2
     cmp r3, r1, lsl #1
     lslhi r3, r1, #1
-    ldr r5, lit_pitch
     str r3, [r5, #4]
     ldr r8, lit_big
 plate_draw:
@@ -210,7 +214,8 @@ plate_clear:
     str r1, [r0], #4
     subs r2, r2, #1
     bne plate_clear
-    mov r6, #0
+    ldr r6, lit_pitch
+    ldr r6, [r6, #8]
     ldr r7, lit_line
 plate_char:
     ldrb r0, [r7], #1

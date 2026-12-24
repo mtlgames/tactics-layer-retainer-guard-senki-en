@@ -206,7 +206,7 @@ def day(c, name, env):
     ink = Counter(map(tuple, c.jp[45:95, 15:70, :3].reshape(-1, 3).tolist())).most_common(2)
     ink = min((k for k, _ in ink), key=sum)
     c.fill((255, 255, 255), page)
-    c.text("SUN MON TUE WED THU FRI SAT".split()[n], 42.5, 70, 36, w=54, font="round", fill=ink)
+    c.text("SUN MON TUE WED THU FRI SAT".split()[n], 45.5, 70, 36, w=54, font="round", fill=ink)
 
 
 # ---- battle shouts ----

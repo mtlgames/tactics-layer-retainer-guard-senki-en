@@ -25,12 +25,15 @@ LINE_ROOM = 512
 BLOCK_MAX = 0x10000
 
 # Pixels of a name plate before its frame ends or the next row's sprites begin, by the address its call returns to. A name
-# past it is drawn in narrower lettering. Rows of the four lists have 6 sprites, the other plates 10.
+# past it is drawn in narrower lettering. Rows of the four lists have 6 sprites, the other plates 10. INDENT: the name starts three
+# pixels further right, off the number or the edge of the screen before it, where the Japanese letters have a margin of their own.
 SPEAKER = 0x020258A4  # inside 020257ac, which only the dialogue box uses
-PLATES = {SPEAKER: 86, 0x0204FA98: 84, 0x0208E064: 84, 0x0209A8FC: 84, 0x020B2F34: 84,  # lists: party, contest
+INDENT = 3 << 16
+LIST = INDENT | 84
+PLATES = {SPEAKER: 86, 0x0204FA98: LIST, 0x0208E064: LIST, 0x0209A8FC: LIST, 0x020B2F34: LIST,  # lists: party, contest
           0x02085684: 100, 0x02086978: 100, 0x02086B5C: 100, 0x0208774C: 100, 0x02087EAC: 100,  # contest scores
           0x0209DAB4: 84, 0x0209DC90: 84,  # unit data: the job's icon has the tiles of the seventh sprite
-          0x0209F5A8: 118, 0x0209FFD0: 118,  # team name
+          0x0209F5A8: INDENT | 118, 0x0209FFD0: INDENT | 118,  # team name
           0x02049688: 140, 0x0204A8F4: 140, 0x0204AAC8: 140, 0x0204AC7C: 140,  # name entry
           0: 100}  # the status screen, whose slanted edge cuts in at 142, and the rest
 

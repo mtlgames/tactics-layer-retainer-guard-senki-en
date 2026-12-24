@@ -7,11 +7,12 @@ import itertools
 
 import numpy as np
 
-SIZE, FACE = 40, (5, 30)  # of the button; first column and width of its face
+SIZE, FACE = 40, (5, 29)  # of the button; first column and width of its face
 FIRST, PITCH = 10, 13  # row the small letters of line one start on, distance of the lines: a row left out follows either line's
+ALONE = 16  # the same for a word on its own: no bar of its letters is on row 15, 20 or 24
 SPACE = 3
-STEP = 341  # 4/3 in 1/256, as the sprite hardware counts from the middle
-LOST = set(range(SIZE)) - {SIZE // 2 + (STEP * d >> 8) for d in range(-15, 15)}
+STEP = 341  # 4/3 in 1/256, counted from the middle; matches the contest's two buttons pixel for pixel (20 goes, not 19)
+LOST = set(range(SIZE)) - {SIZE // 2 - 1 - (STEP * d >> 8) for d in range(-15, 15)}
 
 
 def lost(at, n):
@@ -20,7 +21,7 @@ def lost(at, n):
 
 
 def letter(font, c):
-    g = np.delete(np.array(font.glyphs[c]) == 3, font.top + 2, 0)
+    g = np.delete(np.array(font.glyphs[c]) == 3, font.top + (5 if c in "ij" else 2), 0)  # not the gap under the dot
     used = np.nonzero(g.any(0))[0]
     return g[:, used[0]:used[-1] + 1]
 
@@ -59,11 +60,16 @@ def line(font, text, y):
     return list(zip(seq, best[1]))
 
 
+def rows(font, text):
+    """[(words, row of the button its letters start on)] of the lines."""
+    lines = text.split("|")
+    return [(words, (ALONE if len(lines) == 1 else FIRST + n * PITCH) - 2 - font.top) for n, words in enumerate(lines)]
+
+
 def draw(font, text):
     """The ink of the lines (`|` between them) on the whole button."""
     out = np.zeros((SIZE, SIZE), bool)
-    for n, words in enumerate(text.split("|")):
-        y = FIRST + n * PITCH - 2 - font.top
+    for words, y in rows(font, text):
         for g, x in line(font, words, y):
             out[y:y + len(g), x:x + g.shape[1]] |= g
     return out

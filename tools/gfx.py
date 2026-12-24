@@ -22,7 +22,7 @@ gfx/labels.tsv, tab-separated, `#` comments:
     font    big, bold, small, tiny, or several (big/bold): the first that fits. sign, day: gfx/signs.txt. stamp: two lines on a
             square button (tools/stamp.py)
     align   l, c, r: which edge of the old word stays (new), or where in the area; with an offset: l+2, c-1. m16: the middle of
-            the word is column 16 of the cell (new)
+            the word is column 16 of the cell (new). ^1 behind it: one row higher than the middle of the old word (new)
     width   most pixels the word may take (new); - for an area
     text    the English; `|` starts a new line in an area; (none) takes the old word out and puts nothing in
 """
@@ -300,7 +300,7 @@ class Bank:
         self.free -= set(run)
         return run[0]
 
-    def new_word(self, places, image, top, caps, align, shift):
+    def new_word(self, places, image, top, caps, align, shift, lift=0):
         """Sprites for the image, in the cells of `places` (from release)."""
         rows = [y for y in range(len(image)) if image[y].any()]
         first = max(0, min(rows[0], rows[-1] - 15))
@@ -321,7 +321,7 @@ class Bank:
         for c, (behind, like, (x0, y0, x1, y1)) in places.items():
             at = next((i for i, o in enumerate(self.cells[c]) if id(o) in behind), len(self.cells[c]))
             left = {"l": x0, "c": (x0 + x1 - w) // 2, "r": x1 - w, "m": -(w // 2)}[align] + shift
-            up = (y0 + y1 - caps) // 2 - (top - first)
+            up = (y0 + y1 - caps) // 2 - (top - first) - lift
             objs = []
             for x, o in parts:
                 objs.append([o[0] | like[0] & 0x2C00 | up & 255, o[1] | left + x & 511, o[2] | like[2] & 0xFC00])
@@ -430,14 +430,14 @@ def edits(fs, only=None):
 
 
 def draw(bank, r, all_fonts):
-    m = re.fullmatch(r"([lcr])([+-]\d+)?|(m)(\d+)", r["align"])
-    align, shift = m[1] or m[3], int(m[2] or m[4] or 0)
+    m = re.fullmatch(r"(?:([lcr])([+-]\d+)?|(m)(\d+))(?:\^(-?\d+))?", r["align"])
+    align, shift, lift = m[1] or m[3], int(m[2] or m[4] or 0), int(m[5] or 0)
     nothing = r["text"] == "(none)"
     if r["how"] == "new":
         if nothing:
             return
         font = pick(all_fonts, r["font"], r["text"], int(r["width"]), r["style"])
-        bank.new_word(r["places"], *paint(font, r["text"], r["style"]), align, shift)
+        bank.new_word(r["places"], *paint(font, r["text"], r["style"]), align, shift, lift)
         return
     area = r["how"] if r["how"] == "button" else tuple(int(v) for v in r["how"].split(","))
 

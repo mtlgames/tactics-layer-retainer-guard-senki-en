@@ -47,7 +47,7 @@ todo	common/Common_Contest	239	128x128	参加賞	Entry Prize	one picture with 3 
 todo	common/Common_Contest	239	128x128	参加費	Entry Fee	one picture with 3 captions: bottom header
 todo	common/Common_Contest	239	128x128	円	yen	tiny currency unit in the entry-fee value box
 todo	common/Common_Contest	240-241	64x32	参加	Enter	bright / greyed pair
-todo	common/Common_Contest	249-250	40x40	出場	Go On	square stitched button, large diagonal lettering; bright / greyed pair; go on stage / compete
+todo	common/Common_Contest	249-250	40x40	出場	Enter	square stitched button, large diagonal lettering; bright / greyed pair; go on stage / compete
 todo	common/Common_Contest	251-252	40x40	準備	Prepare	square stitched button, large diagonal lettering; bright / greyed pair
 todo	common/Common_Contest	265-266	64x32	A：投げキッス	A: Blow Kiss	wooden button; bright / greyed pair
 todo	common/Common_Contest	267-268	64x32	B：宙返り	B: Flip	wooden button; bright / greyed pair; somersault
@@ -127,7 +127,7 @@ todo	common/Common_Title	317	32x16	教師	Teacher	job/class name label, dark let
 todo	common/Common_Title	318	40x16	看護婦	Nurse	job/class name label, dark lettering
 todo	common/Common_Title	319	40x16	警察官	Police Officer	job/class name label, dark lettering
 todo	common/Common_Title	320	32x16	司書	Librarian	job/class name label, dark lettering
-keep	common/Common_Title	321	32x16	ＯＬ	Office Lady	job/class name label, dark lettering
+todo	common/Common_Title	321	32x16	ＯＬ	Office Lady	job/class name label, dark lettering
 todo	common/Common_Title	322	40x16	パート	Part-Timer	job/class name label, dark lettering
 todo	common/Common_Title	323	32x16	女医	Doctor (female)	job/class name label, dark lettering
 todo	common/Common_Title	324	32x16	主婦	Housewife	job/class name label, dark lettering
@@ -201,7 +201,7 @@ todo	common/Sub_Contest	179	32x16	教師	Teacher	job/class name label, white let
 todo	common/Sub_Contest	180	40x16	看護婦	Nurse	job/class name label, white lettering
 todo	common/Sub_Contest	181	40x16	警察官	Police Officer	job/class name label, white lettering
 todo	common/Sub_Contest	182	32x16	司書	Librarian	job/class name label, white lettering
-keep	common/Sub_Contest	183	32x16	ＯＬ	Office Lady	job/class name label, white lettering
+todo	common/Sub_Contest	183	32x16	ＯＬ	Office Lady	job/class name label, white lettering
 todo	common/Sub_Contest	184	40x16	パート	Part-Timer	job/class name label, white lettering
 todo	common/Sub_Contest	185	32x16	女医	Doctor (female)	job/class name label, white lettering
 todo	common/Sub_Contest	186	32x16	主婦	Housewife	job/class name label, white lettering
@@ -221,7 +221,7 @@ todo	common/Subcommon	126, 161	32x16	教師	Teacher	job/class name label; white 
 todo	common/Subcommon	127, 162	40x16	看護婦	Nurse	job/class name label; white + dark versions
 todo	common/Subcommon	128, 163	40x16	警察官	Police Officer	job/class name label; white + dark versions
 todo	common/Subcommon	129, 164	32x16	司書	Librarian	job/class name label; white + dark versions
-keep	common/Subcommon	130, 165	32x16	ＯＬ	Office Lady	job/class name label; white + dark versions
+todo	common/Subcommon	130, 165	32x16	ＯＬ	Office Lady	job/class name label; white + dark versions
 todo	common/Subcommon	131, 166	40x16	パート	Part-Timer	job/class name label; white + dark versions
 todo	common/Subcommon	132, 167	32x16	女医	Doctor (female)	job/class name label; white + dark versions
 todo	common/Subcommon	133, 168	32x16	主婦	Housewife	job/class name label; white + dark versions

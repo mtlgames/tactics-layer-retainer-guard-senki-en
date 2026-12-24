@@ -54,7 +54,15 @@ Not a defect, `ok`:
 - the short costume names Space Murasame, Space Masamune and Earth Defenders;
 - a line that ends early before the hero's or the team's name: the player may enter a longer one, up to eight letters;
 - a portrait that belongs to someone else than the plate says, or an empty plate, in these lines of the original: 002_03_073,
-  020_01_296, 029_02_008, 052_09_029, 059_04_018, 103_09_053, 119_07_034, 119_14_020;
+  016_06_174, 018_05_071 to 018_05_092, 019_03_183 to 019_03_207, 020_01_272, 020_01_296, 029_02_008, 052_09_029, 059_04_018,
+  103_09_053, 119_07_034, 119_14_020;
+- short tails: in the game's font "p" and "q" go one pixel below the line, "g" and "y" up to three. Not cut, in any row;
+- the plate at the top left of the town: "Actions Left" has no number inside a shop, the EVENT badges and the arrows cover names on
+  the map, places at the edge of the map are cut there until it scrolls;
+- one frame while the next unit or costume loads: the name of the unit before, a half-drawn letter, a head without hair;
+- thin letters on some buttons of the bottom bar beside bold ones: the bold word would not fit;
+- "Seasonal" on the shop's button for seasonal goods; "Residential" on the town map for the Residential Area;
+- the team's name field is empty when you go in to change "Litina Guards": the editor holds ten letters, longer names start afresh;
 - Japanese that is part of a painted background (shop signs, posters, a street) and kept as scenery;
 - the hyphen in a stammer ("I-I"), a number before a full-width "％" with a gap;
 - black dots or a slanted black edge over a whole screen: the battle fading in or out;

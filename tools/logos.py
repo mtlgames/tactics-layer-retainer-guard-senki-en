@@ -34,6 +34,8 @@ def _(c, name, env):
                    (99, 77), (82, 77), (82, 83), (70, 83), (55, 83), (40, 85), (25, 87), (13, 89), (10, 75)])
     c.line((99, 107, 115), [(2, 34), (40, 28), (90, 25)])
     c.line((181, 198, 198), [(2, 35), (40, 29), (90, 26)])
+    c.column((108, 82, 120, 88), 122)  # ends of strokes on the ledge and at the frame
+    c.fill(SLATE, (149, 76, 151, 84))
     c.text("Class 2-B", 46, 37, 11, w=66, font="wave", fill=CHALK, strokes=[(1, (49, 115, 189))], turn=6)
     c.text("Miss Hirasaka", 80, 62, 22, w=134, font="wave", fill=CHALK, strokes=[(2.2, WHITE), (1.2, (66, 140, 214))], turn=2)
 
@@ -52,7 +54,7 @@ GOLD, BROWN = [(255, 247, 148), (239, 206, 66)], (140, 49, 33)
 
 @board(2)
 def _(c, name, env):
-    c.clear((129, 50, 142, 60), (9, 74, 15, 82))
+    c.clear((129, 50, 159, 76), (9, 74, 15, 82))  # with the ribbon's end, which hung on the last letter
     c.heal((14, 36, 76, 56), (12, 54, 140, 96))
     c.text("Onee-sama", 56, 49, 15, w=94, font="wave", fill=GOLD, strokes=[(2, BROWN)], turn=3)
     c.text("Battle", 78, 77, 29, w=112, font="wave", fill=GOLD, strokes=[(2.5, BROWN)], turn=4)
@@ -72,7 +74,8 @@ FIRE, DEEP, DUSK = [(198, 49, 33), (255, 140, 82)], [(49, 74, 206), (165, 173, 2
 @board(3)
 def _(c, name, env):
     c.clear((2, 58, 35, 71))
-    c.heal((66, 27, 81, 40), [(4, 32), (110, 32), (110, 58), (90, 69), (36, 69), (4, 58)], [(70, 67), (100, 57), (126, 57), (144, 62), (144, 101), (68, 101)])
+    c.heal((66, 27, 81, 40), [(4, 32), (92, 32), (92, 46), (111, 48), (111, 58), (90, 69), (36, 69), (4, 58)],
+           [(70, 67), (100, 57), (110, 57), (112, 61), (144, 62), (144, 101), (68, 101)])
     c.text("Curvy", 54, 47, 22, w=94, font="wave", fill=FIRE, strokes=[(3, DUSK), (1.8, WHITE)], turn=3)
     c.text("Slim", 106, 82, 23, w=66, font="wave", fill=DEEP, strokes=[(3, DUSK), (1.8, WHITE)], turn=3)
 
@@ -100,27 +103,33 @@ def _(c, name, env):
 
 
 # 5-8 the four Breezes
-def breeze(n, word, fill, rim, edge, width, right=142, left=12, thing=None):
-    """thing: right and upper edge of what stands before the lettering at the lower left."""
+def breeze(n, word, fill, rim, edge, width, right=142, left=12, thing=None, sky=None, end=77):
+    """thing: right and upper edge of what stands before the lettering at the lower left. sky: the colour behind the lettering at the
+    right, where a tree trunk would darken it. end: right end of the lettering on the strip."""
     x, y = thing or (left + 24, 84)
 
     @board(n)
     def _(c, name, env):
+        trunk = c.px[40:92, right:right + 10].copy()
+        if sky:
+            c.fill(sky, (right, 40, right + 9, 91))
+            c.clear((9, 67, 15, 73))  # the end of a stroke
         c.heal([(12, 24), (right - 16, 24), (right, 46), (right, 84), (right - 16, 90), (x, 90), (x, y), (left, y)])
+        c.px[40:92, right:right + 10] = trunk
         c.text(word, 66, 45, 23, w=width, font="wave", fill=fill, strokes=[(3, edge), (2, rim)], turn=3)
         c.text("Breeze", 97 if thing else 82, 74, 23, w=84 if thing else 92, font="wave", fill=fill, strokes=[(3, edge), (2, rim)], turn=3)
 
     @strip(n)
     def _(c, name, env):
         c.heal((left - 6, 1, left + 3, 31), near=[(*k, 60) for k in (*fill, edge)], solid=True)  # ends of strokes
-        c.heal((left + 2, 1, 77, 31), solid=True)
+        c.heal((left + 2, 1, end, 31), solid=True)
         c.text(word, 44, 9, 10, w=min(58, width * 0.62), font="wave", fill=fill, strokes=[(1.4, rim)])
         c.text("Breeze", 49, 22, 10, w=56, font="wave", fill=fill, strokes=[(1.4, rim)])
 
 
-breeze(5, "Spring", [(222, 33, 66), (255, 132, 156)], WHITE, (206, 41, 74), 90, right=132)
+breeze(5, "Spring", [(222, 33, 66), (255, 132, 156)], WHITE, (206, 41, 74), 90, right=132, sky=(255, 190, 198))
 breeze(6, "Summer", [(239, 107, 0), (247, 165, 66)], (255, 239, 206), (140, 66, 33), 102, thing=(54, 77))
-breeze(7, "Autumn", [(181, 33, 33), (247, 140, 74)], (255, 231, 206), (115, 33, 33), 102, left=16, thing=(48, 76))
+breeze(7, "Autumn", [(181, 33, 33), (247, 140, 74)], (255, 231, 206), (115, 33, 33), 102, left=16, thing=(48, 76), end=83)
 breeze(8, "Winter", [(115, 90, 148), (239, 99, 115)], WHITE, (82, 57, 99), 90, left=16, thing=(44, 61))
 
 

@@ -244,7 +244,7 @@
 {"id": "protectordata_121_name", "box": "protectordata.name", "jp": "星屑", "en": "Stardust"},
 {"id": "protectordata_121_desc", "box": "protectordata.desc", "jp": "天の川でさえ見劣りするような[n]暖かい、包まれるような衣装。", "en": "A warm, enveloping outfit that makes even the Milky[n]Way pale beside it."},
 {"id": "protectordata_122_name", "box": "protectordata.name", "jp": "ジャスティス", "en": "Justice"},
-{"id": "protectordata_122_desc", "box": "protectordata.desc", "jp": "コスプレ力が生み出した奇跡の結晶、[n]赤のリーダーとは名ばかり衣装。[n]リサ専用衣装", "en": "A true miracle born of Cosplay Power. The red[n]costume, a leader in name only. Exclusive to Lisa"},
+{"id": "protectordata_122_desc", "box": "protectordata.desc", "jp": "コスプレ力が生み出した奇跡の結晶、[n]赤のリーダーとは名ばかり衣装。[n]リサ専用衣装", "en": "A true miracle born of Cosplay Power. The[n]red costume, a leader in name only.[n]Exclusive to Lisa"},
 {"id": "protectordata_123_name", "box": "protectordata.name", "jp": "ムーン", "en": "Moon"},
 {"id": "protectordata_123_desc", "box": "protectordata.desc", "jp": "コスプレ力が生み出した奇跡の結晶、[n]青の知性あふれる衣装。[n]由宇専用衣装", "en": "A true miracle born of Cosplay Power. The blue[n]costume, brimming with intellect. Exclusive to Yu"},
 {"id": "protectordata_124_name", "box": "protectordata.name", "jp": "エンプレス", "en": "Empress"},

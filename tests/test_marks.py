@@ -32,7 +32,6 @@ def test_no_mark_reaches_the_text(fs):
 def test_button_letters_keep_their_strokes(fs):
     font = gfx.fonts(fs)["small"]
     for text in {r["text"] for r in gfx.labels() if r["font"] == "stamp"}:
-        for n, words in enumerate(text.split("|")):
-            y = stamp.FIRST + n * stamp.PITCH - 2 - font.top
+        for words, y in stamp.rows(font, text):
             hurt = {c: stamp.damage(g, x, y) for c, (g, x) in zip(words.replace(" ", ""), stamp.line(font, words, y))}
             assert max(hurt.values()) <= 3, (words, hurt)
