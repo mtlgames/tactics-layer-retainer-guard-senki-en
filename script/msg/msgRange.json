@@ -1,10 +1,10 @@
 [
 {"id": "msgRange_000", "box": "msgRange", "jp": "-", "en": ""},
-{"id": "msgRange_001", "box": "msgRange", "jp": "菱形", "en": ""},
-{"id": "msgRange_002", "box": "msgRange", "jp": "角型", "en": ""},
-{"id": "msgRange_003", "box": "msgRange", "jp": "直線", "en": ""},
-{"id": "msgRange_004", "box": "msgRange", "jp": "横", "en": ""},
-{"id": "msgRange_005", "box": "msgRange", "jp": "ブレス", "en": ""},
-{"id": "msgRange_006", "box": "msgRange", "jp": "波動砲", "en": ""},
-{"id": "msgRange_007", "box": "msgRange", "jp": "十字", "en": ""}
+{"id": "msgRange_001", "box": "msgRange", "jp": "菱形", "en": "Diamond"},
+{"id": "msgRange_002", "box": "msgRange", "jp": "角型", "en": "Square"},
+{"id": "msgRange_003", "box": "msgRange", "jp": "直線", "en": "Line"},
+{"id": "msgRange_004", "box": "msgRange", "jp": "横", "en": "Horizontal"},
+{"id": "msgRange_005", "box": "msgRange", "jp": "ブレス", "en": "Breath"},
+{"id": "msgRange_006", "box": "msgRange", "jp": "波動砲", "en": "Wave Gun"},
+{"id": "msgRange_007", "box": "msgRange", "jp": "十字", "en": "Cross"}
 ]

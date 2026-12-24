@@ -17,12 +17,12 @@
 {"id": "msgStatus_015", "box": "msgStatus.label_low", "jp": " CUTE :", "en": ""},
 {"id": "msgStatus_016", "box": "msgStatus.label_low", "jp": " WICKED:", "en": ""},
 {"id": "msgStatus_017", "box": "msgStatus.label_low", "jp": " HEALTH:", "en": ""},
-{"id": "msgStatus_018", "box": "msgStatus.range", "jp": "射程:%d-%d", "en": ""},
-{"id": "msgStatus_019", "box": "msgStatus.area", "jp": "範囲:%d-%d", "en": ""},
-{"id": "msgStatus_020", "box": "msgStatus.cost", "jp": "消費ＭＰ:%d", "en": ""},
-{"id": "msgStatus_021", "box": "msgStatus.effect", "jp": "効果:%s", "en": ""},
-{"id": "msgStatus_022", "box": "msgStatus.shape", "jp": "射程タイプ:%s", "en": ""},
-{"id": "msgStatus_023", "box": "msgStatus.special", "jp": "特殊効果:%s", "en": ""},
-{"id": "msgStatus_024", "box": "msgStatus.weapon", "jp": "射程:%3d", "en": ""},
-{"id": "msgStatus_025", "box": "msgStatus.weapon", "jp": "範囲:%3d", "en": ""}
+{"id": "msgStatus_018", "box": "msgStatus.range", "jp": "射程:%d-%d", "en": "Range %d-%d"},
+{"id": "msgStatus_019", "box": "msgStatus.area", "jp": "範囲:%d-%d", "en": "Area %d-%d"},
+{"id": "msgStatus_020", "box": "msgStatus.cost", "jp": "消費ＭＰ:%d", "en": "MP %d"},
+{"id": "msgStatus_021", "box": "msgStatus.effect", "jp": "効果:%s", "en": "Effect: %s"},
+{"id": "msgStatus_022", "box": "msgStatus.shape", "jp": "射程タイプ:%s", "en": "Shape: %s"},
+{"id": "msgStatus_023", "box": "msgStatus.special", "jp": "特殊効果:%s", "en": "Special effect: %s"},
+{"id": "msgStatus_024", "box": "msgStatus.weapon", "jp": "射程:%3d", "en": "Range%3d"},
+{"id": "msgStatus_025", "box": "msgStatus.weapon", "jp": "範囲:%3d", "en": "Area%3d"}
 ]

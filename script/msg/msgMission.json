@@ -1,12 +1,12 @@
 [
-{"id": "msgMission_001", "box": "msgMission", "jp": "敵の全滅", "en": ""},
-{"id": "msgMission_002", "box": "msgMission", "jp": "味方の全滅", "en": ""},
-{"id": "msgMission_003", "box": "msgMission", "jp": "%sの撤退", "en": ""},
-{"id": "msgMission_004", "box": "msgMission", "jp": "%sが大岩に隣接", "en": ""},
-{"id": "msgMission_005", "box": "msgMission", "jp": "回廊の突破", "en": ""},
-{"id": "msgMission_006", "box": "msgMission", "jp": "部屋からの脱出", "en": ""},
-{"id": "msgMission_007", "box": "msgMission", "jp": "城門への侵入", "en": ""},
-{"id": "msgMission_008", "box": "msgMission", "jp": "%sの破壊", "en": ""},
-{"id": "msgMission_009", "box": "msgMission", "jp": "友軍の全滅", "en": ""},
-{"id": "msgMission_010", "box": "msgMission", "jp": "%sの撃破", "en": ""}
+{"id": "msgMission_001", "box": "msgMission", "jp": "敵の全滅", "en": "Defeat all enemies"},
+{"id": "msgMission_002", "box": "msgMission", "jp": "味方の全滅", "en": "All allies defeated"},
+{"id": "msgMission_003", "box": "msgMission", "jp": "%sの撤退", "en": "%s retreats"},
+{"id": "msgMission_004", "box": "msgMission", "jp": "%sが大岩に隣接", "en": "%s is next to the boulder"},
+{"id": "msgMission_005", "box": "msgMission", "jp": "回廊の突破", "en": "Break through the corridor"},
+{"id": "msgMission_006", "box": "msgMission", "jp": "部屋からの脱出", "en": "Escape from the room"},
+{"id": "msgMission_007", "box": "msgMission", "jp": "城門への侵入", "en": "Enter the castle gate"},
+{"id": "msgMission_008", "box": "msgMission", "jp": "%sの破壊", "en": "Destroy %s"},
+{"id": "msgMission_009", "box": "msgMission", "jp": "友軍の全滅", "en": "All friendly troops defeated"},
+{"id": "msgMission_010", "box": "msgMission", "jp": "%sの撃破", "en": "Defeat %s"}
 ]
