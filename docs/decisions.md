@@ -29,3 +29,10 @@ D1-D8 come from the owner's standing answers in the harness prompt (2026-12-23),
 | D19 | 2026-12-24 | Contest 17 logo, lettered over a revealing drawing | redraw the picture, name plate | An opaque name plate over the old lettering; nothing of the drawing is redrawn (not asked). |
 | D20 | 2026-12-24 | 宇宙騎士ムラサメ, 宇宙武者マサムネ, 地球防衛軍 as costume names (80 px) | cut, smaller letters | Space Murasame, Space Masamune, Earth Defenders for now; the help lines have the full names. Small letters for the full ones are listed for phase 7 (not asked). Settled by D21. |
 | D21 | 2026-12-24 | The same three names, full in narrow letters | letters 3 px wide, short names | The short names stay. In 3 px letters "Space Samurai Masamune" still needs 87 px of 80, and the pair would no longer match; the help lines have the full names (not asked). |
+| D22 | 2026-12-25 | Units named in a stage's goal ("Defeat ガラーシャ") | leave, translate | The names in the stage files are drawn there, so they are translated (`stage_*_goal_*`), as in the glossary (not asked). |
+| D23 | 2026-12-25 | A percent sign in dialogue | "percent", full-width ％ | Full-width ％, as in the original: the game reads a half-width one as a printf code (not asked). |
+| D24 | 2026-12-25 | Party menu words in full | shorter words, wider box | The box is 16 px wider and the words stay whole: Team Name, Unit Number, Manual Sort (not asked). |
+| D25 | 2026-12-25 | The kana over the title logo (タクティクスレイヤー, its reading) | drop, English | "TACTICS LAYER" in the same place and colour (not asked). |
+| D26 | 2026-12-25 | Buttons shown at three quarters of their size: 準備, 戦闘開始 | Get Ready and Start Battle with broken letters, shorter words | Set Up, Start Fight: every letter keeps its strokes at both sizes (not asked). |
+| D27 | 2026-12-25 | Names wider than their plate | cut, thin letters | Bold narrow letters first, thin ones only for the longest (not asked). |
+| D28 | 2026-12-25 | The skill ウサびーむ | Usabeam, Bunny Beam | Bunny Beam: the pun is a rabbit's beam, and it fits the list (not asked). |

@@ -222,12 +222,12 @@ def pool(rom):
 
 
 def keys(rom, blocks, asks):
-    """{block: hash of what its shots depend on}: its own lines, the fonts, the plates' names, our code and the script that
-    shows it. The code comes from its sources: the built ARM9 also holds the string pool, which changes with every long name of
+    """{block: hash of what its shots depend on}: its own lines, the fonts, the emotion marks, the plates' names and letters, our
+    code and the script that shows it. The code comes from its sources: the built ARM9 also holds the string pool, which changes with every long name of
     an item and never shows in dialogue."""
     fs, strings = unpack.files(rom), pool(rom)[2]
-    base = hashlib.sha1(b"".join((ROOT / p).read_bytes() for p in ("asm/hooks.s", "tools/engine.py")))
-    for name in sorted(n for n in fs if n.startswith("font/")):
+    base = hashlib.sha1(b"".join((ROOT / p).read_bytes() for p in ("asm/hooks.s", "tools/engine.py", "fonts/latin.txt")))
+    for name in sorted(n for n in fs if n.startswith(("font/", "gra/mes_efe/"))):
         base.update(fs[name])
     for name in sorted(n for n in fs if n.startswith("data/namelist")):
         for line in fs[name].split(b"\r\n"):

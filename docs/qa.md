@@ -23,3 +23,8 @@
 - `0201dc78` cuts list lines at a size each caller sets. Two dialogs, one stage name, five episode titles and five judge lines lost
   their end. `LIST_BYTES` in `tools/script.py` now holds the sizes.
 - The name plate's slanted edge begins at 100 px, not 110: six long names ran into it.
+- A half-width `%` in dialogue goes through printf, and a line over 63 bytes with the longest hero's name hangs the game.
+- Stage goals draw the names of units from the stage files, which looked like developers' labels.
+- On the unit data page a name of seven sprites wrote into the job icon's tiles.
+- One-pixel strokes vanish on a button that is drawn at three quarters of its size.
+- An emotion mark covers the first letter of a line.

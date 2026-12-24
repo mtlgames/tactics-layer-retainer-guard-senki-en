@@ -332,7 +332,7 @@
 {"id": "skilldata_165_name", "box": "skilldata.name", "jp": "魚人クロー", "en": "Fishman Claw"},
 {"id": "skilldata_165_desc", "box": "skilldata.desc", "jp": "カマイタチ", "en": "Cutting whirlwind"},
 {"id": "skilldata_166_name", "box": "skilldata.name", "jp": "災いの煙", "en": "Smoke of Woe"},
-{"id": "skilldata_166_desc", "box": "skilldata.desc", "jp": "体調不良=体調不良2", "en": "Sickness=Sickness 2"},
+{"id": "skilldata_166_desc", "box": "skilldata.desc", "jp": "体調不良=体調不良2", "en": "Inflicts Sickness 2"},
 {"id": "skilldata_167_name", "box": "skilldata.name", "jp": "闇の瘴気", "en": "Dark Miasma"},
 {"id": "skilldata_167_desc", "box": "skilldata.desc", "jp": "呪い=呪い3", "en": "Inflicts Curse 3"},
 {"id": "skilldata_168_name", "box": "skilldata.name", "jp": "忘却の霧", "en": "Fog of Oblivion"},

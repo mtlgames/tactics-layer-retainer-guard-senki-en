@@ -25,6 +25,11 @@ Battle start, Congratulations, Ready Go, Time Up, Game Over and Win/Lose/Draw ar
 - **Where the pictures come from:** `tools/letter.py` (keyboards, location cards, calendar, shouts, tutorials) and
   `tools/logos.py` (title logo, contest logos) clean the original and letter it. To change one, edit its recipe and run
   `tools/letter.py NAME`. It needs OpenCV; the build does not.
+- **Square buttons** (font `stamp`): the game shows one that is not chosen at three quarters of its size and leaves out every
+  fourth row and column. `tools/stamp.py` places the letters so that no stroke falls on one.
+- **Emotion marks** (`gra/mes_efe`, `@iN>`): nine of them reach into the first letters of an English line, which starts further
+  left than a Japanese one. `tools/marks.py` moves their frames left by just as much.
+- **Wider party menu:** `gfx.WIDER` and [engine.md](engine.md), "Party menu".
 - The tutorial pictures copy menu words: change `gfx/labels.tsv` or an item name and look at them again.
 
 ## How it was surveyed

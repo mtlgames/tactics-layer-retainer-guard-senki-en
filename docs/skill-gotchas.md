@@ -64,3 +64,15 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
   after a text change count as the old verdict. Put a hash of the chapter in the verdict.
 - `graphics.md`: `tools/letter.py` pictures in `gfx/art/` hold only the changed pixels; look at `work/gfx/art/en/` for the whole picture.
 - `emulator-qa.md`: job labels become folders. "ABC" and "abc" are one folder on Windows, and one run's shots replace the other's.
+- `emulator-qa.md`: DeSmuME with a Lua script attached draws every frame. Warp with the script, save a state, go on from the state
+  without a script: fifteen times faster.
+- `emulator-qa.md`: a job's timeout has to allow for the wait for an emulator slot, or `pool.py` kills jobs that never started.
+- `emulator-qa.md`: English beside Japanese at 1x is unreadable for a reviewer. Put it over the Japanese frame at 2x.
+- `emulator-qa.md`: do not hash the tool itself into its resume key, nor the string pool's address: every edit re-shoots all.
+- `emulator-qa.md`: run long tours on a copy of the ROM or build to another path meanwhile; they read the file all the time.
+- `platform-nds.md`: list readers cut at the size their caller gives, not at the field's; collect those sizes from the code.
+- `platform-nds.md`: dialogue may pass through printf (a `%` eats letters), and a name code that grows can overflow the line buffer
+  and hang the game. Check line length with the longest name that can be entered.
+- `platform-nds.md`: sprites drawn at 75 % lose every fourth row and column: one-pixel strokes vanish.
+- `platform-nds.md`: a name plate can have room on the screen and none in VRAM: the next sprite's tiles start behind it.
+- `pipeline.md` Extract: names that look like developers' labels in map files can be drawn after all, by a goal text's `%s`.

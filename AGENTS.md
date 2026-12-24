@@ -10,7 +10,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Read the ROM: `python -X utf8 tools/unpack.py` -> work/unpack; then `tools/armdis.py` (code, xrefs), `tools/nitro.py sheets` (pictures)
 - Setup:    `python -X utf8 tools/setup_check.py`  (build + skill doctor + guard + smoke)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE=[[battle_03]]" --frames 1500 --sheet --shot-every 150` (any scene of `tools/debug/scenes.tsv`; options in the script's header; never ask the user to play to a scene)
-- Viewer:   `python -X utf8 tools/debug/view.py 005_01_068 --shots` (any line in the game's own box; scenario numbers, `all`, or `--file my.tsv`)
+- Viewer:   `python -X utf8 tools/debug/view.py 005_01_068` (any line in the game's own box; scenario numbers, `contest`, `all`, or `--file my.tsv`; `--sheet`, `--check`, never `--out work/qa/dlg` for single lines)
+- QA:       `python -X utf8 tools/qa.py` judges the shots and verdicts there are; which tool shoots what (`tools/tour.py`, `cycle.py`, `swap.py`, `cover.py`): `docs/qa.md`
 - Boxes:    `python -X utf8 tools/textboxes.py` (every line fits its box, `docs/boxes.tsv`); shots again: `tools/debug/marker.py`, then `tools/debug/boxshots.py`; who draws what where: `tools/debug/drawlog.py JOBS.txt`
 - Text edits: `python -X utf8 tools/batches.py fix FILE.tsv [--dry]` (`id<TAB>English`, wraps and checks; build after it: `%` lines have a 40-byte limit only the build knows). Reviews: `tools/review.py batches|story|fixed|check`
 - Pictures: `tools/gfx.py` (words on buttons, `gfx/labels.tsv`), `tools/letter.py` and `tools/logos.py` (drawn pictures, `gfx/art/`); how: `docs/re/graphics.md`

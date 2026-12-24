@@ -14,7 +14,8 @@ import numpy as np
 import gfx
 
 MIDDLE = 128, 96
-TEXT = 55, 127, 169  # first column that must stay free (the text starts at 56), rows of the three lines, lower screen
+TEXT = 55, 125, 169  # first column that must stay free (the text starts at 56), rows of the three lines, lower screen: as in
+# debug/glyphs.py, AREA
 
 
 def frames(d):
@@ -46,10 +47,10 @@ def reach(bank, d):
             continue
         pic, x0, y0 = bank.picture(bank.cells[cell])
         ys, xs = np.nonzero(pic)
-        rows = MIDDLE[1] + y + (ys + y0) * sy
-        xs = xs[(rows >= TEXT[1] - 1) & (rows < TEXT[2])]
+        top = MIDDLE[1] + y + (ys + y0) * sy  # an enlarged pixel goes on to the right and down
+        xs = xs[(top + sy > TEXT[1]) & (top < TEXT[2])]
         if len(xs):
-            out = max(out, int(np.ceil(MIDDLE[0] + x + (int(xs.max()) + x0) * sx)))
+            out = max(out, int(np.ceil(MIDDLE[0] + x + (int(xs.max()) + 1 + x0) * sx)) - 1)
     return out
 
 

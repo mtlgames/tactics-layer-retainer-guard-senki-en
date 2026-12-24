@@ -34,7 +34,9 @@ Stored advance: ASCII 6 (Font12) and 5 (Font10) for every letter, full-width 12 
   viewer does not run `04`, so its name plate stays on the first speaker.)
 
 **Limits:** `01` copies each line into a 64-byte buffer (`0202cbac`), codes included: 63 bytes at most. `02` copies each
-option with a limit of 0x22 bytes (`0202b7c8`). A longer line needs a code change.
+option with a limit of 0x22 bytes (`0202b7c8`). A longer line needs a code change. The names count at their full length: a
+line that passes 63 bytes with an eight-letter hero in it hangs the game (verified). The copy goes through printf, so a
+half-width `%` eats what follows ("30% of" reads "300f"): write the full-width ％. `tools/script.py` refuses both.
 
 ## Codes inside messages (verified: strings at `0206fbcb`, handlers in `020551b4` and `02055684`)
 Every code ends with `>`. Counts are uses in the 18,433 messages.
@@ -43,7 +45,7 @@ Every code ends with `>`. Counts are uses in the 18,433 messages.
 |---|---|---|
 | `@wN>` | wait N frames | 2170 |
 | `@un>` | hero's name (entered by the player) | 1825 |
-| `@iN>` | same handler as `@id>`, with a number: probably the emotion balloon (guess) | 1018 |
+| `@iN>` | emotion mark by the portrait: N is the number of the file in `gra/mes_efe` (verified) | 1018 |
 | `@fNNNN>` | change a portrait: two 2-digit numbers (`@f0200>`) | 989 |
 | `@sN>` | text speed, an index into a table | 618 |
 | `@id>` | see `@iN>`; no number | 296 |
