@@ -1,7 +1,7 @@
 [
 {"id": "065_02_004", "speaker": "タクミ", "box": "message", "jp": "（何か面白いことねぇかな……）", "en": "(Isn't there anything fun going on...?)"},
 {"id": "065_02_012", "speaker": "ししょＡ", "box": "message", "jp": "今日もお客すくないですね～", "en": "Not many visitors again today, huh~?"},
-{"id": "065_02_015", "speaker": "ししょＢ", "box": "message", "jp": "……そうね。", "en": "...No."},
+{"id": "065_02_015", "speaker": "ししょＢ", "box": "message", "jp": "……そうね。", "en": "...No, there aren't."},
 {"id": "065_02_017", "speaker": "ししょＡ", "box": "message", "jp": "というか……先輩。[n]いつになったらあたしは、司書とし[n]ての任務ができるんですか？", "en": "I mean... Senpai, when do I finally get[n]to go on a librarian's mission?"},
 {"id": "065_02_020", "speaker": "ししょＢ", "box": "message", "jp": "何の話？", "en": "What are you talking about?"},
 {"id": "065_02_024", "speaker": "ししょＡ", "box": "message", "jp": "だって、あたしカウンターで受付し[n]かやってないですよ。", "en": "I mean, all I ever do is sit at the[n]counter and check out books."},
@@ -17,7 +17,7 @@
 {"id": "065_02_050", "speaker": "ししょＡ", "box": "message", "jp": "早く誰か聞きに来ないかな…[n]…来ないかな……", "en": "I hope somebody comes and asks[n]soon... Isn't anybody coming...?"},
 {"id": "065_02_052", "speaker": "ししょＡ", "box": "message", "jp": "…………", "en": "......"},
 {"id": "065_02_054", "speaker": "ししょＡ", "box": "message", "jp": "……うぅ、[n]今日もお客さん少ないですね～", "en": "...Uuu, not many visitors again[n]today, huh~?"},
-{"id": "065_02_057", "speaker": "ししょＢ", "box": "message", "jp": "そうね。", "en": "No."},
+{"id": "065_02_057", "speaker": "ししょＢ", "box": "message", "jp": "そうね。", "en": "No, there aren't."},
 {"id": "065_02_064", "speaker": "タクミ", "box": "message", "jp": "（……暇なのも、[n]　考えものだよな……）", "en": "(...I guess having nothing to do is a[n]problem of its own...)"},
 {"id": "065_03_004", "speaker": "タクミ", "box": "message", "jp": "（この辺にいる人って……[n]　司書の人ばっかりだよな……）", "en": "(The people around here... They're all[n]librarians, aren't they...?)"},
 {"id": "065_03_006", "speaker": "タクミ", "box": "message", "jp": "（て、図書館なんだから[n]　当たり前か……）", "en": "(Well, it's a library, so of course[n]they are...)"},

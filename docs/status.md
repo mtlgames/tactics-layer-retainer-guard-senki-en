@@ -30,7 +30,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     The shots behind `textboxes.py` are in `work/qa/shots/`; `tools/debug/marker.py` and `boxshots.py` make them again.
   - Phase 6: all 22,321 lines have English, reviewed in 31 batch groups and 25 story chapters by the review agent. Every Critical,
     Important and Minor finding is applied or waived (`docs/polish.md` is fully ticked). All 424 graphics rows are redrawn and
-    go in through the build (`docs/re/graphics.md`). Seen in the built game: title, menus, name entry (all three keyboard pages
+    go in through the build (`docs/re/graphics.md`). The outside review of 2026-12-24 found 12 Important strings the report parser had
+    dropped and two cards at odds with the map: fixed, and `review.py` now fails on any line it cannot read. Chapters 20 and 22
+    to 25 were reviewed again: no Critical or Important. Seen in the built game: title, menus, name entry (all three keyboard pages
     type what they show), calendar, one location card, town, party, battle, three contests. The rest is for the phase 8 tour.
 - **Next, phase 7:**
   1. Make `tools/check.py` the phase's one command: tests, `batches.py lint`, `textboxes.py`, `gfx.py rows`, `docs/polish.md` ticked,
@@ -38,7 +40,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. Fix the header of party, contest and battle (top right): a long costume name such as "High Schooler" runs under its icon.
      It is right-aligned with the icon at a fixed place: move the icon, or draw the name in small letters.
   3. In the same place, small letters for costume names that are too wide, so that Space Knight Murasame, Space Samurai Masamune and
-     Earth Defense Force come back in full (D20).
+     Earth Defense Force come back in full (D20). The same for "Stag Beetle 1 Arms" (`weapondata_095_name`, one pixel too wide).
   4. Look at the "Actions Left" heading in the town (top left).
 - **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`): the 947 KB of dialogue may grow by about
   a third. The build stops with an error when the image is too big. `script.edits` names every line that does not fit.

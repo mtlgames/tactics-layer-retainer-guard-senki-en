@@ -26,7 +26,8 @@ Real problems only. A line that works, but that you would have put differently, 
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor
-One line each: `- id | JP gist | problem | complete English line to put there`. The replacement line keeps every `@` code of the
+One line each: `- id | JP gist | problem | complete English line to put there`. One id a line, in full: the same problem in three
+lines is three lines of the report. Remarks that ask for no change go under Assessment. The replacement line keeps every `@` code of the
 Japanese in order and leaves out `[n]`; it has to fit 3 lines of about 36 letters.
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why.

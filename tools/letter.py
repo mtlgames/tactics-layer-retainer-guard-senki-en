@@ -181,7 +181,7 @@ def keyboard(c, name, env):
 PLACES = {
     0: "Schoolyard", 1: "Classroom", 2: "Rooftop", 3: "Hallway", 4: "Student Council Room", 5: "Akizuki Shrine", 6: "Park",
     7: "Reception Desk", 8: "Consulting Room", 9: "Hirasaka Shopping Street", 10: "Nogawa Laundry", 11: "Akigahara Electric Town",
-    12: "Gamerssu", 13: "Contest Hall", 14: "Riverside", 15: "Cafe", 16: "Kitchen", 17: "Residential Street", 18: "Home", 19: "My Room",
+    12: "Gamerssu", 13: "Contest Hall", 14: "Riverbank", 15: "Cafe", 16: "Kitchen", 17: "Residential Area", 18: "Home", 19: "My Room",
     20: "Akizuki Dojo", 21: "Hirasaka Library", 22: "Sports Field", 23: "Eriko's Room", 24: "Forest Clearing",
     25: "Hirasaka General Hospital", 26: "Backstage", 27: "Back Alley", 31: "Training Hill", 32: "Windrest Shore", 33: "Twin Cliff Hill",
     34: "Parched River", 35: "Gale Canyon", 36: "Dream River", 37: "Eternal Plain", 38: "Silent Marsh", 39: "Warrior Wood",
@@ -238,7 +238,7 @@ LISTS = {
     (10,): ["No Equipment", "Newspaper", "Futon Beater", "Bamboo Sword", "Blade"],
     (100, 101): ["Shrine Maiden", "Nurse", "Doctor", "Queen", "Knit"],
     (102,): ["Shrine Maiden", "Nurse", "", "", "Knit"],
-    (103, 104): ["Nothing Equipped", "Angel Cure", "Angel Heal"],
+    (103, 104): ["No Equipment", "Angel Cure", "Angel Heal"],
 }
 
 

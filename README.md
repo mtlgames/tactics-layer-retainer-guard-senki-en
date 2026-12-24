@@ -13,11 +13,11 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Name entry | Not started |
-| Credits | Not started |
+| Dialogue / story | Translated and reviewed; not tested in the game yet |
+| Menus, items, skills, system messages | Translated and reviewed; not tested in the game yet |
+| Title screen, logos, graphics with text | Redrawn; not tested in the game yet |
+| Name entry | Done: English keyboards |
+| Credits | Translated; not tested in the game yet |
 
 ## What's here
 

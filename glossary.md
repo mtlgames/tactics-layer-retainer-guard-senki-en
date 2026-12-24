@@ -14,6 +14,7 @@ is the default.
 ## Style rules
 - American spelling. Plain ASCII: straight quotes, `...`, `--`.
 - Punctuation map: 「」 -> "...", 『』 -> '...' for titles and coined names (quotes only where the line needs them), ・・・ and … -> ...,
+  a silent line of its own (…………) -> `......`,
   ！？ -> !?, ～ at a word's end -> a stretched word or `~`, （ ） around a whole line (a thought) -> ( ).
 - Family forms kept as suffixes: 姉 -> -nee, 姉ちゃん -> -neechan, 姉さま -> -neesama. Alone they become English: お姉ちゃん "big sis".
 - Personality stats are the game's own English: SEXY, CUTE, WICKED, HEALTH.
@@ -143,6 +144,8 @@ is the default.
 | 秋ヶ原 | Akigahara | | plays on Akihabara | |
 | 秋ヶ原電気街 | Akigahara Electric Town | | | |
 | 野川クリーニング | Nogawa Laundry | | card | |
+| 河川敷 | Riverbank / riverbank | | card "Riverbed"; the same on the town map, place plate and card | Riverside |
+| 住宅街 | Residential Area / residential area | | card "Street"; the same on the town map, place plate and card | Residential Street |
 | ゲーマーっす | Gamerssu | | Gajo's shop; plays on the chain Gamers | |
 | ドンキホーテ | Don Quixote | | the cafe where Yu works | |
 | 第一研究所 | First Laboratory | | | |
@@ -215,7 +218,7 @@ is the default.
 - STR上昇10% -> `STR +10%`. ＋　魅了 -> `+ Charm`. HP回復（小/中/大） -> restores a little / some / a lot of HP.
 - Names of items, equipment and skills: title case, no article, at most the letters the limit column gives. Real-world things get their
   everyday English name (布団たたき Futon Beater), puns get a pun. The same Japanese word has the same English in every table.
-- Monster species: モチ Mochi, カエル Frog, クリオネ Sea Angel, ひつじ巻き/羊巻き Sheep Roll, くわがた Stag Beetle, ヘビ魚/蛇魚 Snakefish, イッカク/一角獣 Narwhal,
+- Monster species: モチ Mochi, カエル Frog, クリオネ Sea Angel, ひつじ巻き/羊巻き Sheep Roll, くわがた Stag Beetle (weapondata_095 "Stagbeetle 1 Arms": one pixel short, until phase 7's small letters), ヘビ魚/蛇魚 Snakefish, イッカク/一角獣 Narwhal,
   イエティ Yeti, ギョジン/魚人 Fishman, ふくろう Owl. A number after it stays: `Mochi 1`.
 - Names of single monsters (enemydata, namelist_enemy) are jokes on food, bands and brands: use the known word when the katakana is one
   (キナコ Kinako, サーモン Salmon, ミカエル Michael), else Hepburn without macrons.

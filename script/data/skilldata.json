@@ -1,5 +1,5 @@
 [
-{"id": "skilldata_000_name", "box": "skilldata.name", "jp": "装備無し", "en": "Nothing Equipped"},
+{"id": "skilldata_000_name", "box": "skilldata.name", "jp": "装備無し", "en": "No Equipment"},
 {"id": "skilldata_000_desc", "box": "skilldata.desc", "jp": "何も持っていない", "en": "Not holding anything."},
 {"id": "skilldata_001_name", "box": "skilldata.name", "jp": "カチューシャ投げ", "en": "Headband Toss"},
 {"id": "skilldata_001_desc", "box": "skilldata.desc", "jp": "カチューシャはただの飾りじゃありません！[n]消費MP18　射程：0-0　範囲：2-3[n]周囲のユニットに小ダメージ", "en": "Headbands aren't just for decoration![n]MP 18  Range 0-0  Area 2-3[n]Light damage to all units nearby"},

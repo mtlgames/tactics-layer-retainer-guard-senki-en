@@ -56,5 +56,11 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
   reports with the script: 3,800 table lines had a translation and no review.
 - `translation.md` Batches: `merge()` copies a changed line to every entry with the same Japanese and the same old English. Short
   words differ by context (金: Friday, blond): put every such id in the fix with its own English.
-- `translation.md` Story pass: a chapter changed by its own Minor fixes loses its verdict; `tools/review.py fixed` writes it again.
+- `translation.md` Story pass: a chapter changed by its own Minor fixes loses its verdict; `tools/review.py fixed` writes it again,
+  if nothing but the reported lines and punctuation differs from the text the report judged.
+- `translation.md` Review: reviewers name several ids in one bullet ("X (same text in 010, 011)", "X, 092, 094") or in prose. A
+  parser of `id |` lines drops those without a word: 12 Important strings got past the gate. Fail on every line it cannot read.
+- `translation.md` Story pass: `qa_gate.py` keeps a verdict's date by its content (`verdicts/.mtimes`), so the same words written again
+  after a text change count as the old verdict. Put a hash of the chapter in the verdict.
+- `graphics.md`: `tools/letter.py` pictures in `gfx/art/` hold only the changed pixels; look at `work/gfx/art/en/` for the whole picture.
 - `emulator-qa.md`: job labels become folders. "ABC" and "abc" are one folder on Windows, and one run's shots replace the other's.
