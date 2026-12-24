@@ -1,14 +1,14 @@
 [
-{"id": "172_01_001", "speaker": "ルガル", "box": "message", "jp": "全ては奴の手のひらの上か……[n]だが、再び拾ったこの命。", "en": ""},
-{"id": "172_01_003", "speaker": "ルガル", "box": "message", "jp": "せいぜい楽しませて[n]もらうこととしようか！", "en": ""},
-{"id": "172_02_001", "speaker": "ゴトビキ", "box": "message", "jp": "ご、ごんどはこの前の[n]ようにはいかないぞ……", "en": ""},
-{"id": "172_03_001", "speaker": "ファル", "box": "message", "jp": "まさか、僕に勝ったとか思って[n]ないよね？", "en": ""},
-{"id": "172_03_002", "speaker": "ファル", "box": "message", "jp": "最初に会った時、[n]尻尾を巻いて逃げ出したことは[n]ちゃんと覚えてるよね？", "en": ""},
-{"id": "172_03_004", "speaker": "ファル", "box": "message", "jp": "まだ、一勝一敗引き分けなんだよ！[n]ここでお前達は死んで！[n]僕の勝利で終るんだ！", "en": ""},
-{"id": "172_04_001", "speaker": "スイセン", "box": "message", "jp": "よくよく考えたんだけどさ。[n]アンタ達って卑怯よね？", "en": ""},
-{"id": "172_04_002", "speaker": "スイセン", "box": "message", "jp": "寄ってたかって美しいこのアタシを[n]狙うなんてねぇ？", "en": ""},
-{"id": "172_04_003", "speaker": "スイセン", "box": "message", "jp": "死ぬってのは、[n]本当に痛かったっていうか……", "en": ""},
-{"id": "172_04_005", "speaker": "スイセン", "box": "message", "jp": "アンタ達も一辺、[n]死んでみろってのよ！[n]不公平でしょうが！", "en": ""},
-{"id": "172_05_001", "speaker": "ルネ", "box": "message", "jp": "ふふふっ、さぁ、[n]今度こそあたくしのモノに[n]してあげる。", "en": ""},
-{"id": "172_05_003", "speaker": "ルネ", "box": "message", "jp": "抵抗してもいいけど、[n]今度は逃がさないわよ。", "en": ""}
+{"id": "172_01_001", "speaker": "ルガル", "box": "message", "jp": "全ては奴の手のひらの上か……[n]だが、再び拾ったこの命。", "en": "So it was all in the palm of his hand...[n]Yet I have been handed this life a[n]second time."},
+{"id": "172_01_003", "speaker": "ルガル", "box": "message", "jp": "せいぜい楽しませて[n]もらうこととしようか！", "en": "Then let me at least wring some[n]amusement from it!"},
+{"id": "172_02_001", "speaker": "ゴトビキ", "box": "message", "jp": "ご、ごんどはこの前の[n]ようにはいかないぞ……", "en": "Th-this time... it no go... like[n]last time..."},
+{"id": "172_03_001", "speaker": "ファル", "box": "message", "jp": "まさか、僕に勝ったとか思って[n]ないよね？", "en": "You don't seriously think you beat[n]me, do you?"},
+{"id": "172_03_002", "speaker": "ファル", "box": "message", "jp": "最初に会った時、[n]尻尾を巻いて逃げ出したことは[n]ちゃんと覚えてるよね？", "en": "You do remember how you turned tail[n]and ran the first time we met, right?"},
+{"id": "172_03_004", "speaker": "ファル", "box": "message", "jp": "まだ、一勝一敗引き分けなんだよ！[n]ここでお前達は死んで！[n]僕の勝利で終るんだ！", "en": "It's one win each, so we're still tied![n]You're all gonna die here, and it ends[n]with me winning!"},
+{"id": "172_04_001", "speaker": "スイセン", "box": "message", "jp": "よくよく考えたんだけどさ。[n]アンタ達って卑怯よね？", "en": "You know, I gave this a good, long[n]think. You people are such cowards,[n]aren't you?"},
+{"id": "172_04_002", "speaker": "スイセン", "box": "message", "jp": "寄ってたかって美しいこのアタシを[n]狙うなんてねぇ？", "en": "Ganging up like that on beautiful me,[n]of all people!"},
+{"id": "172_04_003", "speaker": "スイセン", "box": "message", "jp": "死ぬってのは、[n]本当に痛かったっていうか……", "en": "And dying, let me tell you, really,[n]truly hurt..."},
+{"id": "172_04_005", "speaker": "スイセン", "box": "message", "jp": "アンタ達も一辺、[n]死んでみろってのよ！[n]不公平でしょうが！", "en": "So why don't you all try dying once[n]too! It's only fair, isn't it!?"},
+{"id": "172_05_001", "speaker": "ルネ", "box": "message", "jp": "ふふふっ、さぁ、[n]今度こそあたくしのモノに[n]してあげる。", "en": "Ufufu... Come now, darlings. This time,[n]I shall make you mine."},
+{"id": "172_05_003", "speaker": "ルネ", "box": "message", "jp": "抵抗してもいいけど、[n]今度は逃がさないわよ。", "en": "Resist if you like, but this time I won't[n]let you get away."}
 ]

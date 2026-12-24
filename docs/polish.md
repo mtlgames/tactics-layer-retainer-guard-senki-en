@@ -1,0 +1,195 @@
+# Polish list
+
+Minor findings of the reviews (`tools/review.py findings`), worked off in one pass in phase 7: `[x]` = fixed, or `waived: reason`.
+Fixes go through `tools/batches.py fix`. One line each: id | what the Japanese says, the problem | suggested English.
+
+- [x] 001_06_362 | 敵に囲まれて大ピンチって感じね | "in a huge pinch" is a calque of 大ピンチ. English says "in a pinch" for a mild difficulty, so the danger sounds small. | So, Saeki's situation, was it? Basically, she's surrounded by enemies and in serious trouble.
+- [x] 001_06_371 | ピンチを一気に挽回するとっておき | "just the ace to turn this pinch around in one go" is stiff, and it uses up the card image before "trump card" in 001_06_377. | I've got just the thing to turn this mess around in one go. It's called a @c1>skill@c0>.
+- [x] 001_07_168 | そっか。しょうがない。それじゃあ私も手伝わないとね | "It can't be helped" is a stock phrase. Here it sounds resigned, when Yu is warmly giving in to Lisa at the peak of the scene. | @s10>I see. @w72>@s6>Well, that settles it. @w24>@f0201>@s9>In that case, @s7>I'd better help, too.
+- [x] 001_06_142 | しょうがないですね (Oka, after Lisa's apology for not telling them) | The same stock phrase. It does not read as an answer to "I'm sorry"; the Japanese is mild, forgiving exasperation. | @s7>Well, no matter.
+- [x] 002_08_163 | リサに対してコン…… (cut off before "challenged her to a contest") | "She told Lisa a con..." is not a sentence that could continue into "contest", so the slip he nearly makes is lost. | Oh yeah, she came by again. And who knows what she was thinking, but she challenged Lisa to a con...
+- [x] 002_10_182 | はい、大丈夫です, answering "you do know the rules, Kamine-san?" | "Yes, I'm fine!" answers a different question. | Yes, I know them!
+- [x] 002_08_106 | この人にだけは見つからないようにしないと "she of all people mustn't spot me" | "Make sure she's the one person who doesn't spot me" is a calque of だけは and hard to follow. | (Why me...? Next time I come here... ...I've gotta make sure that she, of all people, doesn't spot me...)
+- [x] 003_01_126 | どんまい "don't let it get to you" | "Don't mind it" is a literal rendering of the Japanese-English phrase and reads as an error. | ...Don't let it get to you.
+- [x] 003_01_213 | 日直、号令。 | The glossary has 日直 as "class duty", used in 001_01 and 002_09; "class monitor" suggests a different, permanent post. | Whoever is on class duty, dismiss the class.
+- [x] 003_04_134 | 可哀相なことをしたと思うわ = she thinks she did something cruel to them | "It was a pitiful thing I did to them" is a calque; "pitiful" reads as "pathetic" | I did a cruel thing to them, I think. Back then, I did not yet understand my own talent.
+- [x] 003_04_195 | 今日の俺が優しく見えるって言うなら | "if I seem kind today to you" has stiff word order for the hero | But... well, if I seem kind to you today, Kiriko-senpai...
+- [x] 004_02_074 | そいつ十分マシなレベルだから = her case is mild compared with others | "She's at a perfectly decent level" is a calque; it sounds like a skill rating, not a doctor's verdict | Relax, Kamijo. As cases go, hers is pretty mild.
+- [x] 006_01_185 | いい機会だから説明してあげる | "It's a good chance, so I'll explain" is a calque and too stiff for Yurika. The same phrase is in 006_02_051 and, outside this file, 017_01_134 (also Yurika). | Fine. Now's as good a time as any to explain. What do you want to know?
+- [x] 006_02_051 | せっかくの機会だからアタシからも指摘してあげるわ | Same calque, "It's a good chance, so...". | Saeki seems to be aware of it. While we're at it, I'll point some things out too.
+- [x] 006_03_172 | 今日はありがと。色々話せてすっきりした | "Thank you for today" is a stock-phrase calque. Yu is thanking him for listening. | Thanks for listening today. I feel so much better after talking about it all.
+- [x] 006_03_222 | だから、いつの時代のスポコン主人公だよお前 | "I'm telling you, what era's sports manga hero are you?" keeps the Japanese word order, and だから here is exasperation, not "I'm telling you". The jab loses its snap. | Seriously, what decade's sports manga did you crawl out of?
+- [x] 006_05_052 | 三日坊主……ということだけはないようね | 三日坊主 is someone who gives up after three days. "Three-day wonder" suggests short-lived fame, so the meaning slips. | (It would seem... that he is not one to give up after three days, at least.)
+- [x] 006_05_122 | だからなんの…… | "Like I said" is a calque of だから, and he has not said this before. He is asking again what is going on, and gets cut off. | But what's this all ab--
+- [x] 006_07_101 | 博士は敵が道を… | The glossary gives "Doc" to the hero and "Doctor" to everyone else. Lisa and Yu also say "Doc" in 001, 002, 010, 013 and 014, and "Doctor" from 014 on, so this needs one decision for the whole script. | B-But... the Doctor said the enemy can only open a path on... on a Saturday or Sunday in our world...
+- [x] 006_08_017 | つまらないわね | "boring" for "dull" | (How dull.)
+- [x] 006_08_019 | 本当につまらない勝負 | same | ...What a truly dull contest.
+- [x] 006_08_043 | つまらなそうな顔 | same | And yet, why do you look as if you find it so terribly dull?
+- [x] 006_08_045 | 私がいつ、つまらなそうな顔をしていたというの | same; it echoes 043 | ...What do you mean? When did I ever look as if I found it dull? @w30>@f0502>What an amusing joke.
+- [x] 006_09_013 | 勝敗の決まった勝負程、つまらないものはない | same | ...I thought it over once more. @w30>@f0501>Nothing is as dull as a contest already decided.
+- [x] 007_02_128 | 私にあわせるために適当にあやまったの | "whatever sorry words would suit me" is not natural English, and "sorry words" reads as "pitiful words" | I see... So you just said any old apology to keep me happy.
+- [x] 007_03_280 | しょうがねぇな | "Guess I've got no choice" is a crutch phrase here (also 007_02_198 and 007_02_318, with near-copies in 007_06_085 and 007_06_094). Only 007_02_318 needs it, because Eriko echoes it. | (Eriko did say to meet her there... Man, what a pain...)
+- [x] 007_05_201 | 情けない人ですね。死ぬんですか？ | This is the 「バカなの？死ぬの？」 taunt. "Are you going to die?" reads as a sincere question. | You can't even take responsibility for your own words? How pathetic. Do you have a death wish?
+- [x] 007_06_036 | 昨日も、一昨日も、その前も | "the last two days before it" is clumsy, and the grudging day-by-day count is lost | If only you'd study quietly... Yesterday, the day before, and the day before that... @w30>@i03>You were noisy, yes?
+- [x] 007_06_088 | え～、嫌ですよ!! | "Ewww" is disgust; え～ is a whine of protest | Whaaat, no way!! What if somebody sees us at school?
+- [x] 007_07_166 | 随分とショックを受けていたわね | "That was quite a shock" does not say who was shocked. Kiriko means that Renee was, and that this is what broke the spell. | Fufu, what are you saying? @w30>@f0502>@id>Did you forget the weakness you revealed? You took quite a shock just now.
+- [x] 008_01_176 | 唯一にて最大の弱み (her only weakness, and her greatest) | 最大 is dropped. | Exactly! My grandchild is perfect in every way!! This is her only weakness, and her greatest!
+- [x] 008_02_073 | １人でもプレゼントを買えるように協力して欲しい | "help you get so you can buy it on your own" is clumsy, and this is the turning point of the scene. | But if you're asking me to help you learn to buy it by yourself, I'm listening.
+- [x] 008_03_386 | ……そういう……話なのか？ (is it that serious a matter?) | "that kind of story" is a calque of 話. | Forget you said it...? @w30>@i29>@f0605>...Is it... something that bad?
+- [x] 008_03_438 | さすがに……特訓だなんて言えないよな | "No way... can I tell you it's training" has the pause in the wrong place, so the inversion reads as broken English. | (I sure can't tell you... that it's training so she can buy you a present.)
+- [x] 008_04_124 | 今のように人の目に怯えるということはなかった (she wasn't afraid of being looked at, as she is now) | "frightened of people's eyes" is a calque. | Back then she was still a bit shy, but... @w30>@i11>being looked at didn't frighten her as it does now.
+- [x] 008_06_400 | できる奴ががんばるより、できない奴ががんばる方がすごい | "when someone who can't do it tries than when someone who can does" has to be read twice, and it is the point of his speech. | If you ask me, trying hard at what you can't do is way more amazing than at what you can.
+- [x] 009_01_107 | 抜け駆けしないように見張ってただけ | "steal a march on me" is too bookish for loud, bratty Eriko, though it suits Renee in 007_01_018. | I was just keeping watch so @un>-senpai wouldn't try to sneak in ahead of me!
+- [x] 009_01_149 | しょうがない、@un>。悪いんだけど | "It can't be helped" is the stock calque, and stiff for Yu among friends. | Oh, well. @un>, sorry, but could you come by the cafe after school?
+- [x] 009_03_047 | 『ドジッ娘メイドの日替わりケーキ』 | The glossary maps 『』 around coined names to single quotes, but this line uses double quotes. | I believe it is sold as 'The Clumsy Maid's Cake of the Day'?
+- [x] 009_09_061 | 何とか隙を突けば、脱出できる | Yu calls Gotobiki "it". He is male in the glossary, and she says "he's back" in 009_09_362. | I can fight. If I can just catch him off guard, I can get away.
+- [x] 009_09_059 | 俺が逃げたら！由宇姉はどうなるんだよ！ | "If I run! What happens to you" cuts one English sentence in two. | Like hell I can do that!! If I run, what happens to you, Yu-nee?!
+- [x] 009_08_205 | て、今はそんなの後回しだ！ | "Wait, that can wait" is an accidental echo in an urgent line. | No, forget that for now! Yu-nee!!
+- [x] 009_05_043 | 相談に乗ってあげたのだから@un>のおごりよね？ | Kiriko is speaking to the hero, but the English talks about him in the third person. | Last time cured me of waitressing. Oh, and I gave you advice, so this is your treat, yes, @un>?
+- [x] 009_04_045 | 店長が同意しないで下さい | "Don't you agree with her, sir." reads as a question missing its question mark. | Don't go agreeing with her, sir. @w30>@i11>But Yu-nee really is late. Kiriko-senpai's not up to anything today, right?
+- [x] 009_04_042 | 人生の悲哀と哀愁が漂う、趣のある言葉かと | "They" has nothing to refer to, because the line before says "wisdom" in the singular. | Yet I find the words have a certain charm, steeped in the sorrow and pathos of life.
+- [x] 009_04_232 | 闇打ちも……やむをえませんね | "An ambush in the dark... can't be helped, either" is a calque, and Eriko's menace is lost. | ...I may have no choice... but to jump him in a dark alley...
+- [x] 009_06_030 | 血で血を洗う！　壮絶な戦い | "Where blood washes blood" is the Japanese idiom word for word. It reads as a mistake, not as Hattori's bombast. | N-No way... a love letter?! At last! The war for @un>! An epic battle! Blood will have blood!!
+- [x] 010_04_039 | 今さら気にしないわよ | The subject is flipped. Yurika says that she no longer minds being bothered. "Bit late to worry about that" tells the hero that he shouldn't bother worrying. | I gave up minding that ages ago.
+- [x] 010_05_352 | いいわけねぇだろう！お前は俺の大事な幼なじみだぞ!! | "Like hell I'll never mind!" is broken English at the emotional peak of the chapter. The reply to Lisa's "Never mind about me" (010_05_349) has to land at once. | Like hell I will! You're my childhood friend, and you matter to me!!
+- [x] 010_08_231 | なんで@un>ちゃんは！いつもそうやって!! | "Why do you, @un>-chan! Why do you always do that!!" reads as a typo, not as Lisa choking up. | Wh-What are you saying? Why, @un>-chan?! Why do you always do that?!
+- [x] 010_04_107 | ……ん!!　起きて！@un>ちゃん!! | The ん is the tail of "@un>ちゃん" as the hero wakes up. "...n!!" means nothing in English, because "-chan" is not heard in it. | ...-chan!! Wake up! @un>-chan!!
+- [x] 012_02_068 | 直接、手出ししてないんだよね？ (you did not interfere directly, right?) | "Lay a hand on anything" is a literal reading of 手出し. It also loses the link to "obstruct" in 012_02_060 and the check-question ending. | ...You did not interfere directly, @un>. Correct? Yet it is your fault, @un>?
+- [x] 011_05_175 | あの人は本当に趣味が悪いな | "Lousy taste" sounds like taste in clothes or music. Here it means Yurika is being nasty by making him confess within Shizuka's hearing. | (...Man, that woman's got a mean streak... Making me say all that with Shizuka right next to me.)
+- [x] 011_03_375 | いつもひいきにしてくれている、お、か、え、し | The syllable-by-syllable tease falls on whole words of an ordinary clause ("thank, you, for, always, shopping here"), so it looks like a punctuation error. | Don't mention it, hon. You're such a good customer. Call it a, lit, tle, thank, you.
+- [x] 013_08_028 | 何も考えてないけど…… (answering "any plans after this?") | "I haven't thought of anything" is a calque and does not answer the question. | No plans yet, but... @w30>@f0102>@i32>what's up, @un>-chan?
+- [x] 013_06_015 | どうせろくでもないことなんだろ？ | "It's gotta be something no good" is not natural English. Change it together with 013_06_021; Eriko's "It is not!" between them still fits. | You came to me and not Yu-nee. That alone tells me it's gotta be trouble, right?
+- [x] 013_06_021 | 十分ろくでもないことだろうが | "That's plenty no good right there" has the same problem, and the comeback falls flat. | That's plenty of trouble right there.
+- [x] 013_13_063 | 色々な偶然が重なって、幼なじみになれた | "we got to be friends" drops "childhood friends", the word this exchange turns on (054, 057); "chance things piled up" is a calque. | We were born in different worlds, but by all sorts of chances, we got to be childhood friends.
+- [x] 013_13_200 | @un>ちゃん達に秘密に | 達 is lost: she kept it from both of them, the hero and Yu. | Yeah. That's why... @w30>@i11>I didn't like keeping that world a secret from you and U-neechan, @un>-chan.
+- [x] 013_14_192 | また唐突だな | また only adds surprise here; "again" suggests that Yu had just done the same thing before. | Well, that's out of the blue.
+- [x] 013_15_369 | 正気ですか？ | "Are you sane?" is a calque and too stiff for a flustered Eriko. | Ah? Eh? Wh-what are you...? Huh? Are you out of your mind? You know I'm not Yuka-senpai, right?
+- [x] 013_17_213 | 贅沢で嫌味な話 | 嫌味 here is obnoxious or smug, not "spiteful"; Kiriko means no malice. | To someone poor and starving... a story like this must sound spoiled and smug.
+- [x] 013_18_193 | わしは異世界から来た魔物よ | A proud statement; the tacked-on "eh?" turns it into a question, and the tag returns in 215 and 223. | Kah-kah-kah! Just so. I am a monster come from another world.
+- [x] 013_19_333 | 俺に！　あきらめろってのか!? | "You want me! To just give up?!" copies the Japanese break and reads as broken English at the emotional peak. | Then tell me what world he's NOT beyond saving in!! Are you telling me to just give up?!
+- [x] 015_02_009 | それだけ危険だってこ… (cut off) | "it's that dang..." reads as the mild swear word "dang", not as a cut-off "dangerous". | (Going into the enemy's world means... ...it's just that danger-- @w30>@f0600>@i29>...Huh? Is that...?)
+- [x] 015_02_030 | さっきのことで悩んでるって思った | "worrying about before" is not natural English. | Knowing you, @un>-chan, I thought you'd be worrying about all that... @w30>@i32>Was I wrong?
+- [x] 016_04_057 | 何故そこまで私を信用する = why trust me to such an extent | "trust me so far" reads as "until now". | Why do you people trust me so much?
+- [x] 018_01_125 | しーちゃん!?　もう大丈夫なの！ | Lisa is asking, and Shizuka's next line (もう大丈夫) answers her; the English states it as a fact | Shii-chan!? Are you okay now!?
+- [x] 017_01_479 | なんで博士が！　捕まらなきゃいけねんだよ!! | "Why does Doc! Have to get arrested" copies the Japanese line break into the middle of an English clause and reads as a typo | Why the hell does Doc have to get arrested!!
+- [x] 017_02_417 | それはわしの言葉じゃ！ | "Those are my words!" is a calque of the stock retort | Not escape? I, not escape, you say? @w30>@f1002>That is my line!
+- [x] 016_06_140 | もう動けないって話じゃなかったの!? ("weren't we told that one couldn't move anymore?") | "supposed to be done moving" is unclear English | Wasn't that one supposed to be too hurt to move!? Hey, what is going on here!?
+- [x] 016_05_097 | そいつが、プトラガードの前王 | "That there is" sounds like a yokel, not an archaic schemer | Just so. That man is the former king of Putra Guard, the Overlord Wiskberi.
+- [x] 017_01_134 | いい機会だから | "It's a good chance" is a calque | ...Fine. @w30>@id>Now's as good a time as any. I'll tell you how this war got started.
+- [x] 017_01_088 | 博士、あの時言いましたよね。『…アタシ達の祖先が作った』って。 | "you said so then" is stiff, and the quoted line has "built" in 014_02_049, not "made" | Doctor, back then you told us, "Our ancestors built the Rune Corridor, the path linking the worlds."
+- [x] 017_01_130 | どういう…　…ことだよ… | phrase split | Invasion...? What do you... mean by that...?
+- [x] 017_01_448 | アタシは…　…女王に無断で | subject split from verb | Anyway, I... hired Oka without telling the queen.
+- [x] 017_02_366 | 魔物風情が…　知った風なことを | phrase split | ...For a mere monster... you speak as though you knew something of it.
+- [x] 018_01_032 | @un>ちゃん。　…大丈夫だよね？ | phrase split | Doctor... @un>-chan's... going to be okay, right?
+- [x] 018_01_163 | なんの…　…冗談ですか | phrase split | What kind of... joke is that...?
+- [x] 018_01_328 | 賀茂の力というよりも…　正確には | phrase split | ...It's not so much Kamo's own power... as the power of a certain thing she has.
+- [x] 018_02_139 | だから…　早く……目を覚ますことだ | phrase split | Yes. And so... you must wake up... soon.
+- [x] 018_06_167 | 子孫が、代わりに使命を果たせるように | "Fulfill it" points back to "their story"; 使命 (the mission) has dropped out. | They passed down their story, so that someday their descendants might finish the mission for them.
+- [x] 018_06_107 | 俺が来た時、何かしてたよな？ | They are on the school roof, so "when I came in" is wrong for the place. | Then what about you, Shizuka...? @w30>@i32>What are you doing here? You were up to something when I got here.
+- [x] 018_06_079 | @un>に説得は無駄 | It speaks of the hero in the third person, then calls him "you" in the next sentence, so it sounds like two different people. | Persuading you is futile, @un>. @w30>@f0800>Or would you accept it if you were told not to come?
+- [x] 018_06_038 | なんで……『覚えてるの？』だと？ | "Why... "do you remember," you said?" is broken up so that the quote of her slip is hard to follow. | Hey, Shizuka. What was that? Did you just say... "Why do you remember?"
+- [x] 018_04_074 | なんで由宇姉まで！知らないとか言うんだよ!! | "Why are even you saying" is stiff word order for an outburst. | Why!? Why you too, Yu-nee!? Why are you saying you don't know her!?
+- [x] 019_03_169 | 怪我人は黙ってろ！ | "Wounded people should keep quiet!" is a calque and sounds like a rule, not the hero snapping at Lisa. | Shut up!! You're hurt, so just keep quiet!
+- [x] 019_03_377 | わかるまい。…力が城中を駆け巡る力の鼓動が！ | "You cannot feel power pulse through the castle from..." is clumsy, and the taunt わかるまい gets buried. | You cannot feel it, can you? The Magna Engine and Tyrant in the pedestal, their power pulsing all around!
+- [x] 019_03_393 | 前回の二の舞はごめんじゃからな | "I will not have the last time over again" is a calque and not idiomatic. | I will not suffer a repeat of last time. @un> Kamijo! You shall be the first to die!
+- [x] 019_03_497 | 絶対絶命の大ピンチ | "The worst pinch ever" is a calque of ピンチ. | Are you stupid? There's a hostage we've gotta save, and we're in the tightest spot ever.
+- [x] 020_04_214 | どうしてあの時、戦いの記憶を無くしたくないって思ったのかな？ | This is a calque: "why did you think you didn't want to" is tangled. | Back then, why didn't you want to lose your memories of the fighting?
+- [x] 020_04_110 | はっ、な、だ、駄目ですよ！ | はっ is a startled gasp here. "Hah!" reads as a scoff, which is how the script uses it for Fal, Garasha and Yurika. | Huh, a letter!? @w30>@i29>@f0304>Ah! N-No, you can't! Yu-neesama is the only one for me!
+- [x] 020_02_190 | 誰がお前のだよ。 | The retort means "I'm not yours". "Who's yours, exactly?" sounds like a real question. | Since when am I yours?
+- [x] 019_04_317 | その夢が、より大きな失望を！絶望を生む!! | 失望 is disappointment, the step before despair. "Breeds a greater dismay" is off in meaning and stiff. | Did you enjoy one last sweet dream? It only breeds greater disappointment! It breeds despair!!
+- [x] 020_05_478 | えっ？結花って…… = he is startled to hear Kiriko speak to Yuka | "Huh? Yuka, you mean..." reads as if he were talking to Yuka, whom he hasn't seen yet | Huh? Did you just say "Yuka"...?
+- [x] 020_06_042 | はぁ!!　霧子先輩が世界に！ = he only now takes in the news | "Hah!!" reads as a laugh or a scoff, and the repeated 世界に that makes the double take is gone | Ohh, our celebrity president, global... @w30>@i26>@f0602>Huh!? Kiriko-senpai, global!? What're you talking about!?
+- [x] 020_06_413 | 最初から、気持ちの制御なんてしていない = I was never controlling my feelings to begin with | "I have never once been controlling my feelings" is ungrammatical, and 最初から is blurred | (I live exactly as I please. I was never controlling my feelings to begin with...)
+- [x] 023_03_121 | むぁ!!　なぁんてことをしてくれるのザマスか!! | "Mwah!!" is a kiss sound in English, but this is an outraged shriek. | Myaaah!! What in the wooorld do you think you're doing, dahling!?
+- [x] 023_03_160 | おい！　逃げるぞ、お前！ | The trailing "you!" follows the Japanese word order and is stiff for the hero. | Hey, you! Come on, we're running for it!
+- [x] 023_03_367 | て、言って飛び出したのはいいが、その結果がこれか…… | "Which is all well and good" is a calque of のはいいが, and the dry punchline gets lost in the long sentence. | So I talk big, jump right out, and this is where it gets us...
+- [x] 024_01_064 | こんなに寂れているか？ | Nue finishes the hero's unspoken thought ("so..."). "That it is this deserted?" doesn't connect to that "so" and reads as broken grammar. | ...it is as deserted as this?
+- [x] 024_03_167 | 今日はこれで先に帰らせてもらう。 | "Take my leave first" is a calque of 先に帰る. "First today" sounds like an ordering. | Forgive me, but I shall take my leave for today.
+- [x] 024_05_046 | 必ず、お前達の力になろう。今日はこれで先に帰らせてもらうこととしよう。 | Same "leave first" calque. "Lend you all my strength" can also be misread as "all of my strength". | I will come to your aid without fail. For today, I shall take my leave.
+- [x] 025_01_018 | ほら、うるさいから帰れって言ってるでしょうが。 | The tag "aren't I?" copies でしょうが and softens a snap into a real question. It comes back in 025_01_047 and 027_02_057. | Look, you're noisy. I said go home, didn't I!?
+- [x] 027_02_057 | だから、看護婦のくせに甘えたこと言うなって言ってんでしょうが。 | "Don't I?" hangs off a clause too far back, so the sentence falls apart and Yurika's bite is lost. | How many times do I have to tell you? You're a nurse, so quit whining!
+- [x] 027_02_060 | そんなんだから、アタシのところに回されてきたのよ？やる気あんの？ | "Are you even motivated?" is the textbook calque of やる気あんの. | That's why you got shunted off to me, you know. Do you even want this job?
+- [x] 027_02_068 | こいつ基本的には優秀なのよ。なのに血が怖いとか言って、現場じゃまったく使えなくてね。 | "Basically excellent" is a calque of 基本的には優秀. | She's actually very capable. But she's scared of blood, so she's totally useless on the job.
+- [x] 029_04_058 | はぁ……別にいいですけ……はぅっ！ | はぁ here is a puzzled "uh, all right". "Haah" is used elsewhere in these files for sighing and panting, so Mimi seems to sigh at the hero. | Um, sure... ...I don't mind, bu... @w30>@i26>Hauu!
+- [x] 032_03_019 | その話……誰から聞いた？ | その話 is "about that". Right after "100 Short Tales of the World", "That story..." sounds as if the host means one of the tales. | About that... Who did you hear it from?
+- [x] 032_02_050 | ふぅ……@un>。その質問には意味無いよ | ふぅ is a pitying sigh here; "Phew" signals relief. | Haah... @un>. That question has no meaning.
+- [x] 032_01_077 | また遊ぼうね～ | "Let's play again" is a calque. Between a college student and a teenager 遊ぶ is "hang out". | Bye-bye, @un>. Let's hang out again sometime~
+- [x] 033_03_100 | それとも@un>君は、店長のウェイトレス姿が見たいの？ | She is speaking to the hero, but "does @un>-kun want to see" sounds as if she is asking someone else about him. | @un>-kun, say something. Or @un>-kun, do you want to see the manager as a waitress?
+- [x] 033_03_065 | おや？皆さんお揃いのようですね？ | "seems to be... I see?" says the same thing twice and reads awkwardly for the butler-like manager. | Oh? It would seem that everyone is gathered here.
+- [x] 034_02_027 | お前がそんな情報弱者だってのは | 情報弱者 is net slang for someone clueless. "Information-poor" is a stiff calque and loses Hattori's jab. | No, it's fine. I am weeell aware of how hopelessly out of the loop you are.
+- [x] 034_02_102 | オタクLv.３の@un>にはまだ早かったな | Said to the hero's face, "a Lv. 3 otaku like @un>" sounds like talk about a third person. | Yeah, yeah. Too soon for a Lv. 3 otaku like you, @un>. Don't come crying to me when you regret it.
+- [x] 037_01_062 | 優勝しているのは間違いないのよね？ | "there is no mistake that you people enter" is a calque and not idiomatic, even for Renka's haughty style. | ...But it is true that you people enter contests and win them, yes?
+- [x] 053_03_032 | 巫女にはお祓いという仕事があるでしょう | "have a job called purification rites" is a calque | Listen... Shrine maidens also perform purification rites, you know.
+- [x] 053_06_028 | 萌えに対する探究心と、信仰が足りません | Stiff word order leaves "toward moe" stranded and blunts the sermon | You lack both the spirit of inquiry and the faith that moe demands!
+- [x] 055_06_107 | だからって……誰がサボっていいって言ったわけ？ | "And that means... who, exactly, said" does not parse, and Yurika's bite is lost | So what...? Who exactly said you could slack off?
+- [x] 055_08_018 | 医者である前に、科学者であり発明家 | "Before I'm a doctor, I'm..." is a calque | Did you forget? I'm a scientist and an inventor first, and a doctor second.
+- [x] 058_03_033 | いいこと尽くめです: "it's all upside" | "nothing but good news" is the wrong idiom, since there is no news | I have a train pass, so it doesn't even cost me anything. It's a win all around!
+- [x] 058_04_029 | 次こそは取ってやるから、覚えてろよ | Stock parting threat taken literally ("you'd better remember me") | (I'm getting you next time for sure, so just you wait.)
+- [x] 060_04_028 | けど、コンテストの賞品は優勝しないと買えるようにならないのか | "But so I can't" is broken English, in a line that carries a gameplay hint | (But I guess we can't buy a contest's prize until we win that contest, huh...)
+- [x] 062_02_049 | 余計なこと言わないで | "don't make unneeded comments" is a calque | Jeez! I'm asking for serious advice here, so keep your snide remarks to yourself!
+- [x] 074_01_109 | ザク？ | ザク is the sound of the spear going in as well as the Gundam name. A bare "Zaku?" loses the sound, so the "Gouf" reply has nothing to build on for players who don't know Gundam. | ...@w30>@i32>Did something just go "zaku"?
+- [x] 075_01_011 | スコープ君28世 | 28世 is a dynastic number ("the 28th", like a king), and "No. 28" loses that mock grandeur. | Isn't it obvious? My beloved machine, Scope-kun the 28th!
+- [x] 075_01_102 | 俺のスコープ君28世が | Same name; keep it in step with 075_01_011. | Gyaaah~~!! My Scope-kun the 28th!!
+- [x] 075_01_301 | 生徒会長　久利塚　霧子 (signature on its own line) | The signature runs straight on from the sentence, so it reads as part of the message. | I shall not permit anything as boorish as peeping. -- Kiriko Kurizuka, Student Council President
+- [x] 079_01_113 | ……いいのか？　あれ？ | あれ points at Mimi being dragged off. "What just happened?" is a different question and isn't in the Japanese. | ...Is that okay? Just leaving her like that?
+- [x] 079_04_021 | ご、主、人、様 | "Mas, ter, dear." doesn't read as a drawn-out tease, and "dear" is added. | Maaas-ter.
+- [x] 083_01_056 | 生徒会長の盗聴テープが親衛隊に高く売れるから | "student council president bug tapes" is an unreadable pile of nouns. | I was NOT helping her because tapes of the president sell for big money to the Royal Guard!
+- [x] 070_04_004 | しっ～かり、早くお店に入ってぇ、 | This is the last box of its scene, so the closing comma leaves the English hanging. The Japanese is cut off too, but the sister scenes finish the thought. | Now get a mooove on and hurry inside the shop, okaaay~?
+- [x] 068_03_051 | @un>ちゃんのことを……/……服に……話し掛ける…… | "... ...and" doubles the pause in the middle of the sentence. | Think of @un>-chan... and talk... to the clothes...
+- [x] 083_09_046 | お前……先輩に対して……本当に失礼な奴だな | "for talking about a senpai... you're really damn rude" is broken English. | You know... that's your senpai you're talking about... You're really damn rude.
+- [x] 088_10_022 | もう、しょうがないわね | "Honestly, what can you do?" sounds like a real question to the hero. The style reference has a stock phrase for Yu here. | I see, so that's it... Honestly, what am I going to do with you?
+- [x] 090_11_040 | ど、こ、に、行く気ですか！ | Commas between the words read as a typo, not as Eriko biting off each word. | @un>-senpai! Where. Do. You. Think. You're. Going! On to the next one. Next.
+- [x] 094_05_037 | 今ならキャンペーン中ですので | "Running a campaign" is a calque; a shop clerk would say "special offer". | We have a special offer on right now, so it's a really great deal!
+- [x] 094_09_037 | …ひぅ…… | "Hic" reads as a hiccup or a drunk. This is Yuka's startled squeak when the stall man calls to her. 128_00_145 (outside this batch) has the same "Hic", so change both together. | ...Eep...
+- [x] 096_02_065 | エリコの相手で手が止まっちゃってるでしょ | "Eriko's made your hands stop" is a calque; it means she has stopped working. | You may not mind, Yuka, but Eriko's keeping you from your work. So you have to tell her she's a bother.
+- [x] 096_02_067 | ちゃんと相手を怒って注意する | "Get properly mad and warn her" is stiff for Yu, and 注意する here is "scold", not "warn". | You have to get mad and scold her properly. If you don't, it won't do her any good, either.
+- [x] 098_01_026 | あぅ……うん。大丈夫だったよ。 | "Okay." does not answer "Hey, how'd it go?"; うん is "yeah" here. | Auu... Yeah. It went all right.
+- [x] 098_05_026 | あぅ……うん。大丈夫だったよ。これ……@un>君の分。 | Same problem as 098_01_026. | Auu... Yeah. It went all right. Here... this one's yours, @un>-kun.
+- [x] 103_01_060 | 基本中の基本、更衣室での着替えをはじめとし…… | "the basic of basics" is a grammar slip, not one of Eimi's quirks. | Starting with the very basics, changing in the locker room... But my top recommendation has to be...
+- [x] 103_10_034 | 良いところ『も』ってことは、悪いところ『も』ってことか？ | The "either" quip is garbled: "My good points haven't 'either'?" is not a sentence. | My good points haven't changed 'either'? So you're saying my bad points haven't?
+- [x] 109_01_048 | この学校の生徒会長様だ | "president-sama" is awkward, and the glossary note gives "Her Highness the council president" for the hero's irony. | That's Kiriko Kurizuka-senpai, a third-year. Her Highness, our student council president.
+- [x] 109_03_044 | なら、仕方ねぇな | "Can't be helped" is a stock calque. | Oh well, some other time, then.
+- [x] 103_09_031 | @un>に何か買ってもらっちゃおうかな | third person to his face | Well then, when we do, maybe I'll have you buy a little something for me, too, @un>.
+- [x] 109_01_029 | @un>彼女いたんだ | third person, and "had" sounds like a past girlfriend | ...I see. So you have a girlfriend, @un>.
+- [x] 109_09_048 | @un>の友達だから、平気だと思ったのに | third person to his face | He is your friend, @un>. I thought he would be fine.
+- [x] 111_07_119 | でも@un>は、バカな方が格好良い | third person to his face | ...But, @un>, @w30>@f0804>you are cooler as an idiot.
+- [x] 111_08_050 | @un>が守ってくれなければなくなってた | third person to his face | I told you it is important to me. If you had not protected it, @un>, it would be gone.
+- [x] 111_10_018 | @un>にとって、嫌な思い出？ | third person to his face | What happened here the other day... Is it a bad memory for you, @un>?
+- [x] 111_10_030 | 私なんかのために@un>が助けに来てくれた。嫌な思い出になるはずがない | third person; she should also echo his 111_10_024 so that "Don't copy me" lands | That is wrong... @w30>@f0804>You came to save somebody like me, @un>. How could that be a bad memory?
+- [x] 111_10_035 | @un>が私の言葉を先に言っただけ | third person to his face | You only said my words before I did, @un>. It is not copying.
+- [x] 111_10_038 | あの時のこと、@un>に謝らないと | third person to his face | That reminds me. I must apologize to you, @un>, for something I did then.
+- [x] 112_01_016 | @un>のことなら、匂いでわかるわ | third person to his face | When it comes to you, @un>, I can tell by the scent.
+- [x] 112_03_089 | @un>ちゃんともう一緒にいられないって思った | third person to his face | Thank goodness... I... @w30>@f0103>I thought I couldn't be with you anymore, @un>-chan...
+- [x] 112_10_060 | @un>先輩なんかと付き合う人がいるはずない | third person to his face | Well, but of course. There's no way anybody would go out with the likes of you, @un>-senpai.
+- [x] 117_08_055 | 違いがわかる？ "do you know the difference?" | "Do you know how?" reads as unfinished | Being serious about a hobby and being desperate are very different things. Know what the difference is?
+- [x] 117_08_061 | 心の余裕 | calque | ...Room to breathe.
+- [x] 117_08_065 | when 余裕 is gone and the heart hardens like piano wire | follows 061 | When you've no room left to breathe... and your heart gets harder and harder... like piano wire...
+- [x] 117_08_074 | 余裕なさ過ぎだよな、俺 | follows 061 | (Getting all worked up over toys, going on about strong weapons... I left myself no room to breathe.)
+- [x] 116_01_082 | その手があったか！ "why didn't I think of that!" | "There was that way to do it!" is a calque | Oh, right... Why didn't I think of that!
+- [x] 117_07_136 | この！　この!! while tugging at something snagged | "Take this!" is what you shout when hitting an enemy; Rumi is pulling herself loose | Argh! Come on, come loose already! Grr! Grrr!!
+- [x] 117_07_223 | アタシ先に帰るね | "heading home first" is a calque of 先に | Anyway, I'm gonna head home. You've got tomorrow too, so hurry back and get some rest.
+- [x] 117_08_063 | better if the one who snaps is yourself | "that's still the better case" is stiff | A thread pulled tight snaps so easily. But if it's only you that snaps, that's not the worst of it.
+- [x] 117_09_057 | 湿って腐っていたら "gone damp and sulking", the opposite of the burning heart | "damp and moping" is odd without the fire image | I have had my eye on you ever since... So if your fire has gone damp, of course it bothers me!
+- [x] 117_10_022 | sitting down doesn't take the tiredness away | "get rid of your fatigue" is stiff for the hero | Not mad, but I'd worry. You may be sitting down, but that doesn't mean you're getting any rest.
+- [x] 117_10_058 | 無事に: once we've safely beaten them | "beaten them, safe and sound" attaches to the enemy | Then tomorrow, once we've beaten them and we're all safe, will you show it to me?
+- [x] 117_13_042 | 口伝を１つ教えてやろう | "teach you an oral teaching" repeats itself | And that's wavering, plain as day. @w30>@id>Come, boy, I'll pass on to you one oral teaching of the Akizuki style.
+- [x] 118_11_030 | 俺と由宇姉の幼なじみのリサだよ | "Lisa, Yu-nee, our childhood friend" reads as a list of people, and "Yours and mine" has to repair it. | Are you... serious? I mean Lisa, your childhood friend and mine, Yu-nee. Lisa Kamine...
+- [x] 118_11_079 | なんで……なんで、誰も!! | "Why doesn't anyone!!" stops where English cannot stop, so it looks like a missing word. | (Lisa exists. So why... Why doesn't anyone remember her!!)
+- [x] 119_11_073 | 由宇姉にとっては２人になってしまうんだな | "it really does turn into two of us" is a calque of になってしまう. | (So for Yu-nee, it really was just the two of us. I knew it would be, but it still hurts.)
+- [x] 117_13_143 | どの面を下げて、私に師範にお会いしろと言うのだ | "with what face... am I to stand" is a calque. The English idiom is "show my face". | ...Then how, pray tell, am I to show my face before Master!
+- [x] 118_07_070 | 神音リサさんなんて人は、私達の教室にいないですよ？ | "nobody named Lisa Kamine-san... okay?" is stiff, and "okay?" sounds like a scolding instead of a fluster. | But there's no Lisa Kamine-san in our class! Are you mixing something up...?
+- [x] 119_10_041 | はい。確かに……あります。 | "There are... for sure" does not agree with the hero's "There should be stuff" (119_10_039) and reads oddly. | ......Yes. I do... have memories like that.
+- [x] 128_00_072 | アタシとしたことが、完全にその可能性を見逃してたわ | "Of all the people to miss it. That possibility went right past me." is broken English: the first sentence never says who, so Yurika's hurt pride is lost. | I can't believe that I, of all people, completely overlooked that possibility.
+- [x] 128_00_192 | いなくなるなんて……絶対嫌！ | "I'd hate that!" is weak for 絶対嫌 at Yuka's turning point. It also spoils the next line (195, もっと嫌, "I'd hate that even more!"), which then compares the thing with itself instead of with her fear. | ...I want to protect him. I want to save him. Kamijo-kun... being gone... No! Never!
+- [x] 128_05_003 | うん……でも……ボクのせいで…… | Yuka is answering Yu's "I'm sorry for putting you through something so scary". "Okay..." doesn't answer an apology. | It's all right... But... it's my fault that...
+- [x] 136_06_002 | この僕が……こんな遅い奴らに負けるなんて…… | This is disbelief at a loss that has already happened ("to think that I lost to..."). "I can't... lose to slowpokes" reads as a refusal to lose. | @s9>How could I... @w114>lose to slowpokes like these... @w114>@s8>Dammit...
+- [x] 124_00_178 | @un>達は余計な心配しないでいいから | 達 is dropped. Yu is speaking to the whole group (she has just addressed the hero and Lisa, with Eriko there), not only the hero. | ...I'm fine. I'm fine. @un>, you and the others don't need to worry about me.
+- [x] 143_00_099 | たっぷりといじめてあげる | "to your heart's content" makes it the victims' wish. たっぷり only means "plenty", and Suisen's drawn-out たっ～ぷり is lost. | And as your reward... @w30>@i24>I'll give you plenty~ of torment.
+- [x] 167_00_054 | ふふん。楽勝ですね | "Hmph-hmph." reads as annoyance, but this is a smug chuckle. The same ふふん from Eriko after a success is "Heh heh!" in 019_03_523. | Heh heh! That was a piece of cake!
+- [x] 172_01_001 | 再び拾ったこの命 | "This life of mine is mine once more" is clumsy, and the idea of a life regained by chance is blurred. | So it was all in the palm of his hand... Yet I have been handed this life a second time.
+- [x] 170_02_082 | どんな時も、この拳の力 | "Always, it's the power of..." is a calque of the Japanese word order and weakens the boast. | It's always the power of these fists! I crush my foes by brute force alone! I got no use for cheap tricks!
+- [x] 177_00_041 | リサを助けるためでしょう？ | The tag "did you not?" does not fit the fragment "To save Lisa". | @un>, what did you come here to do? You came to save Lisa, did you not?
+- [x] 177_00_085 | ふふん。知らないんですか？ | ふふん is a smug chuckle; "Hmph!" sounds offended, but Eriko is showing off. | Heheh! Don't you know? You score way more points if you drop out first and come to the rescue later!
+- [x] 180_01_004 | 女王を奪い返そうと、全てはもう手遅れ | "Take back the queen if you will" sounds as if it has not happened yet, though she is already back (180_00_037). "Too late for everything" is a calque. | You may have taken back the queen, but it is all too late now!
+- [x] 182_01_003 | 確かに、わたし達がしてきたことは、ひどいことなんだって思う | "I do think so" is a stiff leftover of って思う. Lisa is conceding his point in simple words. | I'm sorry. You're right. The things we've been doing really are awful.
+- [x] 182_06_010 | 勝手なことを言うでないわぁ | "Do not say whatever you please" is a calque and falls flat as an outburst. | I am warped, you say? How dare you spout such nonsense!!

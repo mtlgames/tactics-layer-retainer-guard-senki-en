@@ -232,4 +232,52 @@ is the default.
   電波ガール Airwave Girl, ねここ軍曹 Sergeant Nekoko.
 - 第N話 Episode N:, 奥地 Inner / Deep, 通信対戦 multiplayer, 自由行動 free time, クリアデータ Clear Data, リティナガーズ Litina Guards.
 
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| オウマ様 | Oma-sama / Master Oma | | the generals to Oma | |
+| ガラーシャ様 / 暴君ガラーシャ様 / ウィスクベリ様 | -sama / Lord / lord / the great | | his court: "Lord Garasha", "my lord Garasha"; of himself (ガラーシャ様だ) "the great Garasha" | |
+| 博士様 | Doc-sama | | the hero's mock grovelling | |
+| 由宇姉ちゃん | Yu-neechan | | | |
+| 生徒会長様 | -sama / Her Highness | | the hero's irony: "Her Highness the council president" | |
+| 巫女さん | shrine maiden | | | |
+
 ## Decisions from earlier batches
+- School: 特訓 special training, 日直 class duty, 補習 make-up classes, 追試 make-up test, 再テスト retest, 赤点 failing grades, 学園祭 school festival, 文化祭
+  culture festival, 校長 Principal, 教頭 Vice Principal, 風紀 public morals, 中央公園 Central Park, 倉庫 (dojo) storehouse.
+- 師範 (Nue of Sogetsu) Master. ご主人様係/メイド係 Master duty/maid duty. 会長さん (Lisa to Kiriko) Miss President.
+- 面白い as Kiriko's keyword: amusing. 魂テスト (002_05, Hattori mishears コンテスト): Combust-Test. 付き合ってほしい taken two ways: "go with me" / "go with
+  you to what?". うさぎとカメ the tortoise and the hare. オカマ野郎 drag queen. 不戦敗 lose by default. 絶交 our friendship is over.
+- 非物質 non-matter (汚染非物質 contaminated non-matter, 万能非物質 all-purpose non-matter), 必殺技 special move, 資料室 reference room, 紹介状 letter of
+  introduction, 仲間 (recruits) teammates, 神様 (Eriko's anonymous adviser) God, 残り行動回数 actions left, 会話 (map button) Talk.
+- COSPLAY spelled out (001_04): "Convert Out Soul, Provide Latent Aether Yield." / "Control Out Split, Permanent Latent Aether Yield."
+- 博士: the hero "Doc", others "Doctor". 百合香先生 Yurika-sensei. お母さん (Lisa to Illumina) Mom. 先代 (Garasha) my predecessor. MMPBG, Dream Station
+  Portable (DSP) as in the original.
+- Oma says "you" to everyone, never "ye"; the rest of the old-villain voice as in the style reference.
+- Each other's parents (おばさん/おじさん): Hibiki-san, Illumina-san, Kyosuke-san; Hibiki of herself "me", once "this old lady".
+- 共存 coexistence (the Dark Knight's aim; 目的 aim). Said earlier, quoted later: "I too was somewhat out of sorts" and "we'd settle this someday" (Dark
+  Knight, 159_00_035/036), "I'm stumped" (お手上げ, Yurika, 014), "next time, I'd be the one protecting you" (the forgotten promise, 009_09).
+- The Dark Knight and the Knight's old friend get no he/she from the narration or the heroes before the reveal.
+- 彼氏 (Inugami to the hero) lover boy. 正妻 lawful wife. 理事長 chairman of the board. 校長室 principal's office. 秋祭り autumn festival. 転校生 transfer
+  student. 踏切 railroad crossing. 事情聴取 give a statement. 甲斐性なし good-for-nothing. 灯台下暗し "Darkest under the lamp, they say".
+- Koro is "he": がう Arf / Rarf (angry), ぐるるる Grrrr, くぅん Whiiine, キャイン Yipe. ヒヒーン (Narwhal) Neeeigh!
+- 捕獲粘液 capture slime, 北極/南極パフェ North/South Pole Parfait, 盗撮 creepshots, 愛の戦士 warrior of love (Shindo), 駆け落ち elope, 抜け道 secret passage.
+- 果たし状 letter of challenge, 強襲側/防衛側 assault team/defense team, 黄泉の国の主 lord of the underworld, 切り札 trump card, 身代わり stand-in, 戸籍 family
+  register, 死亡フラグ death flag.
+- Side stories: 運命の人 (Nana) destined one, 奈々 as "I" → "Nana" with third-person verbs, お嬢様 (Jii to Nana) young mistress, お若い方 (Jii to the hero) young
+  sir, 影薄いですし (Misora) "I don't have much presence, after all", 瑞樹姉 Mizuki-nee, 瀬山先生 Seyama-sensei, 受身 breakfalls, 交番 police box, 悪・即・斬 "Swift death to evil",
+  タイムサービスの女王 Queen of the Limited-Time Sale, 突撃陣形 charge formation, 反撃陣形 counter formation, オメガ (hamburgers) Omega, 掃除用具入れ broom closet.
+- 高天原 Takamagahara, 天津神 the heavenly gods, 鬼 oni, 陰陽師 onmyoji, 宝玉 jewel, 魔法陣 magic circle, 記憶を封じる seal memories, 術 (Shizuka) spell, ルーンの一族
+  the Rune clan, マグナの一族 the Magna clan, マグナ家 the house of Magna, 末裔 scion, 回廊を紡ぐ技術 the art of weaving corridors, 永久機関 perpetual motion
+  machine, 動力炉 power reactor, 研究所 laboratory, 黒歴史 dark history, 存在が軽い lighter existence, ０時 midnight.
+- Onmyodo: 急々如律令 "Swift as the law commands", 破魔招雷 "Banish evil, call the thunder", 結界呪法ヶ参ノ型 "Barrier rite, third form", 物忌み Seclusion,
+  バン、ウン、タラク、キリク、アク "Ban, Un, Taraku, Kiriku, Aku".
+- Lisa's お母さん: "Mom" for Illumina, "Mother" for Reinaria. 上条様 (Reinaria) Kamijo-sama. 時間軸 time axis. 開通/開放/具現 (Rune Corridor) opening / release /
+  embodiment. 寂しがり屋 get lonely easily. 副賞 extra prize. 顧問 coach. 教育的指導 "Disciplinary action". 映美ちゃん様 Lady Eimi-chan. お化け spooks, 妖怪 goblins.
+- Akizuki style: 口伝 oral teaching, 奥義 secret technique, 極意 secret, 試練 trial, 手合わせ bout, 姉弟子 senior disciple. The precept, the same everywhere:
+  "Doubt yourself. Trust your friends. Doubt today. Trust tomorrow. Doubt your mind. Trust your feelings."
+- Eimi's nicknames: エリちん Eri-chin, リサっち Lisacchi, 結っぺ Yuppe, 霧子会長 President Kiriko, 会長 the Prez. 久利塚会長 President Kurizuka. 瑞樹お姉ちゃん
+  Mizuki-neechan. 副会長 vice president. モノノケ mononoke. 脳筋 meathead. 鳥頭 birdbrain. 仮想世界 virtual world. 魔界 demon world. フィールド効果 field effect.
+- クレーンゲーム claw machine, 格ゲー fighting games, 音ゲー rhythm games, 指きり pinky swear, 人工呼吸 mouth-to-mouth, お約束 running gag, 会員番号 Member No.,
+  ムードクラッシャー Mood Crusher, 記憶の空白 gap in one's memory, 現代の救世主 saviors of the present age.
+- よく来たわね (Yurika's recording, 018_03 and 190) "So, you made it." 女王さま Your Majesty.
+- 猫目石 cat's eye stone, パワーストーン power stone, 犬/猫のキーホルダー dog/cat keychain, 時計 (the transfer device) watch, 露天 stall.

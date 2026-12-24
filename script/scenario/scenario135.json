@@ -1,11 +1,11 @@
 [
-{"id": "135_00_017", "speaker": "エリコ", "box": "message", "jp": "大したことなかったですね～", "en": ""},
-{"id": "135_00_020", "speaker": "タクミ", "box": "message", "jp": "そうだな、前回出て来た奴らも[n]現れなかったしな。@w30>@f0600>[n]よし、この時間なら十分間に合う。", "en": ""},
-{"id": "135_00_022", "speaker": "リサ", "box": "message", "jp": "そうだよ。[n]今から急いで戻れば大丈夫だよ。", "en": ""},
-{"id": "135_00_024", "speaker": "ユカ", "box": "message", "jp": "@un>君、がんばってね。", "en": ""},
-{"id": "135_00_026", "speaker": "ユウ", "box": "message", "jp": "そうね、早く戻りましょう。", "en": ""},
-{"id": "135_00_032", "speaker": "ファル", "box": "message", "jp": "@s9>どこに行く気だよ。", "en": ""},
-{"id": "135_00_043", "speaker": "ファル", "box": "message", "jp": "@s8>はっ、@w30>@s11>あんな雑魚に勝った[n]くらいで、@s9>調子にのらないで[n]ほしいんだよね。", "en": ""},
-{"id": "135_00_046", "speaker": "ファル", "box": "message", "jp": "@s10>本番はここからだ！", "en": ""},
-{"id": "135_00_049", "speaker": "ファル", "box": "message", "jp": "@s9>さぁ、行くよ！@w30>[n]@s12>お姉さん達!!", "en": ""}
+{"id": "135_00_017", "speaker": "エリコ", "box": "message", "jp": "大したことなかったですね～", "en": "That was no big deal at all~"},
+{"id": "135_00_020", "speaker": "タクミ", "box": "message", "jp": "そうだな、前回出て来た奴らも[n]現れなかったしな。@w30>@f0600>[n]よし、この時間なら十分間に合う。", "en": "Yeah, and the guys from last time[n]didn't show up either. @w30>@f0600>Okay, we've[n]still got plenty of time."},
+{"id": "135_00_022", "speaker": "リサ", "box": "message", "jp": "そうだよ。[n]今から急いで戻れば大丈夫だよ。", "en": "Yeah! If we hurry back now,[n]we'll make it!"},
+{"id": "135_00_024", "speaker": "ユカ", "box": "message", "jp": "@un>君、がんばってね。", "en": "Do your best... @un>-kun."},
+{"id": "135_00_026", "speaker": "ユウ", "box": "message", "jp": "そうね、早く戻りましょう。", "en": "You're right, let's hurry back."},
+{"id": "135_00_032", "speaker": "ファル", "box": "message", "jp": "@s9>どこに行く気だよ。", "en": "@s9>And where do you think you're going?"},
+{"id": "135_00_043", "speaker": "ファル", "box": "message", "jp": "@s8>はっ、@w30>@s11>あんな雑魚に勝った[n]くらいで、@s9>調子にのらないで[n]ほしいんだよね。", "en": "@s8>Hah, @w30>@s11>you beat some small fry, so[n]@s9>don't go getting full of[n]yourselves, okay?"},
+{"id": "135_00_046", "speaker": "ファル", "box": "message", "jp": "@s10>本番はここからだ！", "en": "@s10>The real show starts now!"},
+{"id": "135_00_049", "speaker": "ファル", "box": "message", "jp": "@s9>さぁ、行くよ！@w30>[n]@s12>お姉さん達!!", "en": "@s9>All right, here I come! @w30>@s12>Ladies!!"}
 ]

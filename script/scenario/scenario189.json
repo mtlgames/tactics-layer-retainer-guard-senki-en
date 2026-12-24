@@ -1,8 +1,8 @@
 [
-{"id": "189_00_008", "speaker": "ヌエ", "box": "message", "jp": "見事だ……", "en": ""},
-{"id": "189_00_010", "speaker": "タクミ", "box": "message", "jp": "大丈夫ですか？", "en": ""},
-{"id": "189_00_012", "speaker": "ヌエ", "box": "message", "jp": "あぁ、この程度でどうにか[n]なるほど柔な鍛え方はしていない。", "en": ""},
-{"id": "189_00_014", "speaker": "タクミ", "box": "message", "jp": "それで……[n]何かわかりましたか？", "en": ""},
-{"id": "189_00_017", "speaker": "ヌエ", "box": "message", "jp": "……そのことだが、[n]とりあえず道場に戻らないか？", "en": ""},
-{"id": "189_00_020", "speaker": "ヌエ", "box": "message", "jp": "何、これ以上、[n]私と戦えなととは言わない。", "en": ""}
+{"id": "189_00_008", "speaker": "ヌエ", "box": "message", "jp": "見事だ……", "en": "Splendid..."},
+{"id": "189_00_010", "speaker": "タクミ", "box": "message", "jp": "大丈夫ですか？", "en": "Are you okay?"},
+{"id": "189_00_012", "speaker": "ヌエ", "box": "message", "jp": "あぁ、この程度でどうにか[n]なるほど柔な鍛え方はしていない。", "en": "Yes. I have not trained so feebly that[n]this much would do me harm."},
+{"id": "189_00_014", "speaker": "タクミ", "box": "message", "jp": "それで……[n]何かわかりましたか？", "en": "So... did you figure something out?"},
+{"id": "189_00_017", "speaker": "ヌエ", "box": "message", "jp": "……そのことだが、[n]とりあえず道場に戻らないか？", "en": "...About that. Shall we return to the[n]dojo first?"},
+{"id": "189_00_020", "speaker": "ヌエ", "box": "message", "jp": "何、これ以上、[n]私と戦えなととは言わない。", "en": "Fear not, I will not ask you to fight[n]me any further."}
 ]

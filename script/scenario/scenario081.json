@@ -1,13 +1,13 @@
 [
-{"id": "081_01_010", "speaker": "ユカ", "box": "message", "jp": "……ごめんね、リサちゃん…[n]…ボクが頼んだのに…", "en": ""},
-{"id": "081_01_015", "speaker": "リサ", "box": "message", "jp": "いいよ。[n]明日またがんばろう。", "en": ""},
-{"id": "081_01_018", "speaker": "タクミ", "box": "message", "jp": "（アレは……秋月とリサか……）", "en": ""},
-{"id": "081_01_020", "speaker": "ユカ", "box": "message", "jp": "…うん…がんばる。[n]リサちゃん……今日も…[n]お願いするね。", "en": ""},
-{"id": "081_01_022", "speaker": "リサ", "box": "message", "jp": "うん、わかった。[n]いつでもいいよ。", "en": ""},
-{"id": "081_01_026", "speaker": "タクミ", "box": "message", "jp": "（……そういや、[n]　２人でずっと練習してるって[n]　言ったたよな……）", "en": ""},
-{"id": "081_01_028", "speaker": "タクミ", "box": "message", "jp": "（……やっぱ、失敗したこと[n]　気にしてるんだよな……）", "en": ""},
-{"id": "081_01_031", "speaker": "タクミ", "box": "message", "jp": "（……なんとか…[n]　…してやりてぇな。）", "en": ""},
-{"id": "081_01_037", "speaker": "タクミ", "box": "message", "jp": "（あいつら、今日もやってるのか…[n]　…俺も、できる限りのことは[n]　してやらないとな……）", "en": ""},
-{"id": "081_01_041", "speaker": "タクミ", "box": "message", "jp": "（見つかっても邪魔になるだけだろ[n]　うし……見つかる前に行くか。）", "en": ""},
-{"id": "081_01_054", "speaker": "タクミ", "box": "message", "jp": "（せっかくがんばってるんだし、[n]　邪魔しちゃ悪いよな。）", "en": ""}
+{"id": "081_01_010", "speaker": "ユカ", "box": "message", "jp": "……ごめんね、リサちゃん…[n]…ボクが頼んだのに…", "en": "...Sorry, Lisa-chan... I'm the one... who[n]asked you, but..."},
+{"id": "081_01_015", "speaker": "リサ", "box": "message", "jp": "いいよ。[n]明日またがんばろう。", "en": "It's okay! Let's do our best again[n]tomorrow!"},
+{"id": "081_01_018", "speaker": "タクミ", "box": "message", "jp": "（アレは……秋月とリサか……）", "en": "(Is that... Akizuki and Lisa...?)"},
+{"id": "081_01_020", "speaker": "ユカ", "box": "message", "jp": "…うん…がんばる。[n]リサちゃん……今日も…[n]お願いするね。", "en": "...Yeah... I'll do my best. Lisa-chan...[n]please help me... today, too."},
+{"id": "081_01_022", "speaker": "リサ", "box": "message", "jp": "うん、わかった。[n]いつでもいいよ。", "en": "Okay, got it! I'm ready[n]whenever you are!"},
+{"id": "081_01_026", "speaker": "タクミ", "box": "message", "jp": "（……そういや、[n]　２人でずっと練習してるって[n]　言ったたよな……）", "en": "(...Come to think of it, they did say[n]the two of them have been practicing[n]this whole time...)"},
+{"id": "081_01_028", "speaker": "タクミ", "box": "message", "jp": "（……やっぱ、失敗したこと[n]　気にしてるんだよな……）", "en": "(...Yeah, she's still bothered about[n]messing up...)"},
+{"id": "081_01_031", "speaker": "タクミ", "box": "message", "jp": "（……なんとか…[n]　…してやりてぇな。）", "en": "(...I wanna do... something for her.)"},
+{"id": "081_01_037", "speaker": "タクミ", "box": "message", "jp": "（あいつら、今日もやってるのか…[n]　…俺も、できる限りのことは[n]　してやらないとな……）", "en": "(So they're at it again today...[n]I've gotta do whatever I can for[n]them, too...)"},
+{"id": "081_01_041", "speaker": "タクミ", "box": "message", "jp": "（見つかっても邪魔になるだけだろ[n]　うし……見つかる前に行くか。）", "en": "(If they spot me, I'll probably just be[n]in the way... I'd better go before[n]they see me.)"},
+{"id": "081_01_054", "speaker": "タクミ", "box": "message", "jp": "（せっかくがんばってるんだし、[n]　邪魔しちゃ悪いよな。）", "en": "(They're working so hard at it. I[n]shouldn't get in their way.)"}
 ]

@@ -1,0 +1,311 @@
+# file	cells	tiles	how	under	style	font	align	width	text
+# --- battle
+common/Common_Battle	176,177	177+13	5,5,30,30	177=177+13/c34	square	big	c	-	Yes
+common/Common_Battle	178,179	190+13	5,5,30,30	177=177+13/c34	square	big	c	-	No
+common/Common_Battle	180,181	203+13	5,5,30,30	177=177+13/c34	square	big	c	-	OK
+common/Common_Battle	182,183	216+13	5,5,30,30	177=177+13/c34	square	small	c	-	Start|Battle
+common/Common_Battle	194,195	251+7	new	-	menu	big/bold	c	66	Options
+common/Common_Battle	196,197	258+7	new	-	menu	bold	c	66	Objectives
+common/Common_Battle	198,199	265+7	new	-	menu	bold	c	66	Suspend
+common/Common_Battle	200,201	272+7	new	-	menu	bold	c	66	To Title
+common/Common_Battle	211,212	289+7	26,2,28,12	r222222222222	skip	bold/small	c	-	Skip
+common/Common_Battle	213,214	296+16	button	r444444448884	button	bold	c	-	B: Back
+common/Common_Battle	215,216	312+5	new	-	button	bold/small	l	34	Cancel
+common/Common_Battle	217,218	330+5	new	-	button	bold/small	l	34	Undo
+common/Common_Battle	219,220	335+5	new	-	button	bold/small	l	34	Free
+common/Common_Battle	221,222	340+5	new	-	button	bold/small	l	34	Help
+common/Common_Battle	223,224	347+5	new	-	button	bold/small	l	34	Range
+common/Common_Battle	225,226	352+5	new	-	button	bold/small	l	34	Menu
+common/Common_Battle	227,228	359+4	new	-	button	bold/small	l-3	34	Party
+common/Common_Battle	296-303,306-308	574+15	new	-	pipe	big	c	80	Victory
+common/Common_Battle	311-318,321-323	617+15	new	-	pipe	big	c	80	Defeat
+# --- contest, top screen
+common/Common_Contest	179,180	115+13	5,5,30,30	179=115+13/c34	square	big	c	-	Yes
+common/Common_Contest	181,182	128+13	5,5,30,30	179=115+13/c34	square	big	c	-	No
+common/Common_Contest	214,215	161+7	26,2,28,12	r222222222222	skip	bold/small	c	-	Skip
+common/Common_Contest	216,217	168+16	button	r555555558885	button	bold	c	-	B: Back
+common/Common_Contest	239	202+32	12,4,64,13	239=255+18/p12:4	button	bold	c	-	Entry Fee
+common/Common_Contest	239	255+18	12,4,64,13	p12:4	button	bold	c	-	Entry Gift
+common/Common_Contest	239	273+18	12,4,64,13	239=255+18/p12:4	button	bold	c	-	First Prize
+common/Common_Contest	239	202+40	77,25,8,7	c75	price	sign	c	-	\
+common/Common_Contest	240,241	291+16	7,17,36,12	p39:4	button	bold	c	-	Enter
+common/Common_Contest	249,250	310+13	5,5,30,30	179=115+13/c34	square	small	c	-	Go On|Stage
+common/Common_Contest	251,252	323+13	5,5,30,30	179=115+13/c34	square	small	c	-	Get|Ready
+common/Common_Contest	265,266	415+16	button	r555555558885	button	bold/small	c	-	A: Kiss
+common/Common_Contest	267,268	431+16	button	r555555558885	button	bold/small	c	-	B: Flip
+common/Common_Contest	269,270	447+16	button	r555555558885	button	bold/small	c	-	X: Smile
+common/Common_Contest	271,272	463+16	button	r555555558885	button	bold/small	c	-	Y: Dance
+common/Common_Contest	282,283	500+13	5,5,30,30	179=115+13/c34	square	small	c	-	Start|Battle
+# --- party screens
+common/Common_Hensei	191,192	166+13	5,5,30,30	191=166+13/c34	square	big	c	-	Yes
+common/Common_Hensei	193,194	179+13	5,5,30,30	191=166+13/c34	square	big	c	-	No
+common/Common_Hensei	208,209	214+7	new	-	menu	big/bold	c	66	Outfit
+common/Common_Hensei	210,211	221+5	new	-	menu	big/bold	c	66	Items
+common/Common_Hensei	212,213	226+7	new	-	menu	big/bold	c	66	Sort
+common/Common_Hensei	214,215	233+7	new	-	menu	bold	c	66	Team Name
+common/Common_Hensei	216,217	240+5	new	-	menu	bold	c+5	66	Farewell
+common/Common_Hensei	218,219	245+7	new	-	menu	bold/small	c	66	Unit Number
+common/Common_Hensei	222,223	257+7	new	-	menu	bold/small	c	66	Manual Sort
+common/Common_Hensei	228,229	270+4	new	-	menu	big	c	66	ABC
+common/Common_Hensei	230,231	274+4	new	-	menu	big	c	66	abc
+common/Common_Hensei	232,233	278+4	new	-	menu	big	c	66	123
+common/Common_Hensei	234,235	282+4	new	-	menu	big	c	66	Delete
+common/Common_Hensei	236,237	286+4	new	-	menu	big	c	66	OK
+common/Common_Hensei	253,254	340+16	button	r444444448884	button	bold	c	-	B: Back
+common/Common_Hensei	257,258	356+5	new	-	button	bold/small	l	34	Undo
+common/Common_Hensei	259,260	374+16	button	r444444448884	button	bold	c	-	Y: Help
+common/Common_Hensei	261,262	390+16	button	r444444448884	button	bold	c	-	X: Menu
+common/Common_Hensei	265,266	406+16	button	r444444448884	button	bold	c	-	X: Sort
+common/Common_Hensei	267,268	422+16	button	r444444448884	button	bold/small	c	-	X: Status
+common/Common_Hensei	555-557	774+18	26,6,33,11	c25	forget	small	c	-	Forget
+# --- shop
+common/Common_Shop	138,139	117+13	5,5,30,30	138=117+13/c34	square	big	c	-	Yes
+common/Common_Shop	140,141	130+13	5,5,30,30	138=117+13/c34	square	big	c	-	No
+common/Common_Shop	142,143	143+13	5,5,30,30	138=117+13/c34	square	big	c	-	Buy
+common/Common_Shop	144,145	156+13	5,5,30,30	138=117+13/c34	square	bold	c	-	Sell
+common/Common_Shop	146,147	169+13	5,5,30,30	138=117+13/c34	square	big	c	-	OK
+common/Common_Shop	157,158	195+16	button	r444444448884	button	bold	c	-	B: Back
+common/Common_Shop	159,160	211+5	new	-	button	bold/small	l	34	Cancel
+common/Common_Shop	161,162	229+5	new	-	button	bold/small	l	34	Undo
+common/Common_Shop	163,164	234+16	button	r444444448884	button	bold	c	-	Y: Help
+common/Common_Shop	165,166	250+16	button	r444444448884	button	bold/small	c	-	X: Status
+common/Common_Shop	194	319+24	12,4,64,13	p8:4	button	bold	c	-	Quantity
+common/Common_Shop	195	343+48	12,32,64,13	p8:4	button	bold	c	-	Total Price
+common/Common_Shop	195	343+48	73,53,8,7	c71	price	sign	c	-	\
+common/Common_Shop	196	391+28	12,8,64,13	p8:4	button	bold	c	-	Total Price
+common/Common_Shop	196	391+28	73,29,8,7	c71	price	sign	c	-	\
+common/Common_Shop	197,198	419+16	7,17,36,12	p39:4	button	bold	c	-	Buy
+common/Common_Shop	199,200	435+16	7,17,36,12	p39:4	button	bold	c	-	Sell
+common/Common_Shop	201,202	451+1	1,1,6,6	c1	icon	sign	c	-	\
+# --- title and play data
+common/Common_Title	187,188	169+13	5,5,30,30	187=169+13/c34	square	big	c	-	Yes
+common/Common_Title	189,190	182+13	5,5,30,30	187=169+13/c34	square	big	c	-	No
+common/Common_Title	197,198	221+4	new	-	button	bold/small	l	34	Back
+common/Common_Title	199,200	238+5	new	-	button	bold/small	l	34	Cancel
+common/Common_Title	201,202	243+5	new	-	button	bold/small	l	34	Undo
+common/Common_Title	203,204	248+5	new	-	button	bold/small	l	34	Help
+common/Common_Title	244-250	277+12	new	-	title	big	c	82	New Game
+common/Common_Title	251-257	314+12	new	-	title	big	c	82	Continue
+common/Common_Title	258-264	326+12	new	-	title	big	c	82	Resume
+common/Common_Title	265-271	338+12	new	-	title	big	c	82	Play Data
+common/Common_Title	272-278	352+12	new	-	title	big	c	82	Battle
+common/Common_Title	279-285	364+12	new	-	title	big	c	82	Options
+common/Common_Title	297	480+10	new	-	stat	bold	l	110	Total Play Time
+common/Common_Title	297	475+5	new	-	stat	bold	l	110	Battles
+common/Common_Title	297	468+7	new	-	stat	bold	l	110	Total Wins
+common/Common_Title	297	461+7	new	-	stat	bold	l	110	Total Losses
+common/Common_Title	297	452+9	new	-	stat	bold	l	110	Best Win Streak
+common/Common_Title	297	447+5	new	-	stat	bold	l	110	Win Rate
+common/Common_Title	297	445+2	new	-	stat	bold	l	10	(none)
+common/Common_Title	308	516+5	new	-	class	bold/small/tiny	c	68	Grade Schooler
+common/Common_Title	309	521+5	new	-	class	bold/small/tiny	c	68	Middle Schooler
+common/Common_Title	310	526+5	new	-	class	bold/small/tiny	c	68	High Schooler
+common/Common_Title	311	531+5	new	-	class	bold/small/tiny	c	70	College Student
+common/Common_Title	312	536+5	new	-	class	bold/small/tiny	c	68	Photo Club
+common/Common_Title	313	541+5	new	-	class	bold/small/tiny	c	68	Art Club
+common/Common_Title	314	546+5	new	-	class	bold/small/tiny	c	68	Rich Girl
+common/Common_Title	315	551+4	new	-	class	bold/small/tiny	c	68	Shrine Maiden
+common/Common_Title	316	555+6	new	-	class	bold/small/tiny	c	68	Idol
+common/Common_Title	317	561+4	new	-	class	bold/small/tiny	c	68	Teacher
+common/Common_Title	318	565+5	new	-	class	bold/small/tiny	c	68	Nurse
+common/Common_Title	319	570+5	new	-	class	bold/small/tiny	c	68	Police Officer
+common/Common_Title	320	575+4	new	-	class	bold/small/tiny	c	68	Librarian
+common/Common_Title	322	583+5	new	-	class	bold/small/tiny	c	68	Part-Timer
+common/Common_Title	323	588+4	new	-	class	bold/small/tiny	c	68	Doctor
+common/Common_Title	324	592+4	new	-	class	bold/small/tiny	c	68	Housewife
+common/Common_Title	325	596+5	new	-	class	bold/small/tiny	c	68	Black Knight
+common/Common_Title	326	601+4	new	-	class	bold/small/tiny	c	68	Tyrant
+common/Common_Title	327	605+4	new	-	class	bold/small/tiny	c	68	Chaos
+common/Common_Title	328	609+4	new	-	class	bold/small/tiny	c	68	Asura
+common/Common_Title	329	613+4	new	-	class	bold/small/tiny	c	68	Glutton
+common/Common_Title	330	617+4	new	-	class	bold/small/tiny	c	68	Gale
+common/Common_Title	331	621+4	new	-	class	bold/small/tiny	c	68	Schemer
+common/Common_Title	332	625+4	new	-	class	bold/small/tiny	c	68	Enchantress
+common/Common_Title	334,335	631+13	5,5,30,30	187=169+13/c34	square	big	c	-	OK
+# --- wireless battle
+common/Common_Wireless	220,221	177+13	5,5,30,30	220=177+13/c34	square	big	c	-	Yes
+common/Common_Wireless	222,223	190+13	5,5,30,30	220=177+13/c34	square	big	c	-	No
+common/Common_Wireless	224,225	203+13	5,5,30,30	220=177+13/c34	square	big	c	-	OK
+common/Common_Wireless	226,227	216+13	5,5,30,30	220=177+13/c34	square	small	c	-	Start|Battle
+common/Common_Wireless	264,265	239+4	new	-	button	bold/small	l	34	Back
+common/Common_Wireless	266,267	256+5	new	-	button	bold/small	l	34	Cancel
+common/Common_Wireless	268,269	261+5	new	-	button	bold/small	l	34	Undo
+common/Common_Wireless	272,273	266+5	new	-	button	bold/small	l	34	Help
+common/Common_Wireless	278,279	273+4	new	-	button	bold/small	l-3	34	Party
+common/Common_Wireless	382,383	286+1	1,1,6,6	c1	icon	sign	c	-	\
+common/Common_Wireless	388,389	287+16	button	r444444448884	button	bold/small	c	-	B: Attack
+common/Common_Wireless	390,391	303+16	button	r444444448884	button	bold/small/tiny	c	-	Y: Charge
+common/Common_Wireless	392,393	319+16	button	r444444448884	button	bold/small/tiny	c	-	A: Counter
+# --- map and town
+common/Common_World	138,139	128+13	5,5,30,30	138=128+13/c34	square	big	c	-	Yes
+common/Common_World	140,141	141+13	5,5,30,30	138=128+13/c34	square	big	c	-	No
+common/Common_World	142,143	154+13	5,5,30,30	138=128+13/c34	square	big	c	-	OK
+common/Common_World	161,162	189+6	new	-	menu	big	l	66	Save
+common/Common_World	163,164	195+5	new	-	menu	big	l	66	Load
+common/Common_World	165,166	200+7	new	-	menu	big	l	66	Options
+common/Common_World	179,180	252+7	26,2,28,12	r222222222222	skip	bold/small	c	-	Skip
+common/Common_World	181,182	259+16	button	r444444448884	button	bold	c	-	B: Back
+common/Common_World	183,184	275+5	new	-	button	bold/small	l	34	Cancel
+common/Common_World	185,186	293+5	new	-	button	bold/small	l	34	Undo
+common/Common_World	187,188	298+16	button	r444444448884	button	bold	c	-	Y: Help
+common/Common_World	189,190	314+5	new	-	button	bold/small	l	34	Menu
+common/Common_World	191-205	334+4	new	-	button	big/bold	c	46	Party
+common/Common_World	199-204	346+16	new	-	bubble	bold	c	110	What should I do?
+common/Common_World	219-224,258	399+12	8,5,51,18	p44:5	world	big	c	-	Talk
+common/Common_World	225-228,260	429+12	7,4,53,18	225=429+12/p50:5	world	big	c	-	Shop
+common/Common_World	229-239,259	450+12	7,4,53,18	225=429+12/p50:5	world	big	c	-	Scout
+common/Common_World	240-242,261	474+12	7,4,53,18	225=429+12/p50:5	world	bold/small	c	-	Seasonal
+common/Common_World	243-245,262	488+12	7,4,54,18	225=429+12/p50:5	world	bold/small	c	-	Wi-Fi Setup
+common/Common_World	243-245,262	488+12	0,5,7,16	225=429+12/s	world	small	l	-	(none)
+common/Common_World	246-248,263	508+12	7,4,53,18	225=429+12/p50:5	world	bold/small	c	-	Contest
+common/Common_World	249-257,264	541+12	7,4,53,18	225=429+12/p50:5	world	big	c	-	Dojo
+common/Common_World	279,280	579+4	new	-	menu	big	l	66	ABC
+common/Common_World	281,282	583+4	new	-	menu	big	l	66	abc
+common/Common_World	283,284	587+4	new	-	menu	big	l	66	123
+common/Common_World	285,286	591+4	new	-	menu	big	l	66	Delete
+common/Common_World	287,288	595+4	new	-	menu	big	l	66	OK
+# --- contest, lower screen
+common/Sub_Contest	170	103+5	new	-	class	bold/small/tiny	c	68	Grade Schooler
+common/Sub_Contest	171	108+5	new	-	class	bold/small/tiny	c	68	Middle Schooler
+common/Sub_Contest	172	113+5	new	-	class	bold/small/tiny	c	68	High Schooler
+common/Sub_Contest	173	118+5	new	-	class	bold/small/tiny	c	70	College Student
+common/Sub_Contest	174	123+5	new	-	class	bold/small/tiny	c	68	Photo Club
+common/Sub_Contest	175	128+5	new	-	class	bold/small/tiny	c	68	Art Club
+common/Sub_Contest	176	133+5	new	-	class	bold/small/tiny	c	68	Rich Girl
+common/Sub_Contest	177	138+5	new	-	class	bold/small/tiny	c	68	Shrine Maiden
+common/Sub_Contest	178	143+6	new	-	class	bold/small/tiny	c	68	Idol
+common/Sub_Contest	179	149+4	new	-	class	bold/small/tiny	c	68	Teacher
+common/Sub_Contest	180	153+5	new	-	class	bold/small/tiny	c	68	Nurse
+common/Sub_Contest	181	158+5	new	-	class	bold/small/tiny	c	68	Police Officer
+common/Sub_Contest	182	163+4	new	-	class	bold/small/tiny	c	68	Librarian
+common/Sub_Contest	184	171+5	new	-	class	bold/small/tiny	c	68	Part-Timer
+common/Sub_Contest	185	176+4	new	-	class	bold/small/tiny	c	68	Doctor
+common/Sub_Contest	186	180+4	new	-	class	bold/small/tiny	c	68	Housewife
+common/Sub_Contest	199	205+10	69,5,8,7	c67	price	sign	c	-	\
+common/Sub_Contest	202	215+10	new	-	place	bold	l	120	Event Hall
+# --- lower screens
+common/Subcommon	117,152	144+5	new	-	class	bold/small/tiny	c	68	Grade Schooler
+common/Subcommon	118,153	149+5	new	-	class	bold/small/tiny	c	68	Middle Schooler
+common/Subcommon	119,154	154+5	new	-	class	bold/small/tiny	c	68	High Schooler
+common/Subcommon	120,155	159+5	new	-	class	bold/small/tiny	c	70	College Student
+common/Subcommon	121,156	164+5	new	-	class	bold/small/tiny	c	68	Photo Club
+common/Subcommon	122,157	169+5	new	-	class	bold/small/tiny	c	68	Art Club
+common/Subcommon	123,158	174+5	new	-	class	bold/small/tiny	c	68	Rich Girl
+common/Subcommon	124,159	179+4	new	-	class	bold/small/tiny	c	68	Shrine Maiden
+common/Subcommon	125,160	183+6	new	-	class	bold/small/tiny	c	68	Idol
+common/Subcommon	126,161	189+4	new	-	class	bold/small/tiny	c	68	Teacher
+common/Subcommon	127,162	193+5	new	-	class	bold/small/tiny	c	68	Nurse
+common/Subcommon	128,163	198+5	new	-	class	bold/small/tiny	c	68	Police Officer
+common/Subcommon	129,164	203+4	new	-	class	bold/small/tiny	c	68	Librarian
+common/Subcommon	131,166	211+5	new	-	class	bold/small/tiny	c	68	Part-Timer
+common/Subcommon	132,167	216+4	new	-	class	bold/small/tiny	c	68	Doctor
+common/Subcommon	133,168	220+4	new	-	class	bold/small/tiny	c	68	Housewife
+common/Subcommon	134,169	224+5	new	-	class	bold/small/tiny	c	68	Black Knight
+common/Subcommon	135,170	229+4	new	-	class	bold/small/tiny	c	68	Tyrant
+common/Subcommon	136,171	233+4	new	-	class	bold/small/tiny	c	68	Chaos
+common/Subcommon	137,172	237+4	new	-	class	bold/small/tiny	c	68	Asura
+common/Subcommon	138,173	241+4	new	-	class	bold/small/tiny	c	68	Glutton
+common/Subcommon	139,174	245+4	new	-	class	bold/small/tiny	c	68	Gale
+common/Subcommon	140,175	249+4	new	-	class	bold/small/tiny	c	68	Schemer
+common/Subcommon	141,176	253+4	new	-	class	bold/small/tiny	c	68	Enchantress
+common/Subcommon	142,177	257+4	new	-	class	bold/small/tiny	c	68	Mochi
+common/Subcommon	143,178	261+5	new	-	class	bold/small/tiny	c	68	Frog
+common/Subcommon	144,179	266+6	new	-	class	bold/small/tiny	c	68	Sea Angel
+common/Subcommon	145,180	272+2	new	-	class	bold/small/tiny	c	68	Sheep
+common/Subcommon	146,181	274+6	new	-	class	bold/small/tiny	c	68	Stag Beetle
+common/Subcommon	147,182	280+2	new	-	class	bold/small/tiny	c	68	Snake
+common/Subcommon	148,183	282+5	new	-	class	bold/small/tiny	c	68	Narwhal
+common/Subcommon	149,184	287+6	new	-	class	bold/small/tiny	c	68	Yeti
+common/Subcommon	150,185	293+4	new	-	class	bold/small/tiny	c	68	Fishman
+common/Subcommon	151,186	297+6	new	-	class	bold/small/tiny	c	68	Owl
+common/Subcommon	207	415+8	new	-	option	bold	l	72	Controls
+common/Subcommon	207	423+2	new	-	option	bold	c	32	High
+common/Subcommon	207	425+2	new	-	option	bold	c	32	Low
+common/Subcommon	207	427+2	new	-	option	bold	c	32	Fast
+common/Subcommon	207	429+2	new	-	option	bold	c	32	Slow
+common/Subcommon	207	431+7	new	-	option	bold	l	64	Message
+common/Subcommon	216	448+4	new	-	option	bold/small	l	64	Up-Right
+common/Subcommon	217	452+4	new	-	option	bold/small	l	64	Up-Left
+common/Subcommon	229,230	478+16	button	r444444448884	button	bold	c	-	B: Back
+common/Subtitle	117	137+28	4,4,64,18	r2222222226767a7622	panel	big/bold	c	-	Actions
+common/Subtitle	117	137+28	6,22,24,13	r2222222222226	panel	small	l	-	Left
+common/Subtitle	117	137+28	42,22,13,13	r2222222222226	panel	small	l	-	(none)
+common/Subtitle	125	189+5	new	-	stat	big/bold	r	90	Money
+common/Subtitle	125	187+2	new	-	stat	sign	l	24	\
+common/Subtitle	125	194+7	new	-	stat	bold	r	90	Teammates
+common/Subtitle	125	201+10	new	-	stat	bold	l	90	Actions Left
+common/Subtitle	125	181+2	new	-	stat	bold	l	24	(none)
+common/Subtitle	125	211+8	new	-	stat	bold	l	90	Play Time
+common/Subtitle	127	256+9	new	-	stat	bold	r	90	Ally Units
+common/Subtitle	127	247+9	new	-	stat	bold	r	90	Enemy Units
+common/Subtitle	128	281+10	69,5,8,7	c67	price	sign	c	-	\
+common/Subtitle	130	303+7	new	-	place	bold/small/tiny	l	120	Hirasaka Academy
+common/Subtitle	131	310+7	new	-	place	bold/small/tiny	l	120	Akizuki Shrine
+common/Subtitle	132	317+10	new	-	place	bold/small/tiny	l	120	Hirasaka Children's Park
+common/Subtitle	133	327+12	new	-	place	bold/small/tiny	l	120	Seyama Clinic
+common/Subtitle	134	339+9	new	-	place	bold/small/tiny	l	120	Hirasaka Shopping Street
+common/Subtitle	135	348+13	new	-	place	bold/small/tiny	l	120	Nogawa Laundry
+common/Subtitle	136	361+10	new	-	place	bold/small/tiny	l	120	Akigahara Electric Town
+common/Subtitle	137	371+10	new	-	place	bold/small/tiny	l	120	Gamerssu
+common/Subtitle	138	381+10	new	-	place	bold/small/tiny	l	120	Event Hall
+common/Subtitle	139	391+6	new	-	place	bold/small/tiny	l	120	Riverbank
+common/Subtitle	140	397+16	new	-	place	bold/small/tiny	l	120	Cafe Don Quixote
+common/Subtitle	141	413+5	new	-	place	bold/small/tiny	l	120	Residential Area
+common/Subtitle	142	418+7	new	-	place	bold/small/tiny	l	120	Akizuki Dojo
+common/Subtitle	143	425+9	new	-	place	bold/small/tiny	l	120	Hirasaka Library
+common/Subtitle	151	477+8	new	-	option	bold	l	72	Controls
+common/Subtitle	151	485+2	new	-	option	bold	c	32	High
+common/Subtitle	151	487+2	new	-	option	bold	c	32	Low
+common/Subtitle	151	489+2	new	-	option	bold	c	32	Fast
+common/Subtitle	151	491+2	new	-	option	bold	c	32	Slow
+common/Subtitle	151	493+7	new	-	option	bold	l	64	Message
+common/Subtitle	160	510+4	new	-	option	bold/small	l	64	Up-Right
+common/Subtitle	161	514+4	new	-	option	bold/small	l	64	Up-Left
+common/Subtitle	173,174	540+16	button	r444444448884	button	bold	c	-	B: Back
+common/Subtitle	175,179	556+8	new	-	stat	big	l	120	Battle Record
+common/Subtitle	175,178	564+11	new	-	stat	big	l	120	Event Data
+common/Subtitle	175,177	575+13	new	-	stat	big	l	120	Costume Data
+common/Subtitle	175,176	588+10	new	-	stat	big	l	120	Unit Data
+common/Subtitle	196	627+5	3,4,15,14	c3	day	day	c	-	SUN
+common/Subtitle	197	634+5	3,4,15,14	c3	day	day	c	-	MON
+common/Subtitle	198	639+5	3,4,15,14	c3	day	day	c	-	TUE
+common/Subtitle	199	644+5	3,4,15,14	c3	day	day	c	-	WED
+common/Subtitle	200	649+5	3,4,15,14	c3	day	day	c	-	THU
+common/Subtitle	201	654+5	3,4,15,14	c3	day	day	c	-	FRI
+common/Subtitle	202	659+5	3,4,15,14	c3	day	day	c	-	SAT
+common/Subwireless	204	222+4	new	-	name	big	c	72	Lisa
+common/Subwireless	205	226+4	new	-	name	big	c	72	Yu
+common/Subwireless	206	230+5	new	-	name	big	c	72	Eriko
+common/Subwireless	207	235+4	new	-	name	big	c	72	Yuka
+common/Subwireless	208	239+5	new	-	name	big	c	72	Kiriko
+common/Subwireless	209	244+6	new	-	name	big	c	72	Shizuka
+common/Subwireless	210	250+8	new	-	name	big	c	72	Illumina
+common/Subwireless	211	258+5	new	-	name	big	c	72	Yurika
+common/Subwireless	212	263+4	new	-	name	big	c	72	Rumi
+common/Subwireless	213	267+4	new	-	name	big	c	72	Mimi
+common/Subwireless	214	271+5	new	-	name	big	c	72	Eimi
+common/Subwireless	215	276+5	new	-	name	big	c	72	Misora
+common/Subwireless	216	281+4	new	-	name	big	c	72	Nana
+common/Subwireless	217	285+4	new	-	name	big	c	72	Nue
+common/Subwireless	218	289+4	new	-	name	big	c	72	Ai
+common/Subwireless	219	293+4	new	-	name	big	c	72	Mio
+common/Subwireless	220	297+6	new	-	name	big	c	72	Mizuki
+common/Subwireless	221	303+4	new	-	name	big	c	72	Mami
+common/Subwireless	222	307+5	new	-	name	big	c	72	Ririka
+common/Subwireless	223	312+5	new	-	name	big	c	72	Noel
+common/Subwireless	224	317+5	new	-	name	big	c	72	Renka
+# --- signs on the town map
+town/Sprite_Town	3	40+8	new	-	town	bold	c	84	Shrine
+town/Sprite_Town	6	88+8	new	-	town	bold	c	84	Hospital
+town/Sprite_Town	9	136+8	new	-	town	bold	c	84	School
+town/Sprite_Town	12	184+12	new	-	town	bold	c	84	Riverbank
+town/Sprite_Town	15	236+12	new	-	town	small	c	84	Shopping Street
+town/Sprite_Town	18	288+12	new	-	town	bold	c	84	Dojo
+town/Sprite_Town	21	360+12	new	-	town	small	c	84	Residential Area
+town/Sprite_Town	24	412+12	new	-	town	bold	c	84	Cafe
+town/Sprite_Town	27	464+12	new	-	town	bold	c	84	Library
+town/Sprite_Town	30	524+8	new	-	town	bold	c	84	Park
+town/Sprite_Town	33	588+24	new	-	town	bold	c	84	Event Hall
+town/Sprite_Town	36	668+20	new	-	town	bold	c	84	Gamerssu
+town/Sprite_Town	39	736+12	new	-	town	bold	c	84	Electric Town
+town/Sprite_Town	42	796+28	new	-	town	bold	c	84	Laundry

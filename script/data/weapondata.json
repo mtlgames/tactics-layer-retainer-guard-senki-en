@@ -128,7 +128,7 @@
 {"id": "weapondata_063_name", "box": "weapondata.name", "jp": "ゴム手袋", "en": "Rubber Gloves"},
 {"id": "weapondata_063_desc", "box": "weapondata.desc", "jp": "ソフトな手触り。[n]ほとんど地肌と変わらない。", "en": "Soft to the touch. Hardly any different[n]from bare skin."},
 {"id": "weapondata_064_name", "box": "weapondata.name", "jp": "にくきゅう", "en": "Paw Pads"},
-{"id": "weapondata_064_desc", "box": "weapondata.desc", "jp": "押している時の[n]ぷにぷに感がたまらない。[n]クレーンゲームの定番賞品。", "en": "That squishy-squishy feeling when you press them is[n]irresistible. A classic crane game prize."},
+{"id": "weapondata_064_desc", "box": "weapondata.desc", "jp": "押している時の[n]ぷにぷに感がたまらない。[n]クレーンゲームの定番賞品。", "en": "That squishy-squishy feeling when you press them is[n]irresistible. A classic claw machine prize."},
 {"id": "weapondata_065_name", "box": "weapondata.name", "jp": "高級ゴム手袋", "en": "Fine Rubber Gloves"},
 {"id": "weapondata_065_desc", "box": "weapondata.desc", "jp": "水仕事には必須。[n]手が荒れるのを防いでくれる。[n]天然ゴム100％！", "en": "A must for washing up. They keep your hands from[n]getting chapped. 100% natural rubber!"},
 {"id": "weapondata_066_name", "box": "weapondata.name", "jp": "メリケンサック", "en": "Brass Knuckles"},

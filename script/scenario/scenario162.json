@@ -1,8 +1,8 @@
 [
-{"id": "162_01_001", "speaker": "ダークナイト", "box": "message", "jp": "もはや言葉は無用。[n]行くぞ！", "en": ""},
-{"id": "162_02_001", "speaker": "ダークナイト", "box": "message", "jp": "見事だ……", "en": ""},
-{"id": "162_02_003", "speaker": "キリコ", "box": "message", "jp": "今回は逃げないの？", "en": ""},
-{"id": "162_02_005", "speaker": "ダークナイト", "box": "message", "jp": "無駄なあがきは、[n]趣味ではないのでな。", "en": ""},
-{"id": "162_02_008", "speaker": "リサ", "box": "message", "jp": "それって、負けを[n]認めてくれるってこと？", "en": ""},
-{"id": "162_02_011", "speaker": "ダークナイト", "box": "message", "jp": "あぁ、認めよう。", "en": ""}
+{"id": "162_01_001", "speaker": "ダークナイト", "box": "message", "jp": "もはや言葉は無用。[n]行くぞ！", "en": "There is no more need for words.[n]Here I come!"},
+{"id": "162_02_001", "speaker": "ダークナイト", "box": "message", "jp": "見事だ……", "en": "Splendid..."},
+{"id": "162_02_003", "speaker": "キリコ", "box": "message", "jp": "今回は逃げないの？", "en": "You are not running away this time?"},
+{"id": "162_02_005", "speaker": "ダークナイト", "box": "message", "jp": "無駄なあがきは、[n]趣味ではないのでな。", "en": "Futile struggling is not to my taste."},
+{"id": "162_02_008", "speaker": "リサ", "box": "message", "jp": "それって、負けを[n]認めてくれるってこと？", "en": "Does that mean you're[n]admitting you lost?"},
+{"id": "162_02_011", "speaker": "ダークナイト", "box": "message", "jp": "あぁ、認めよう。", "en": "Yes. I admit it."}
 ]

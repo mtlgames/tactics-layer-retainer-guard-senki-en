@@ -1,6 +1,6 @@
 [
-{"id": "171_00_029", "speaker": "ガラーシャ", "box": "message", "jp": "強いじゃねぇか……テメェら。[n]だが、オレサマは王。[n]倒れる訳にはいかねぇんだよぉ!!", "en": ""},
-{"id": "171_00_035", "speaker": "ダークナイト", "box": "message", "jp": "いや、終わりだ若き王よ。[n]その力、封じさせてもらうぞ。", "en": ""},
-{"id": "171_00_040", "speaker": "ガラーシャ", "box": "message", "jp": "な……力が…[n]…入らねぇ……バカな…", "en": ""},
-{"id": "171_00_044", "speaker": "ダークナイト", "box": "message", "jp": "貴様の体とディス結晶を分断した。[n]しばらくは、動くことすら[n]できない。", "en": ""}
+{"id": "171_00_029", "speaker": "ガラーシャ", "box": "message", "jp": "強いじゃねぇか……テメェら。[n]だが、オレサマは王。[n]倒れる訳にはいかねぇんだよぉ!!", "en": "You worms... are strong, all right. But[n]I'm the king. I can't go down here!!"},
+{"id": "171_00_035", "speaker": "ダークナイト", "box": "message", "jp": "いや、終わりだ若き王よ。[n]その力、封じさせてもらうぞ。", "en": "No, it is over, young king. I shall now[n]seal that power of yours."},
+{"id": "171_00_040", "speaker": "ガラーシャ", "box": "message", "jp": "な……力が…[n]…入らねぇ……バカな…", "en": "Wha... My strength... It's...[n]gone... No way..."},
+{"id": "171_00_044", "speaker": "ダークナイト", "box": "message", "jp": "貴様の体とディス結晶を分断した。[n]しばらくは、動くことすら[n]できない。", "en": "I have severed your body from the[n]Dis Crystal. For a time, you will be[n]unable even to move."}
 ]

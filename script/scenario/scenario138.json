@@ -1,10 +1,10 @@
 [
-{"id": "138_00_019", "speaker": "ルネ", "box": "message", "jp": "よく来たわね。[n]ご褒美に可愛がってあげるわよ。@w30>@i32>[n]あら？　１人足りないわね？", "en": ""},
-{"id": "138_00_023", "speaker": "ユウ", "box": "message", "jp": "あの子は大事な用があるの。[n]今日は来ていないわ。", "en": ""},
-{"id": "138_00_027", "speaker": "ルネ", "box": "message", "jp": "そうなの……残念ね。", "en": ""},
-{"id": "138_00_030", "speaker": "ルネ", "box": "message", "jp": "せっかく会いに来てあげたのに……[n]仕方ないわね。@w30>@i01>今日のところは、[n]あなた達で我慢してあげる。", "en": ""},
-{"id": "138_00_034", "speaker": "キリコ", "box": "message", "jp": "あなたこそ、お仲間を[n]連れてこなくてよかったの？", "en": ""},
-{"id": "138_00_038", "speaker": "ルネ", "box": "message", "jp": "あら、随分生意気ね。[n]あたくし達に負けたことを、[n]もう忘れたの？", "en": ""},
-{"id": "138_00_042", "speaker": "ルネ", "box": "message", "jp": "うふふふっ、まずは小手調べ。[n]この子達に勝てるかしら？", "en": ""},
-{"id": "138_00_045", "speaker": "ルネ", "box": "message", "jp": "その間、歌いながら待たせて[n]貰うけど……あたくしが歌い終わ[n]るまでに勝てるといいわね。", "en": ""}
+{"id": "138_00_019", "speaker": "ルネ", "box": "message", "jp": "よく来たわね。[n]ご褒美に可愛がってあげるわよ。@w30>@i32>[n]あら？　１人足りないわね？", "en": "So you came, darlings. I'll reward[n]you with lots of love. @w30>@i32>Oh? Aren't[n]you one short?"},
+{"id": "138_00_023", "speaker": "ユウ", "box": "message", "jp": "あの子は大事な用があるの。[n]今日は来ていないわ。", "en": "That girl has something important to[n]do. She isn't here today."},
+{"id": "138_00_027", "speaker": "ルネ", "box": "message", "jp": "そうなの……残念ね。", "en": "Is that so... What a shame."},
+{"id": "138_00_030", "speaker": "ルネ", "box": "message", "jp": "せっかく会いに来てあげたのに……[n]仕方ないわね。@w30>@i01>今日のところは、[n]あなた達で我慢してあげる。", "en": "And after I came all this way to see[n]her... Oh, well. @w30>@i01>For today, I'll make[n]do with you."},
+{"id": "138_00_034", "speaker": "キリコ", "box": "message", "jp": "あなたこそ、お仲間を[n]連れてこなくてよかったの？", "en": "What of you? Are you sure[n]you should have come without[n]your friends?"},
+{"id": "138_00_038", "speaker": "ルネ", "box": "message", "jp": "あら、随分生意気ね。[n]あたくし達に負けたことを、[n]もう忘れたの？", "en": "My, aren't you a cheeky one. Have[n]you already forgotten how you[n]lost to us?"},
+{"id": "138_00_042", "speaker": "ルネ", "box": "message", "jp": "うふふふっ、まずは小手調べ。[n]この子達に勝てるかしら？", "en": "Ufufufu, let's start with a little[n]test. Can you beat these little[n]ones, I wonder?"},
+{"id": "138_00_045", "speaker": "ルネ", "box": "message", "jp": "その間、歌いながら待たせて[n]貰うけど……あたくしが歌い終わ[n]るまでに勝てるといいわね。", "en": "I'll be singing while I wait... Do try to[n]win before my song is over, darlings."}
 ]

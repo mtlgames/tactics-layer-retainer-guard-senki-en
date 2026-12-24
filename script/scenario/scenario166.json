@@ -1,9 +1,9 @@
 [
-{"id": "166_00_041", "speaker": "リサ", "box": "message", "jp": "負けないよ。", "en": ""},
-{"id": "166_00_047", "speaker": "ユウ", "box": "message", "jp": "罠だったっていうの…[n]…でも……どうして……", "en": ""},
-{"id": "166_00_054", "speaker": "エリコ", "box": "message", "jp": "うぅ……もう何がどうなってるのか[n]さっぱりですよ！", "en": ""},
-{"id": "166_00_061", "speaker": "ユカ", "box": "message", "jp": "……@un>君は…[n]…ボクが守るよ。", "en": ""},
-{"id": "166_00_068", "speaker": "キリコ", "box": "message", "jp": "ふふふっ、舐められたものね。@w30>@f0502>[n]この程度の数の魔物で[n]私達を倒そうなんて。", "en": ""},
-{"id": "166_00_074", "speaker": "ダークナイト", "box": "message", "jp": "あの通路から脱出するぞ。", "en": ""},
-{"id": "166_00_078", "speaker": "ダークナイト", "box": "message", "jp": "準備は良いな。ゆくぞ！", "en": ""}
+{"id": "166_00_041", "speaker": "リサ", "box": "message", "jp": "負けないよ。", "en": "We won't lose!"},
+{"id": "166_00_047", "speaker": "ユウ", "box": "message", "jp": "罠だったっていうの…[n]…でも……どうして……", "en": "You mean it was a trap...?[n]But... why...?"},
+{"id": "166_00_054", "speaker": "エリコ", "box": "message", "jp": "うぅ……もう何がどうなってるのか[n]さっぱりですよ！", "en": "Uuu... I don't have the faintest idea[n]what's going on anymore!"},
+{"id": "166_00_061", "speaker": "ユカ", "box": "message", "jp": "……@un>君は…[n]…ボクが守るよ。", "en": "...@un>-kun... I'll... protect you."},
+{"id": "166_00_068", "speaker": "キリコ", "box": "message", "jp": "ふふふっ、舐められたものね。@w30>@f0502>[n]この程度の数の魔物で[n]私達を倒そうなんて。", "en": "Fufufu, how lightly we are taken. @w30>@f0502>To[n]think they would defeat us with this[n]few monsters."},
+{"id": "166_00_074", "speaker": "ダークナイト", "box": "message", "jp": "あの通路から脱出するぞ。", "en": "We shall escape through[n]that passage."},
+{"id": "166_00_078", "speaker": "ダークナイト", "box": "message", "jp": "準備は良いな。ゆくぞ！", "en": "You are ready, I trust. Here we go!"}
 ]

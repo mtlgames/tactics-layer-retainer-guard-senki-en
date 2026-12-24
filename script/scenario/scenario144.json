@@ -1,11 +1,11 @@
 [
-{"id": "144_01_001", "speaker": "ユカ", "box": "message", "jp": "ボクの猫さん返して!!", "en": ""},
-{"id": "144_01_003", "speaker": "スイセン", "box": "message", "jp": "はっ、お断りって[n]言ってるでしょうが！", "en": ""},
-{"id": "144_01_005", "speaker": "スイセン", "box": "message", "jp": "欲しいものがあったら、[n]殺して奪う。[n]それが世界のルールなのよ。", "en": ""},
-{"id": "144_01_007", "speaker": "スイセン", "box": "message", "jp": "返してって言って奪われた[n]物が戻ってくるなら！[n]力なんていらないのよ！", "en": ""},
-{"id": "144_01_009", "speaker": "スイセン", "box": "message", "jp": "だから、アタシは、[n]だれよりも美しく！[n]強くなくちゃいけないのよ！", "en": ""},
-{"id": "144_02_001", "speaker": "スイセン", "box": "message", "jp": "ふふっ、頃合ね。[n]そろそろ限界なんじゃない？", "en": ""},
-{"id": "144_02_003", "speaker": "スイセン", "box": "message", "jp": "さぁ、出番よ。[n]木偶の坊たち。", "en": ""},
-{"id": "144_02_013", "speaker": "スイセン", "box": "message", "jp": "ここからが本番よ。", "en": ""},
-{"id": "144_03_002", "speaker": "スイセン", "box": "message", "jp": "…美しくない……[n]こんな所でやられるなんて…[n]…美しくないわぁぁぁ!!", "en": ""}
+{"id": "144_01_001", "speaker": "ユカ", "box": "message", "jp": "ボクの猫さん返して!!", "en": "Give me back my kitty!!"},
+{"id": "144_01_003", "speaker": "スイセン", "box": "message", "jp": "はっ、お断りって[n]言ってるでしょうが！", "en": "Hah, I told you, I refuse!"},
+{"id": "144_01_005", "speaker": "スイセン", "box": "message", "jp": "欲しいものがあったら、[n]殺して奪う。[n]それが世界のルールなのよ。", "en": "If you want something, you kill for[n]it and take it. That's the rule of[n]the world."},
+{"id": "144_01_007", "speaker": "スイセン", "box": "message", "jp": "返してって言って奪われた[n]物が戻ってくるなら！[n]力なんていらないのよ！", "en": "If saying \"give it back\" brought back[n]what was taken, nobody would[n]need power!"},
+{"id": "144_01_009", "speaker": "スイセン", "box": "message", "jp": "だから、アタシは、[n]だれよりも美しく！[n]強くなくちゃいけないのよ！", "en": "And that is why I must be more[n]beautiful! And stronger! Than[n]anyone else!"},
+{"id": "144_02_001", "speaker": "スイセン", "box": "message", "jp": "ふふっ、頃合ね。[n]そろそろ限界なんじゃない？", "en": "Fufu, about time now. You must be[n]nearing your limit, no?"},
+{"id": "144_02_003", "speaker": "スイセン", "box": "message", "jp": "さぁ、出番よ。[n]木偶の坊たち。", "en": "Come, you're on. My big[n]useless lumps."},
+{"id": "144_02_013", "speaker": "スイセン", "box": "message", "jp": "ここからが本番よ。", "en": "The real show starts now."},
+{"id": "144_03_002", "speaker": "スイセン", "box": "message", "jp": "…美しくない……[n]こんな所でやられるなんて…[n]…美しくないわぁぁぁ!!", "en": "...This isn't beautiful... Being beaten in[n]a place like this... It isn't beautifuuul!!"}
 ]

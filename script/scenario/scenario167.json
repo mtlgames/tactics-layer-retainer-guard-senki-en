@@ -1,8 +1,8 @@
 [
-{"id": "167_00_041", "speaker": "リサ", "box": "message", "jp": "@un>ちゃん。[n]嫌な予感がする。", "en": ""},
-{"id": "167_00_048", "speaker": "ユウ", "box": "message", "jp": "なんとかなったけど……@w30>@f0200>[n]あいつらいったい何処に……", "en": ""},
-{"id": "167_00_054", "speaker": "エリコ", "box": "message", "jp": "ふふん。[n]楽勝ですね。", "en": ""},
-{"id": "167_00_060", "speaker": "ユカ", "box": "message", "jp": "あっちは……大丈夫かな。", "en": ""},
-{"id": "167_00_066", "speaker": "キリコ", "box": "message", "jp": "大口叩いていたわりには、[n]随分弱いわね。", "en": ""},
-{"id": "167_00_074", "speaker": "タクミ", "box": "message", "jp": "これは……何かあったのか。", "en": ""}
+{"id": "167_00_041", "speaker": "リサ", "box": "message", "jp": "@un>ちゃん。[n]嫌な予感がする。", "en": "@un>-chan. I've got a bad feeling[n]about this."},
+{"id": "167_00_048", "speaker": "ユウ", "box": "message", "jp": "なんとかなったけど……@w30>@f0200>[n]あいつらいったい何処に……", "en": "We managed somehow, but... @w30>@f0200>where in[n]the world did they go...?"},
+{"id": "167_00_054", "speaker": "エリコ", "box": "message", "jp": "ふふん。[n]楽勝ですね。", "en": "Heh heh! That was a piece of cake!"},
+{"id": "167_00_060", "speaker": "ユカ", "box": "message", "jp": "あっちは……大丈夫かな。", "en": "I wonder... if the others are okay."},
+{"id": "167_00_066", "speaker": "キリコ", "box": "message", "jp": "大口叩いていたわりには、[n]随分弱いわね。", "en": "For all their big talk, they were[n]remarkably weak."},
+{"id": "167_00_074", "speaker": "タクミ", "box": "message", "jp": "これは……何かあったのか。", "en": "This is... Did something happen?"}
 ]

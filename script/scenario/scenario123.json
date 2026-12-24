@@ -1,7 +1,7 @@
 [
-{"id": "123_00_012", "speaker": "リサ", "box": "message", "jp": "勝てた、勝てたよ。[n]@un>ちゃん。", "en": ""},
-{"id": "123_00_015", "speaker": "タクミ", "box": "message", "jp": "やったな！[n]リサ、由宇姉。", "en": ""},
-{"id": "123_00_018", "speaker": "ユウ", "box": "message", "jp": "……………", "en": ""},
-{"id": "123_00_024", "speaker": "タクミ", "box": "message", "jp": "とりあえず、戻ろうぜ。[n]由宇姉。", "en": ""},
-{"id": "123_00_028", "speaker": "ユウ", "box": "message", "jp": "……そうね。", "en": ""}
+{"id": "123_00_012", "speaker": "リサ", "box": "message", "jp": "勝てた、勝てたよ。[n]@un>ちゃん。", "en": "We won! We really won,[n]@un>-chan!"},
+{"id": "123_00_015", "speaker": "タクミ", "box": "message", "jp": "やったな！[n]リサ、由宇姉。", "en": "You did it! Lisa, Yu-nee!"},
+{"id": "123_00_018", "speaker": "ユウ", "box": "message", "jp": "……………", "en": "........."},
+{"id": "123_00_024", "speaker": "タクミ", "box": "message", "jp": "とりあえず、戻ろうぜ。[n]由宇姉。", "en": "Let's head back for now, Yu-nee."},
+{"id": "123_00_028", "speaker": "ユウ", "box": "message", "jp": "……そうね。", "en": "...Yes, let's."}
 ]

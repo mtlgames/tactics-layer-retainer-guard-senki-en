@@ -1,10 +1,10 @@
 [
-{"id": "132_01_001", "speaker": "ガラーシャ", "box": "message", "jp": "さぁ、テメェらの力ってやつを、[n]オレサマに見せてみろ！", "en": ""},
-{"id": "132_02_001", "speaker": "ルガル", "box": "message", "jp": "さぁ、あの日の続きをはじめよう。[n]我が雪辱、はらさせてもらうぞ！", "en": ""},
-{"id": "132_03_001", "speaker": "ゴトビキ", "box": "message", "jp": "お、おまえら……[n]おいじぞう……だな……", "en": ""},
-{"id": "132_04_001", "speaker": "ファル", "box": "message", "jp": "はっ、遅い遅い！　遅すぎるよ！[n]そんなに遅いくせに、こんな世界で[n]好き勝手やるなんてさ。", "en": ""},
-{"id": "132_04_003", "speaker": "ファル", "box": "message", "jp": "ちょっと、生意気すぎるって[n]思うんだけどさぁ!!", "en": ""},
-{"id": "132_05_001", "speaker": "スイセン", "box": "message", "jp": "さぁ、美しいこのアタシの力の[n]前に、はいつくばって震えなさい！", "en": ""},
-{"id": "132_06_001", "speaker": "ルネ", "box": "message", "jp": "はぁ～可愛いわ～[n]なんて可愛いのかしら～～", "en": ""},
-{"id": "132_06_003", "speaker": "ルネ", "box": "message", "jp": "ふふっ、たっぷり、[n]可愛がってあげるわぁ。", "en": ""}
+{"id": "132_01_001", "speaker": "ガラーシャ", "box": "message", "jp": "さぁ、テメェらの力ってやつを、[n]オレサマに見せてみろ！", "en": "C'mon, show me, the great Garasha,[n]this power you worms have got!"},
+{"id": "132_02_001", "speaker": "ルガル", "box": "message", "jp": "さぁ、あの日の続きをはじめよう。[n]我が雪辱、はらさせてもらうぞ！", "en": "Now, let us resume what we[n]began that day. I shall wipe away[n]my disgrace!"},
+{"id": "132_03_001", "speaker": "ゴトビキ", "box": "message", "jp": "お、おまえら……[n]おいじぞう……だな……", "en": "Y-You all... l-look... yummy..."},
+{"id": "132_04_001", "speaker": "ファル", "box": "message", "jp": "はっ、遅い遅い！　遅すぎるよ！[n]そんなに遅いくせに、こんな世界で[n]好き勝手やるなんてさ。", "en": "Hah, slow, slow! You're sooo slow![n]That slow, and you still do as you[n]please in this world?"},
+{"id": "132_04_003", "speaker": "ファル", "box": "message", "jp": "ちょっと、生意気すぎるって[n]思うんだけどさぁ!!", "en": "Don't you think that's just a liiittle[n]too cheeky!?"},
+{"id": "132_05_001", "speaker": "スイセン", "box": "message", "jp": "さぁ、美しいこのアタシの力の[n]前に、はいつくばって震えなさい！", "en": "Now, grovel and tremble before the[n]power of beautiful me!"},
+{"id": "132_06_001", "speaker": "ルネ", "box": "message", "jp": "はぁ～可愛いわ～[n]なんて可愛いのかしら～～", "en": "Haah~ How cute~ How can you be[n]so cute~~"},
+{"id": "132_06_003", "speaker": "ルネ", "box": "message", "jp": "ふふっ、たっぷり、[n]可愛がってあげるわぁ。", "en": "Ufufu, I'll give you plenty of[n]love, darlings."}
 ]

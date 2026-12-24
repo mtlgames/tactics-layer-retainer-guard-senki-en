@@ -1,11 +1,11 @@
 [
-{"id": "191_00_011", "speaker": "ユリカ", "box": "message", "jp": "中々やるじゃない。", "en": ""},
-{"id": "191_00_013", "speaker": "イルミナ", "box": "message", "jp": "そういう百合香こそ。", "en": ""},
-{"id": "191_00_015", "speaker": "イルミナ", "box": "message", "jp": "それで、そろそろ余興は終りにして[n]本題に入りませんか？", "en": ""},
-{"id": "191_00_016", "speaker": "イルミナ", "box": "message", "jp": "あなたから私に、[n]何か話があるのですよね？", "en": ""},
-{"id": "191_00_018", "speaker": "ユリカ", "box": "message", "jp": "まぁね。こう言うことは[n]直接会って話さないと意味[n]ないからね。", "en": ""},
-{"id": "191_00_020", "speaker": "ユリカ", "box": "message", "jp": "悪いわね、上条。[n]パシらせちゃって。", "en": ""},
-{"id": "191_00_022", "speaker": "タクミ", "box": "message", "jp": "別にいいけどな。[n]ちゃんと先に教えてくれても[n]よかったんじゃねぇのか？", "en": ""},
-{"id": "191_00_024", "speaker": "ユリカ", "box": "message", "jp": "それだと、アタシが[n]面白くないでしょうが。", "en": ""},
-{"id": "191_00_027", "speaker": "タクミ", "box": "message", "jp": "……そうかよ……", "en": ""}
+{"id": "191_00_011", "speaker": "ユリカ", "box": "message", "jp": "中々やるじゃない。", "en": "You're not half bad."},
+{"id": "191_00_013", "speaker": "イルミナ", "box": "message", "jp": "そういう百合香こそ。", "en": "Nor are you, Yurika."},
+{"id": "191_00_015", "speaker": "イルミナ", "box": "message", "jp": "それで、そろそろ余興は終りにして[n]本題に入りませんか？", "en": "Now, shall we end the entertainment[n]and get to the main subject?"},
+{"id": "191_00_016", "speaker": "イルミナ", "box": "message", "jp": "あなたから私に、[n]何か話があるのですよね？", "en": "There is something you wish to tell[n]me, is there not?"},
+{"id": "191_00_018", "speaker": "ユリカ", "box": "message", "jp": "まぁね。こう言うことは[n]直接会って話さないと意味[n]ないからね。", "en": "Yeah, well. This kind of thing means[n]nothing unless you say it in person."},
+{"id": "191_00_020", "speaker": "ユリカ", "box": "message", "jp": "悪いわね、上条。[n]パシらせちゃって。", "en": "Sorry, Kamijo. For making you run[n]my errand."},
+{"id": "191_00_022", "speaker": "タクミ", "box": "message", "jp": "別にいいけどな。[n]ちゃんと先に教えてくれても[n]よかったんじゃねぇのか？", "en": "I don't really mind. But couldn't you[n]have told me up front?"},
+{"id": "191_00_024", "speaker": "ユリカ", "box": "message", "jp": "それだと、アタシが[n]面白くないでしょうが。", "en": "Then it wouldn't be any fun for me,[n]obviously."},
+{"id": "191_00_027", "speaker": "タクミ", "box": "message", "jp": "……そうかよ……", "en": "...Yeah, figures..."}
 ]

@@ -1,11 +1,11 @@
 [
-{"id": "176_00_024", "speaker": "タクミ", "box": "message", "jp": "さすがに今回は、黙って[n]通してはくれねぇみたいだな。", "en": ""},
-{"id": "176_00_026", "speaker": "シズカ", "box": "message", "jp": "@un>、下がって、[n]戦うのは私達にまかせて。", "en": ""},
-{"id": "176_01_008", "speaker": "タクミ", "box": "message", "jp": "さすがは敵の本拠地って[n]ところだな……", "en": ""},
-{"id": "176_01_010", "speaker": "シズカ", "box": "message", "jp": "@un>油断しないでね。", "en": ""},
-{"id": "176_01_012", "speaker": "タクミ", "box": "message", "jp": "おう。@w30>@f0605>[n]……って、それは俺のセリフ[n]だろうが。", "en": ""},
-{"id": "176_01_014", "speaker": "シズカ", "box": "message", "jp": "ん、油断しない。", "en": ""},
-{"id": "176_01_027", "speaker": "タクミ", "box": "message", "jp": "まだ出るのかよ……", "en": ""},
-{"id": "176_01_029", "speaker": "シズカ", "box": "message", "jp": "でも、後一息。[n]がんばろう。", "en": ""},
-{"id": "176_01_031", "speaker": "タクミ", "box": "message", "jp": "だな、さっさと突破して、[n]リサ達のところに行こうぜ。", "en": ""}
+{"id": "176_00_024", "speaker": "タクミ", "box": "message", "jp": "さすがに今回は、黙って[n]通してはくれねぇみたいだな。", "en": "Guess they're not gonna just let us[n]through this time."},
+{"id": "176_00_026", "speaker": "シズカ", "box": "message", "jp": "@un>、下がって、[n]戦うのは私達にまかせて。", "en": "Get back, @un>. Leave the[n]fighting to us."},
+{"id": "176_01_008", "speaker": "タクミ", "box": "message", "jp": "さすがは敵の本拠地って[n]ところだな……", "en": "Man, this is the enemy's home base,[n]all right..."},
+{"id": "176_01_010", "speaker": "シズカ", "box": "message", "jp": "@un>油断しないでね。", "en": "@un>, do not let your[n]guard down."},
+{"id": "176_01_012", "speaker": "タクミ", "box": "message", "jp": "おう。@w30>@f0605>[n]……って、それは俺のセリフ[n]だろうが。", "en": "Yeah. @w30>@f0605>...Wait, that's supposed to[n]be my line!"},
+{"id": "176_01_014", "speaker": "シズカ", "box": "message", "jp": "ん、油断しない。", "en": "Mm. I will not let my guard down."},
+{"id": "176_01_027", "speaker": "タクミ", "box": "message", "jp": "まだ出るのかよ……", "en": "Seriously? There's still more of 'em...?"},
+{"id": "176_01_029", "speaker": "シズカ", "box": "message", "jp": "でも、後一息。[n]がんばろう。", "en": "But we are almost there. Let us[n]do our best."},
+{"id": "176_01_031", "speaker": "タクミ", "box": "message", "jp": "だな、さっさと突破して、[n]リサ達のところに行こうぜ。", "en": "Yeah. Let's bust through quick and[n]get to Lisa and the others."}
 ]

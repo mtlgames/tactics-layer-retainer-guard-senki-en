@@ -1,15 +1,15 @@
 [
-{"id": "099_01_010", "speaker": "ミミ", "box": "message", "jp": "あっ、上条君。[n]佐伯さんがどこにいるか[n]知りませんか？", "en": ""},
-{"id": "099_01_013", "speaker": "タクミ", "box": "message", "jp": "由宇姉ですか？[n]知らないですけど……[n]どうかしたんですか？", "en": ""},
-{"id": "099_01_016", "speaker": "ミミ", "box": "message", "jp": "佐伯さんに用事があって探して[n]いるのですけど……@w30>@id>知らないの[n]でしたら、仕方ないですね。", "en": ""},
-{"id": "099_01_018", "speaker": "タクミ", "box": "message", "jp": "どんな用ですか？[n]見つけたら伝えておきますけど。", "en": ""},
-{"id": "099_01_021", "speaker": "ミミ", "box": "message", "jp": "え？　えぇ……と……[n]別に……大した用事じゃないん[n]ですけど……", "en": ""},
-{"id": "099_01_023", "speaker": "タクミ", "box": "message", "jp": "それなら、[n]俺が代わりにやりましょうか？", "en": ""},
-{"id": "099_01_026", "speaker": "ミミ", "box": "message", "jp": "えぇぇ!?[n]そ、それはダメですよ。", "en": ""},
-{"id": "099_01_028", "speaker": "ミミ", "box": "message", "jp": "大した用事ではないですけど…[n]…佐伯さんにやってもらわないと[n]いけない用事で……その……", "en": ""},
-{"id": "099_01_031", "speaker": "タクミ", "box": "message", "jp": "なら、俺も由宇姉を探してるんで、[n]見つけたら、ミミ先生も探してたっ[n]て伝えておきます。", "en": ""},
-{"id": "099_01_034", "speaker": "ミミ", "box": "message", "jp": "あっ……はい。[n]お願いします……", "en": ""},
-{"id": "099_01_036", "speaker": "タクミ", "box": "message", "jp": "それじゃあ、失礼します。", "en": ""},
-{"id": "099_01_046", "speaker": "ミミ", "box": "message", "jp": "……うぅ……上条君、[n]佐伯さん……申しわけありません…[n]…先生は弱い人間なんです……", "en": ""},
-{"id": "099_01_058", "speaker": "タクミ", "box": "message", "jp": "（由宇姉は見当たらねぇな……[n]　先に、店に行ったのかも[n]　しれねぇな。）", "en": ""}
+{"id": "099_01_010", "speaker": "ミミ", "box": "message", "jp": "あっ、上条君。[n]佐伯さんがどこにいるか[n]知りませんか？", "en": "Oh, Kamijo-kun. Do you happen to[n]know where Saeki-san is?"},
+{"id": "099_01_013", "speaker": "タクミ", "box": "message", "jp": "由宇姉ですか？[n]知らないですけど……[n]どうかしたんですか？", "en": "Yu-nee? No idea... Did[n]something happen?"},
+{"id": "099_01_016", "speaker": "ミミ", "box": "message", "jp": "佐伯さんに用事があって探して[n]いるのですけど……@w30>@id>知らないの[n]でしたら、仕方ないですね。", "en": "I need Saeki-san for something, so I've[n]been looking for her, but... @w30>@id>if you[n]don't know, it can't be helped."},
+{"id": "099_01_018", "speaker": "タクミ", "box": "message", "jp": "どんな用ですか？[n]見つけたら伝えておきますけど。", "en": "What do you need her for? I'll pass it[n]on if I find her."},
+{"id": "099_01_021", "speaker": "ミミ", "box": "message", "jp": "え？　えぇ……と……[n]別に……大した用事じゃないん[n]ですけど……", "en": "Huh? Ummm... It's really... nothing[n]important, but..."},
+{"id": "099_01_023", "speaker": "タクミ", "box": "message", "jp": "それなら、[n]俺が代わりにやりましょうか？", "en": "In that case, want me to do[n]it instead?"},
+{"id": "099_01_026", "speaker": "ミミ", "box": "message", "jp": "えぇぇ!?[n]そ、それはダメですよ。", "en": "Whaaat!? N-no, you can't do that."},
+{"id": "099_01_028", "speaker": "ミミ", "box": "message", "jp": "大した用事ではないですけど…[n]…佐伯さんにやってもらわないと[n]いけない用事で……その……", "en": "It's nothing important, but... it has to[n]be Saeki-san who does it... so... um..."},
+{"id": "099_01_031", "speaker": "タクミ", "box": "message", "jp": "なら、俺も由宇姉を探してるんで、[n]見つけたら、ミミ先生も探してたっ[n]て伝えておきます。", "en": "Well, I'm looking for Yu-nee too, so if I[n]find her, I'll tell her you were looking[n]for her, Mimi-sensei."},
+{"id": "099_01_034", "speaker": "ミミ", "box": "message", "jp": "あっ……はい。[n]お願いします……", "en": "Oh... Okay. Please do..."},
+{"id": "099_01_036", "speaker": "タクミ", "box": "message", "jp": "それじゃあ、失礼します。", "en": "All right, see you, then."},
+{"id": "099_01_046", "speaker": "ミミ", "box": "message", "jp": "……うぅ……上条君、[n]佐伯さん……申しわけありません…[n]…先生は弱い人間なんです……", "en": "...Uuu... Kamijo-kun, Saeki-san...[n]I'm so sorry... Your teacher is a[n]weak person..."},
+{"id": "099_01_058", "speaker": "タクミ", "box": "message", "jp": "（由宇姉は見当たらねぇな……[n]　先に、店に行ったのかも[n]　しれねぇな。）", "en": "(No sign of Yu-nee... Maybe she went[n]on ahead to the cafe.)"}
 ]

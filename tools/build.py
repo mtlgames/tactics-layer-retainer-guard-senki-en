@@ -1,15 +1,17 @@
 """build.py: rom/<dump> -> build/tactics-layer_en.nds. Refuses any dump not listed in rom.sha1.
 
-Puts the English of script/ into the image (tools/script.py), the code changes (tools/engine.py) and the proportional fonts
-(tools/nftr.py). A string without English stays as it was."""
+Puts the English of script/ into the image (tools/script.py), the code changes (tools/engine.py), the proportional fonts
+(tools/nftr.py) and the English pictures (tools/gfx.py, tools/art.py). A string without English stays as it was."""
 import sys
 from pathlib import Path
 
 import ndspy.rom
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import art
 import check_rom
 import engine
+import gfx
 import nftr
 import repack
 import script
@@ -33,6 +35,7 @@ def build(orig, english=None, with_engine=True):
         fs = unpack.files(rom)
         code["arm9"] = engine.install(code.get("arm9") or repack.get_code(rom, "arm9"), fs, pool)
         new |= {n: nftr.english(fs[n], size) for n, size in FONTS.items()}
+        new = art.edits(fs, new | gfx.edits(fs))
     return repack.repack(orig, files=new, code=code, banner=banner)
 
 

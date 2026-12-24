@@ -1,13 +1,13 @@
 [
-{"id": "164_00_042", "speaker": "イエティ", "box": "message", "jp": "うがっ。", "en": ""},
-{"id": "164_00_045", "speaker": "タクミ", "box": "message", "jp": "さすがに、敵に会わずに[n]最後までなんて美味い話はねぇか。", "en": ""},
-{"id": "164_00_050", "speaker": "ダークナイト", "box": "message", "jp": "あの扉の奥から、[n]先に進むことができる", "en": ""},
-{"id": "164_00_053", "speaker": "リサ", "box": "message", "jp": "早く突破しないと。", "en": ""},
-{"id": "164_00_059", "speaker": "ユウ", "box": "message", "jp": "２人のためにも、[n]早く奥までいかないと……", "en": ""},
-{"id": "164_00_065", "speaker": "エリコ", "box": "message", "jp": "突撃あるのみですね。", "en": ""},
-{"id": "164_00_071", "speaker": "ユカ", "box": "message", "jp": "……うん。[n]がんばる。", "en": ""},
-{"id": "164_00_077", "speaker": "キリコ", "box": "message", "jp": "ふふっ、そうこないと、[n]面白くないわね。", "en": ""},
-{"id": "164_01_008", "speaker": "ダークナイト", "box": "message", "jp": "応援が来たか……[n]急ぐぞ、早くこの回廊を[n]突破するんだ。", "en": ""},
-{"id": "164_01_011", "speaker": "タクミ", "box": "message", "jp": "あぁ、こんな所で手間取ってる[n]場合じゃねぇからな。", "en": ""},
-{"id": "164_01_022", "speaker": "ダークナイト", "box": "message", "jp": "振り返るな。[n]このまま駆け抜けるぞ。", "en": ""}
+{"id": "164_00_042", "speaker": "イエティ", "box": "message", "jp": "うがっ。", "en": "Ugah."},
+{"id": "164_00_045", "speaker": "タクミ", "box": "message", "jp": "さすがに、敵に会わずに[n]最後までなんて美味い話はねぇか。", "en": "Guess making it to the end without[n]meeting any enemies was too good[n]to be true."},
+{"id": "164_00_050", "speaker": "ダークナイト", "box": "message", "jp": "あの扉の奥から、[n]先に進むことができる", "en": "Beyond that door lies the[n]way forward."},
+{"id": "164_00_053", "speaker": "リサ", "box": "message", "jp": "早く突破しないと。", "en": "We've gotta break through, quick!"},
+{"id": "164_00_059", "speaker": "ユウ", "box": "message", "jp": "２人のためにも、[n]早く奥までいかないと……", "en": "For those two's sake as well,[n]we have to hurry and get to[n]the far end..."},
+{"id": "164_00_065", "speaker": "エリコ", "box": "message", "jp": "突撃あるのみですね。", "en": "All we can do is charge, right?"},
+{"id": "164_00_071", "speaker": "ユカ", "box": "message", "jp": "……うん。[n]がんばる。", "en": "...Yeah. I'll do my best."},
+{"id": "164_00_077", "speaker": "キリコ", "box": "message", "jp": "ふふっ、そうこないと、[n]面白くないわね。", "en": "Fufu, it would not be amusing[n]otherwise."},
+{"id": "164_01_008", "speaker": "ダークナイト", "box": "message", "jp": "応援が来たか……[n]急ぐぞ、早くこの回廊を[n]突破するんだ。", "en": "So their reinforcements have come...[n]Make haste. We must break through[n]this corridor quickly."},
+{"id": "164_01_011", "speaker": "タクミ", "box": "message", "jp": "あぁ、こんな所で手間取ってる[n]場合じゃねぇからな。", "en": "Yeah, this is no time to get held up in[n]a place like this."},
+{"id": "164_01_022", "speaker": "ダークナイト", "box": "message", "jp": "振り返るな。[n]このまま駆け抜けるぞ。", "en": "Do not look back. We shall run[n]straight through."}
 ]
