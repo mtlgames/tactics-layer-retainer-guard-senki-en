@@ -125,7 +125,7 @@
 {"id": "024_05_019", "speaker": "ヌエ", "box": "message", "jp": "そこで提案なのだが……[n]私も@un>達の仲間にしては[n]くれないか？", "en": "So I have a proposal... Would you[n]make me one of your teammates as[n]well, @un>?"},
 {"id": "024_05_021", "speaker": "タクミ", "box": "message", "jp": "仲間にですか？", "en": "Our teammate?"},
 {"id": "024_05_023", "speaker": "ヌエ", "box": "message", "jp": "あぁ、お前達には世話になった。[n]私の力は役に立たないか？", "en": "Yes, you have all done much for[n]me. Would my strength be of no[n]use to you?"},
-{"id": "024_05_024", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Ask her to join the team[n]Don't ask her"},
+{"id": "024_05_024", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Let her join[n]Don't let her join"},
 {"id": "024_05_027", "speaker": "タクミ", "box": "message", "jp": "わかりました。@w30>[n]お願いします。ヌエさん！", "en": "All right. @w30>We'd be glad to have[n]you, Nue-san!"},
 {"id": "024_05_029", "speaker": "ヌエ", "box": "message", "jp": "こちらこそ、[n]よろしく頼む。@un>。", "en": "Likewise, I look forward to it,[n]@un>."},
 {"id": "024_05_039", "speaker": "タクミ", "box": "message", "jp": "すみません……", "en": "I'm sorry..."},

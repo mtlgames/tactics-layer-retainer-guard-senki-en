@@ -18,6 +18,6 @@
 {"id": "msgWorldMap_030", "box": "msgWorldMap", "jp": "それを売ってくれるのぉ～ん？", "en": "Ooh, you'll sell me thaaat, hon~?"},
 {"id": "msgWorldMap_032", "box": "msgWorldMap", "jp": "その場所でよいのじゃな？", "en": "So that's the place you want, eh?"},
 {"id": "msgWorldMap_034", "box": "msgWorldMap", "jp": "%sに参加するんだな？", "en": "So you're entering '%s'?"},
-{"id": "msgWorldMap_036", "box": "msgWorldMap", "jp": "よく来たな。", "en": "Good of you to come."},
+{"id": "msgWorldMap_036", "box": "msgWorldMap", "jp": "よく来たな。", "en": "So, you made it!"},
 {"id": "msgWorldMap_038", "box": "msgWorldMap", "jp": "出場者を選択してください。", "en": "Please select your contestants."}
 ]

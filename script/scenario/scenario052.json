@@ -65,7 +65,7 @@
 {"id": "052_06_021", "speaker": "ハットリ", "box": "message", "jp": "マイクテストでだ。", "en": "With a mic test."},
 {"id": "052_06_022", "speaker": "ハットリ", "box": "message", "jp": "まぁ具体的に言うなら、[n]ワールドマップ上で、Ｘボタンを[n]押してメニューを開いてだな。", "en": "Well, to put it in concrete terms, you[n]press the X Button on the World Map[n]to open the menu, see."},
 {"id": "052_06_023", "speaker": "ハットリ", "box": "message", "jp": "オプションを選択し、[n]各種項目を調整するって感じだ。", "en": "Then you pick Options and adjust the[n]various settings. That sort of thing."},
-{"id": "052_06_026", "speaker": "タクミ", "box": "message", "jp": "それの何処を抽象化したら！[n]マイクテストになるんだよ！", "en": "What part of that do you have to[n]make abstract! For it to turn into[n]a mic test!"},
+{"id": "052_06_026", "speaker": "タクミ", "box": "message", "jp": "それの何処を抽象化したら！[n]マイクテストになるんだよ！", "en": "How abstract do you have to make[n]that before it turns into a mic test!?"},
 {"id": "052_06_029", "speaker": "ハットリ", "box": "message", "jp": "知ってるか、@un>。[n]物事には因果関係ってやつが[n]あってだな。", "en": "Did you know, @un>? In all[n]things, there's what they call cause[n]and effect."},
 {"id": "052_06_030", "speaker": "ハットリ", "box": "message", "jp": "ボールを投げたらその結果、[n]世界が滅ぶことだってあるんだぜ？", "en": "Throw a ball, and as a result, the[n]world might just end, you know?"},
 {"id": "052_06_033", "speaker": "タクミ", "box": "message", "jp": "なわけあるか!!", "en": "Like hell it would!!"},

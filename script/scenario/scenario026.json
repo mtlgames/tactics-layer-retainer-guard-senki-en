@@ -51,7 +51,7 @@
 {"id": "026_02_035", "speaker": "タクミ", "box": "message", "jp": "え～と、商品を安くしてくれたり[n]とかそういうのは……", "en": "Umm, so what about, like, making[n]your goods cheaper or something...?"},
 {"id": "026_02_038", "speaker": "リリカ", "box": "message", "jp": "何言ってんだい。[n]それとこれとは、また別の話だよ。", "en": "What are you talkin' about? That's a[n]whole different story, hon."},
 {"id": "026_02_039", "speaker": "リリカ", "box": "message", "jp": "それはそれ、これはこれ。[n]それじゃあ、よろしく頼むわね。", "en": "That's that, and this is this. Well[n]then, I'm countin' on you, hon."},
-{"id": "026_02_041", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Ask her to join the team[n]Don't ask her"},
+{"id": "026_02_041", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Let her join[n]Don't let her join"},
 {"id": "026_02_043", "speaker": "リリカ", "box": "message", "jp": "それじゃあ、よろしく頼むわよ。", "en": "Well then, I'm countin' on you, hon."},
 {"id": "026_02_052", "speaker": "リリカ", "box": "message", "jp": "そうかい。残念だね。", "en": "That so? What a shame."}
 ]

@@ -22,7 +22,7 @@
 {"id": "155_00_144", "speaker": "ダークナイト", "box": "message", "jp": "逃したか……", "en": "So he got away..."},
 {"id": "155_00_151", "speaker": "ダークナイト", "box": "message", "jp": "まぁいい、では次は、[n]貴様らの番だ！[n]現代の救世主よ！", "en": "No matter. Then you are next![n]Saviors of the present age!"},
 {"id": "155_00_155", "speaker": "ユウ", "box": "message", "jp": "救世主って……@w30>@i32>[n]確か、私達のことよね？", "en": "Saviors... @w30>@i32>That means us, doesn't it?"},
-{"id": "155_00_159", "speaker": "エリコ", "box": "message", "jp": "えぇ!!　あの人って！[n]アタシ達の味方じゃないんですか！", "en": "Whaaat!! You mean that person! Isn't[n]on our side!?"},
+{"id": "155_00_159", "speaker": "エリコ", "box": "message", "jp": "えぇ!!　あの人って！[n]アタシ達の味方じゃないんですか！", "en": "Whaaat!! You mean that person isn't[n]on our side!?"},
 {"id": "155_00_162", "speaker": "タクミ", "box": "message", "jp": "何者だ、お前。", "en": "Who are you?"},
 {"id": "155_00_165", "speaker": "ダークナイト", "box": "message", "jp": "私か……そうだな。[n]ダークナイトとでも呼ぶがいい。", "en": "I...? Let me see. You may call me the[n]Dark Knight."},
 {"id": "155_00_168", "speaker": "キリコ", "box": "message", "jp": "みたままね。偽名？", "en": "Precisely what it looks like. An alias?"},

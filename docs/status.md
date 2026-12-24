@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Phase 5 (engine and marker build) passed 2026-12-24:
-  `python -X utf8 tools/textboxes.py` exits 0 (a few seconds). It needs the shots in `work/qa/shots/`; when they are gone,
-  `tools/debug/marker.py` and `tools/debug/boxshots.py` make them again (about a minute).
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 (translate) passed 2026-12-24: `python -X utf8 tools/review.py check`
+  exits 0. It reads the review reports and verdicts in `work/` (not in git); a clone without them has to run
+  `tools/review.py batches` and `story` again.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: notes in `docs/re/` (index: `docs/re/README.md`). Text is plain Shift-JIS in named files, the scenarios are
@@ -27,12 +27,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     go to a string pool (`asm/hooks.s`, `tools/engine.py`, `tools/nftr.py`; notes in `docs/re/engine.md`). 78 boxes are measured
     in `docs/boxes.tsv`. In the marker ROM 75 menu scenes ran without a freeze and every screen showed its tags. 1,170
     developer's labels and one unused file left the script.
-- **Next, phase 6:**
-  1. Fit `tools/batches.py` from the skill: one entry per line (`script.dump`), `[n]` as the line break, `@..>` codes and `%s` as
-     tokens, `textboxes.problems()` for the widths (they are pixels, not cells).
-  2. Fill `glossary.md` (names from `namelist`, `Playdata_Chara`, `contestcharadata`, `enemydata`), then translate in batches.
-  3. Redraw the 424 graphics-text rows (`docs/re/graphics.tsv`), the keyboards of the name entry among them: until then typing by
-     the picture gives other letters.
+    The shots behind `textboxes.py` are in `work/qa/shots/`; `tools/debug/marker.py` and `boxshots.py` make them again.
+  - Phase 6: all 22,321 lines have English, reviewed in 31 batch groups and 25 story chapters by the review agent. Every Critical,
+    Important and Minor finding is applied or waived (`docs/polish.md` is fully ticked). All 424 graphics rows are redrawn and
+    go in through the build (`docs/re/graphics.md`). Seen in the built game: title, menus, name entry (all three keyboard pages
+    type what they show), calendar, one location card, town, party, battle, three contests. The rest is for the phase 8 tour.
+- **Next, phase 7:**
+  1. Make `tools/check.py` the phase's one command: tests, `batches.py lint`, `textboxes.py`, `gfx.py rows`, `docs/polish.md` ticked,
+     and `romdiff.py` or its like for files (only the files we edit differ from the original).
+  2. Fix the header of party, contest and battle (top right): a long costume name such as "High Schooler" runs under its icon.
+     It is right-aligned with the icon at a fixed place: move the icon, or draw the name in small letters.
+  3. In the same place, small letters for costume names that are too wide, so that Space Knight Murasame, Space Samurai Masamune and
+     Earth Defense Force come back in full (D20).
+  4. Look at the "Actions Left" heading in the town (top left).
 - **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`): the 947 KB of dialogue may grow by about
   a third. The build stops with an error when the image is too big. `script.edits` names every line that does not fit.
 - **For phase 6 and later:**
@@ -45,7 +52,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `view.py --file` is the quickest way to try English wrapping without a build.
 - **Not reachable in one console:** the wireless battle (scene 10) stays black without a partner, and the Wi-Fi shop stops at its
   connect prompt. Their text must be checked from the files.
-- **Open bugs:** none.
+- **Open bugs:** "High Schooler" under its icon (phase 7, item 2; shot: scene `party`).
 - **Waiting on the user:** nothing blocks.
   - Title spelling: the game's own location cards write リティナ as "Litina", so in-game text will use Litina (D9). Should the
     repo and README title change from "Ritina Guard Senki" to "Litina Guard Senki" as well? Until answered they stay.

@@ -19,7 +19,7 @@
 {"id": "msgJudge_030", "box": "msgJudge", "jp": "エントリーNo.２", "en": "Entry No. 2"},
 {"id": "msgJudge_031", "box": "msgJudge", "jp": "%sの審査を行います！", "en": "Now judging %s!"},
 {"id": "msgJudge_033", "box": "msgJudge", "jp": "まずは、衣装チェック！", "en": "First, the costume check!"},
-{"id": "msgJudge_034", "box": "msgJudge", "jp": "心の準備は良いな。行くぞ！", "en": "Hearts ready? Here we go!"},
+{"id": "msgJudge_034", "box": "msgJudge", "jp": "心の準備は良いな。行くぞ！", "en": "Brace yourselves! Here we go!"},
 {"id": "msgJudge_036", "box": "msgJudge", "jp": "さて、次は質問タイムだ。", "en": "All right, next is question time."},
 {"id": "msgJudge_039", "box": "msgJudge", "jp": "最後は皆さんお待ちかね。", "en": "Last, what you've all waited for:"},
 {"id": "msgJudge_040", "box": "msgJudge", "jp": "アピールタイムだ！　", "en": "it's appeal time!"},

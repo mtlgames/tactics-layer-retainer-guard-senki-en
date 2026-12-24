@@ -40,7 +40,7 @@
 {"id": "160_00_133", "speaker": "ダークナイト", "box": "message", "jp": "来たか……話は後だ。[n]今は、この場を抑えるぞ。", "en": "So you have come... Talk can wait.[n]For now, we must hold this place."},
 {"id": "160_00_135", "speaker": "ユウ", "box": "message", "jp": "ウソ……どうして……[n]魔物が？　それに、[n]ダークナイトまで……", "en": "No way... Why are there monsters...?[n]And even the Dark Knight..."},
 {"id": "160_00_136", "speaker": "ユウ", "box": "message", "jp": "まさか……貴方が！", "en": "Don't tell me... this was you!?"},
-{"id": "160_00_138", "speaker": "ユカ", "box": "message", "jp": "ぇう、ま、待って！[n]ち、違うの！　由宇先輩！", "en": "Euu, w-wait! Y-You're wrong! Yu-senpai!"},
+{"id": "160_00_138", "speaker": "ユカ", "box": "message", "jp": "ぇう、ま、待って！[n]ち、違うの！　由宇先輩！", "en": "Euu, w-wait! I-It's not like that![n]Yu-senpai!"},
 {"id": "160_00_139", "speaker": "ユカ", "box": "message", "jp": "ダークナイトさんは、[n]ボク達を助けてくれたの……[n]悪いのはこの人じゃないよ。", "en": "Dark Knight-san... saved us... This[n]person... isn't the bad one."},
 {"id": "160_00_141", "speaker": "キリコ", "box": "message", "jp": "結花……[n]詳しいことは、後で聞くわ。", "en": "Yuka... I shall hear the details later."},
 {"id": "160_00_142", "speaker": "キリコ", "box": "message", "jp": "まずは、目の前の敵を[n]片付けてしまいましょう。[n]由宇もそれでいいわね。", "en": "First, let us clean up the enemies[n]before us. You have no objection[n]either, do you, Yu?"},

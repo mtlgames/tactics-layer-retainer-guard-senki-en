@@ -12,6 +12,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactics-layer_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE=[[battle_03]]" --frames 1500 --sheet --shot-every 150` (any scene of `tools/debug/scenes.tsv`; options in the script's header; never ask the user to play to a scene)
 - Viewer:   `python -X utf8 tools/debug/view.py 005_01_068 --shots` (any line in the game's own box; scenario numbers, `all`, or `--file my.tsv`)
 - Boxes:    `python -X utf8 tools/textboxes.py` (every line fits its box, `docs/boxes.tsv`); shots again: `tools/debug/marker.py`, then `tools/debug/boxshots.py`; who draws what where: `tools/debug/drawlog.py JOBS.txt`
+- Text edits: `python -X utf8 tools/batches.py fix FILE.tsv [--dry]` (`id<TAB>English`, wraps and checks; build after it: `%` lines have a 40-byte limit only the build knows). Reviews: `tools/review.py batches|story|fixed|check`
+- Pictures: `tools/gfx.py` (words on buttons, `gfx/labels.tsv`), `tools/letter.py` and `tools/logos.py` (drawn pictures, `gfx/art/`); how: `docs/re/graphics.md`
 - Saves:    `python -X utf8 tools/debug/save.py NAME --all --money 99999999` (edited save, written by the game itself)
 - Debug tool check: `python -X utf8 tools/debug/check.py` (every scene, saves, viewer sample; run after engine changes)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)

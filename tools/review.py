@@ -2,7 +2,10 @@
 
     python -X utf8 tools/review.py batches b001-b005 b006-b010 ..   one review per group -> work/review/<group>.md
     python -X utf8 tools/review.py story [CHAPTER ..]               every chapter without a current verdict, or those named
-    python -X utf8 tools/review.py findings FILE.md ..              Critical and Important as `id<TAB>English`, to edit and give to
+    python -X utf8 tools/review.py fixed [CHAPTER ..]               after `batches.py fix`: a chapter whose text changed since its
+                                                                    verdict counts as fixed once every Critical and Important line of
+                                                                    its report reads as suggested; one named here in any wording
+    python -X utf8 tools/review.py findings FILE.md ..           Critical and Important as `id<TAB>English`, to edit and give to
                                                                     `batches.py fix`; the Minors go to docs/polish.md
     python -X utf8 tools/review.py check                            phase 6 is done: the script passes the lint, every graphics row is
                                                                     drawn, every batch has a report whose Critical and Important lines
@@ -76,6 +79,37 @@ def refresh(gate, manifest):
     py(gate, "init", manifest, STORY / "chapters", "--glob", "*.txt", check=True, stdout=subprocess.DEVNULL)
 
 
+def todo_chapters(gate, manifest):
+    out = py(gate, "todo", manifest, STORY / "verdicts", "--size", "1000", capture_output=True).stdout
+    return [line.split("\t")[0] for line in out.splitlines() if "\t" in line]
+
+
+def fixed(names):
+    import batches
+
+    manifest, gate = STORY / "manifest.tsv", SCRIPTS / "qa_gate.py"
+    refresh(gate, manifest)
+    plain = lambda s: " ".join(s.replace("[n]", " ").split())
+    now = {k: plain(e["en"]) for k, e in batches.index().items()}
+    bad = 0
+    for name in names or todo_chapters(gate, manifest):
+        report = STORY / "reports" / f"{name}.md"
+        if not report.exists():
+            print(f"{name}: no report, run `review.py story {name}`")
+            bad = 1
+            continue
+        major = [f for f in findings(report) if f[0] != "Minor"]
+        left = [] if names else [key for _, key, _, en in major if now.get(key) != plain(en)]
+        if left:
+            print(f"{name}: not as suggested: {' '.join(left)} (name the chapter if they are settled)")
+            bad = 1
+            continue
+        verdict = f"{name}\tfixed\t{len(major)} Critical/Important lines and the Minors applied\n"
+        (STORY / "verdicts" / f"{name}.tsv").write_text(verdict, encoding="utf-8", newline="\n")
+        print(f"{name}: fixed")
+    return bad
+
+
 def check():
     import batches
 
@@ -105,7 +139,7 @@ def check():
 
 def main():
     ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["batches", "story", "findings", "check"])
+    ap.add_argument("cmd", choices=["batches", "story", "findings", "fixed", "check"])
     ap.add_argument("names", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--agent", default=AGENT)
@@ -113,6 +147,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     if a.cmd == "check":
         return check()
+    if a.cmd == "fixed":
+        return fixed(a.names)
     if a.cmd == "findings":
         polish = POLISH.read_text(encoding="utf-8")
         for name in a.names:
@@ -133,8 +169,7 @@ def main():
     else:
         manifest, gate = STORY / "manifest.tsv", SCRIPTS / "qa_gate.py"
         refresh(gate, manifest)
-        todo = py(gate, "todo", manifest, STORY / "verdicts", "--size", "1000", capture_output=True).stdout
-        names = a.names or [line.split("\t")[0] for line in todo.splitlines() if "\t" in line]
+        names = a.names or todo_chapters(gate, manifest)
         (STORY / "reports").mkdir(exist_ok=True)
         jobs = [("docs/story-reviewer-brief.md", STORY / "chapters" / f"{n}.txt", STORY / "reports" / f"{n}.md") for n in names]
         for _, _, report in jobs:

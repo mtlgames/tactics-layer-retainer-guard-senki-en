@@ -247,7 +247,7 @@
 {"id": "021_06_166", "speaker": "？？？", "box": "message", "jp": "そうよ。ほら何かないの？[n]助けられてそれで終わりなんて、[n]そんなの我慢できない。", "en": "Yeah. Come on, isn't there anything? I[n]can't stand being rescued and just[n]leaving it at that."},
 {"id": "021_06_168", "speaker": "？？？", "box": "message", "jp": "貸しとか作りたくし。[n]ほら、なんでもいいから。", "en": "I don't wanna owe you one. Come on,[n]anything's fine."},
 {"id": "021_06_171", "speaker": "タクミ", "box": "message", "jp": "そうだな。", "en": "Let's see..."},
-{"id": "021_06_172", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Ask her to join the team[n]Don't ask her"},
+{"id": "021_06_172", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Let her join[n]Don't let her join"},
 {"id": "021_06_177", "speaker": "タクミ", "box": "message", "jp": "なら、仲間になってくれよ。", "en": "Then become our teammate."},
 {"id": "021_06_179", "speaker": "？？？", "box": "message", "jp": "仲間って何の？[n]同好会とかサークルみたいなの？", "en": "Teammate in what? Some kind of fan[n]club or hobby circle?"},
 {"id": "021_06_181", "speaker": "タクミ", "box": "message", "jp": "いや、そうじゃなくて……", "en": "No, not like that..."},

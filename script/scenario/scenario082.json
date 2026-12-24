@@ -1,7 +1,7 @@
 [
 {"id": "082_01_002", "speaker": "タクミ", "box": "message", "jp": "（戻って来てどうするんだよ。@w30>@i28>[n]　確か……商店街に行くって[n]　言ってたよな。）", "en": "(What am I doing back here? @w30>@i28>If I[n]remember right... they said they[n]were going to the shopping street.)"},
 {"id": "082_02_002", "speaker": "タクミ", "box": "message", "jp": "（さすがにここには来ないだろ……@w30>@i28>[n]　確か……商店街の方へ行くって[n]　言ってたよな。）", "en": "(No way they'd come here... @w30>@i28>If I[n]remember right... they said they[n]were off to the shopping street.)"},
-{"id": "082_03_008", "speaker": "こどもＡ", "box": "message", "jp": "ねぇねぇ、[n]さっきのお姉ちゃん達見た？", "en": "Hey, hey, did you see those big girls[n]just now?"},
+{"id": "082_03_008", "speaker": "こどもＡ", "box": "message", "jp": "ねぇねぇ、[n]さっきのお姉ちゃん達見た？", "en": "Hey, hey, did you see those older[n]girls just now?"},
 {"id": "082_03_010", "speaker": "こどもＢ", "box": "message", "jp": "見た見た。アレって確か、[n]巫女装束って言うんだよね。[n]すごかったよね。", "en": "I did, I did! I think those are[n]called shrine maiden outfits.[n]They were so cool!"},
 {"id": "082_03_013", "speaker": "こどもＡ", "box": "message", "jp": "そうなんだ～[n]物知りだね～", "en": "Oh, wooow~ You sure know a lot~"},
 {"id": "082_03_016", "speaker": "こどもＢ", "box": "message", "jp": "えへへへ。[n]そうでもないよ～", "en": "Ehehehe! Aw, not really~"},
@@ -32,7 +32,7 @@
 {"id": "082_08_015", "speaker": "エリコ", "box": "message", "jp": "見ましたよ。[n]商店街の方に行くって言って[n]ました。", "en": "I saw them! They said they were[n]going to the shopping street."},
 {"id": "082_08_017", "speaker": "タクミ", "box": "message", "jp": "サンキュー、エリコ。[n]探してたんだよ。", "en": "Thanks, Eriko. I've been looking[n]for them."},
 {"id": "082_08_020", "speaker": "エリコ", "box": "message", "jp": "探してたって……[n]@un>先輩……", "en": "Looking for them...?[n]@un>-senpai..."},
-{"id": "082_08_022", "speaker": "エリコ", "box": "message", "jp": "そんなに、リサの巫女姿が[n]見たいんですか？", "en": "do you want to see Lisa dressed as a[n]shrine maiden that badly?"},
+{"id": "082_08_022", "speaker": "エリコ", "box": "message", "jp": "そんなに、リサの巫女姿が[n]見たいんですか？", "en": "Do you want to see Lisa dressed as a[n]shrine maiden that badly?"},
 {"id": "082_08_025", "speaker": "タクミ", "box": "message", "jp": "…なんでそうなるんだよ。", "en": "...How do you get that out of it?"},
 {"id": "082_08_028", "speaker": "エリコ", "box": "message", "jp": "だって、リサが巫女姿をしてるって[n]聞いて探してるんですよね？", "en": "I mean, you heard Lisa's dressed as a[n]shrine maiden and went looking for[n]her, right?"},
 {"id": "082_08_031", "speaker": "タクミ", "box": "message", "jp": "そんなわけねぇだろ！[n]あいつらが先に行ったから、[n]それで探してるんだよ。", "en": "Of course not! They went on[n]ahead of me, so that's why I'm[n]looking for them!"},

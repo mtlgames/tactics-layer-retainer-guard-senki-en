@@ -102,7 +102,7 @@
 {"id": "030_03_178", "speaker": "ミソラ", "box": "message", "jp": "これです。この景色です。[n]これこそ私の求めていた[n]景色なんです。", "en": "It's this. This scenery. This is the very[n]scenery I have been searching for."},
 {"id": "030_03_180", "speaker": "ミソラ", "box": "message", "jp": "お願いします、上条先輩！", "en": "I beg you, Kamijo-senpai!"},
 {"id": "030_03_181", "speaker": "ミソラ", "box": "message", "jp": "なんでもしますから[n]連れて行って下さい。", "en": "I'll do anything, so please take[n]me with you."},
-{"id": "030_03_182", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Ask her to join the team[n]Don't ask her"},
+{"id": "030_03_182", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Let her join[n]Don't let her join"},
 {"id": "030_03_186", "speaker": "タクミ", "box": "message", "jp": "（……しかたねぇな……）", "en": "(...Guess I've got no choice...)"},
 {"id": "030_03_188", "speaker": "タクミ", "box": "message", "jp": "……わかった。[n]けど、その前に説明するけど…", "en": "...All right. But there's something I[n]gotta explain first..."},
 {"id": "030_03_194", "speaker": "タクミ", "box": "message", "jp": "て、わけなんだけど……", "en": "...So yeah, that's the deal..."},

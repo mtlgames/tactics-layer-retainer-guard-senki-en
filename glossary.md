@@ -77,7 +77,7 @@ is the default.
 | 草月 / ソウゲツ | Sogetsu | | M. Sogetsu Akizuki, Yuka's grandfather, dojo master | Sougetsu |
 | 秋月 | Akizuki | | also the shrine and dojo; one old card has "Akiduki" | Akiduki |
 | 牙城 / ガジョウ | Gajo | | M, camp speech. Tsutomu Gajo, owner of Gamerssu | Gajou |
-| 桜花 / オウカ | Oka | | presents as F. Oka Matoki, vice principal; see the late reveal in docs/synopsis.md | Ouka |
+| 桜花 / オウカ | Oka / Cherry Blossom | | "Cherry Blossom" only for the judo trousers (protectordata_135). Presents as F. Oka Matoki, vice principal; see the late reveal in docs/synopsis.md | Ouka |
 | 真時 | Matoki | | reading not given; ours | |
 | 大和 / ヤマト | Yamato | | M, the principal | |
 | 恭介 / キョウスケ | Kyosuke | | M. Lisa's father | |
@@ -264,7 +264,7 @@ is the default.
 - 果たし状 letter of challenge, 強襲側/防衛側 assault team/defense team, 黄泉の国の主 lord of the underworld, 切り札 trump card, 身代わり stand-in, 戸籍 family
   register, 死亡フラグ death flag.
 - Side stories: 運命の人 (Nana) destined one, 奈々 as "I" → "Nana" with third-person verbs, お嬢様 (Jii to Nana) young mistress, お若い方 (Jii to the hero) young
-  sir, 影薄いですし (Misora) "I don't have much presence, after all", 瑞樹姉 Mizuki-nee, 瀬山先生 Seyama-sensei, 受身 breakfalls, 交番 police box, 悪・即・斬 "Swift death to evil",
+  sir, 影薄いですし (Misora) "I don't have much presence, after all", 瑞樹姉 Mizuki-nee, 瀬山先生 Seyama-sensei (Dr. Seyama in 118_06, where Ririka asks "What kind of doctor?"), 受身 breakfalls, 交番 police box, 悪・即・斬 "Swift death to evil",
   タイムサービスの女王 Queen of the Limited-Time Sale, 突撃陣形 charge formation, 反撃陣形 counter formation, オメガ (hamburgers) Omega, 掃除用具入れ broom closet.
 - 高天原 Takamagahara, 天津神 the heavenly gods, 鬼 oni, 陰陽師 onmyoji, 宝玉 jewel, 魔法陣 magic circle, 記憶を封じる seal memories, 術 (Shizuka) spell, ルーンの一族
   the Rune clan, マグナの一族 the Magna clan, マグナ家 the house of Magna, 末裔 scion, 回廊を紡ぐ技術 the art of weaving corridors, 永久機関 perpetual motion

@@ -25,7 +25,7 @@
 {"id": "017_01_083", "speaker": "リサ", "box": "message", "jp": "宇姉ちゃん……[n]何を言ってるの？", "en": "U-neechan... What are you[n]talking about?"},
 {"id": "017_01_086", "speaker": "ユウ", "box": "message", "jp": "リサ、今は黙って私の話を聞いて。[n]みんなも良く思い出して。", "en": "Lisa, please just listen to me for[n]now. Everyone, think back[n]carefully, too."},
 {"id": "017_01_088", "speaker": "ユウ", "box": "message", "jp": "博士、あの時言いましたよね。[n]『世界を繋ぐ道ルーン回廊はアタシ[n]達の祖先が作った』って。", "en": "Doctor, back then you told us, \"Our[n]ancestors built the Rune Corridor,[n]the path linking the worlds.\""},
-{"id": "017_01_089", "speaker": "ユウ", "box": "message", "jp": "それと、『ルーン開放は自然に[n]発生するものじゃない』って。", "en": "And also, \"Rune Corridors don't open[n]up naturally.\""},
+{"id": "017_01_089", "speaker": "ユウ", "box": "message", "jp": "それと、『ルーン開放は自然に[n]発生するものじゃない』って。", "en": "And also, \"Rune Corridors don't occur[n]naturally.\""},
 {"id": "017_01_092", "speaker": "ユリカ", "box": "message", "jp": "……そうね。言ったと思うわ。@w30>@i32>[n]けど、それがどうかした？", "en": "...Right. I believe I did. @w30>@i32>But[n]what about it?"},
 {"id": "017_01_095", "speaker": "ユウ", "box": "message", "jp": "リティナガードとプトラガードを[n]繋ぐルーン回廊を作ったのは、[n]リティナガードの人達ですよね？", "en": "The ones who made the Rune[n]Corridor linking Litina Guard and[n]Putra Guard were your people, right?"},
 {"id": "017_01_097", "speaker": "ユウ", "box": "message", "jp": "どうして……[n]そんな物を作ったんですか？", "en": "Why... did you make such a thing?"},

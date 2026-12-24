@@ -187,7 +187,7 @@
 {"id": "033_05_057", "speaker": "タクミ", "box": "message", "jp": "由宇姉……話したのか……", "en": "Yu-nee... told you, huh..."},
 {"id": "033_05_059", "speaker": "マミ", "box": "message", "jp": "由宇のこと悪く思わないでね。[n]私が無理矢理聞き出したんだから。", "en": "Please don't think badly of Yu. I'm the[n]one who forced it out of her."},
 {"id": "033_05_061", "speaker": "タクミ", "box": "message", "jp": "聞いてしまったのなら仕方ない[n]ですけど……", "en": "Well, if you've already heard, then[n]there's no helping it, but..."},
-{"id": "033_05_062", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Ask her to join the team[n]Don't ask her"},
+{"id": "033_05_062", "speaker": "(choice)", "box": "choice", "jp": "仲間にする[n]仲間にしない", "en": "Let her join[n]Don't let her join"},
 {"id": "033_05_066", "speaker": "タクミ", "box": "message", "jp": "わかりました。[n]それじゃあ、神宮寺先輩。[n]よろしくお願いします。", "en": "All right. Then, Jinguji-senpai, we'll be[n]counting on you."},
 {"id": "033_05_069", "speaker": "マミ", "box": "message", "jp": "麻美でいいってば、仲間なら、[n]お互いのことは名前で呼ぶこと。[n]水臭いことはなしにしよう。", "en": "I told you, Mami is fine. Teammates[n]should call each other by name. Let's[n]not be so distant."},
 {"id": "033_05_071", "speaker": "タクミ", "box": "message", "jp": "わかりました。[n]それじゃあ、麻美先輩。[n]よろしくお願いします。", "en": "All right. Then, Mami-senpai, we'll be[n]counting on you."},

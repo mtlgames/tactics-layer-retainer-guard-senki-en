@@ -7,9 +7,9 @@
 {"id": "posdata_005_desc", "box": "posdata.desc", "jp": "仕事の丁寧さが評判のクリーニング屋。[n]何故か、値札の付いた服が飾られている。", "en": "A laundry known for its careful work. For some[n]reason, clothes with price tags are on display."},
 {"id": "posdata_006_desc", "box": "posdata.desc", "jp": "様々な電化製品を取り扱う店が密集する[n]電気街。常に多くの人で賑わっている。", "en": "An electric town packed with shops selling all kinds of[n]appliances. Always crowded with people."},
 {"id": "posdata_007_desc", "box": "posdata.desc", "jp": "中央通りからは外れた所にある玩具屋。[n]一部の客層から熱烈な支持を集めている。", "en": "A toy shop away from the main street. It has the[n]passionate support of a certain clientele."},
-{"id": "posdata_008_desc", "box": "posdata.desc", "jp": "イベント会場を始めとする様々な遊具施設が[n]集まった中央公園。", "en": "A central park that gathers all kinds of recreation[n]facilities, starting with an event hall."},
+{"id": "posdata_008_desc", "box": "posdata.desc", "jp": "イベント会場を始めとする様々な遊具施設が[n]集まった中央公園。", "en": "A central park with an event hall and all kinds of[n]other recreation facilities."},
 {"id": "posdata_009_desc", "box": "posdata.desc", "jp": "川に沿って緩やかに続く野原。[n]朝晩は、お散歩コースとして人が行き交う。", "en": "A field that stretches gently along the river. Morning[n]and evening, people pass by on their walks."},
-{"id": "posdata_010_desc", "box": "posdata.desc", "jp": "コーヒーの味に定評がある喫茶店。学園[n]から近いためか学校帰りの生徒で賑わう。", "en": "A cafe known for good coffee. Perhaps as it's near[n]the academy, students fill it after class."},
+{"id": "posdata_010_desc", "box": "posdata.desc", "jp": "コーヒーの味に定評がある喫茶店。学園[n]から近いためか学校帰りの生徒で賑わう。", "en": "A cafe known for good coffee. Students fill it after[n]class, perhaps because the academy is near."},
 {"id": "posdata_011_desc", "box": "posdata.desc", "jp": "様々な人が暮らしている住宅街。[n]その中には主人公の家も含まれる。", "en": "A residential area where all kinds of people live. The[n]hero's house is here too."},
 {"id": "posdata_012_desc", "box": "posdata.desc", "jp": "古くから続く秋月流を伝える道場。[n]現在は寂れている。", "en": "A dojo that passes on the age-old Akizuki style. These[n]days it is run-down."},
 {"id": "posdata_013_desc", "box": "posdata.desc", "jp": "街の中にある唯一の図書館。[n]学生だけでなく、多くの人々が集まる", "en": "The only library in town. Not only students but many[n]other people gather here."}

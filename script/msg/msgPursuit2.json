@@ -90,6 +90,6 @@
 {"id": "msgPursuit2_112", "box": "msgPursuit2", "jp": "CUTE上昇", "en": "CUTE Boost"},
 {"id": "msgPursuit2_114", "box": "msgPursuit2", "jp": "WICKED上昇", "en": "WICKED Boost"},
 {"id": "msgPursuit2_116", "box": "msgPursuit2", "jp": "HEALTH上昇", "en": "HEALTH Boost"},
-{"id": "msgPursuit2_118", "box": "msgPursuit2", "jp": "全属性上昇", "en": "All Personality Stats Boost"},
-{"id": "msgPursuit2_120", "box": "msgPursuit2", "jp": "全ステータス上昇", "en": "All Stats Boost"}
+{"id": "msgPursuit2_118", "box": "msgPursuit2", "jp": "全属性上昇", "en": "All Personality Stat Boost"},
+{"id": "msgPursuit2_120", "box": "msgPursuit2", "jp": "全ステータス上昇", "en": "All Stat Boost"}
 ]

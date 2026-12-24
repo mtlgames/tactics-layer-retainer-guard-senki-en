@@ -17,6 +17,16 @@ suggested English, notes). 424 rows are `todo`, 5 `scenery` (faint signs in town
 
 Battle start, Congratulations, Ready Go, Time Up, Game Over and Win/Lose/Draw are already English. Chapter titles are text.
 
+## How it is redrawn (all 424 rows, 2026-12-24)
+- **Words on buttons, menus and labels:** `gfx/labels.tsv` and `gfx/signs.txt`, drawn by `tools/gfx.py` at build time from the
+  player's own ROM. `tools/gfx.py rows` lists the rows nothing covers yet and fails when there is one.
+- **Pictures:** `gfx/art/<name>.png` holds only the changed pixels; `tools/art.py` puts them in at build time. `NAME@cell` is one
+  cell, `NAME@15_4-6` only sprites 4 to 6 of cell 15 (a shout without the sparks drawn over it).
+- **Where the pictures come from:** `tools/letter.py` (keyboards, location cards, calendar, shouts, tutorials) and
+  `tools/logos.py` (title logo, contest logos) clean the original and letter it. To change one, edit its recipe and run
+  `tools/letter.py NAME`. It needs OpenCV; the build does not.
+- The tutorial pictures copy menu words: change `gfx/labels.tsv` or an item name and look at them again.
+
 ## How it was surveyed
 `tools/nitro.py sheets` draws every picture through its cells or map. Four read-only reviewers read 115 sheets; the sheets
 they found scrambled were redrawn after renderer fixes and read again. Portraits, weapons, map pieces, banners and one body

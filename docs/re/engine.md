@@ -42,8 +42,7 @@ A name wider than its plate (`PLATES` in engine.py, by the address of the call) 
 ## Name entry
 The editor works on two-byte letters. `widen` turns the stored half-width name into full-width when the editor opens, `narrow`
 turns it back when it closes. The hero may have 8 letters (6 before), the team 10. The key table holds Latin letters on every
-page; the keyboard pictures are still kana until phase 6 redraws them (`docs/re/graphics.md`), so typing by the picture is
-wrong until then.
+page, and the keyboard pictures show the same letters (`tools/letter.py`): change one, change the other.
 
 ## Heap room
 Free heap in RAM dumps of the marker build (`tools/debug/heap.py`, block in place, 2026-12-24): battle of stage 50 764 KB,

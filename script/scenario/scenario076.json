@@ -51,7 +51,7 @@
 {"id": "076_03_008", "speaker": "タクミ", "box": "message", "jp": "（おいおい、俺は何処に行こうとし[n]　てるんだ？　ここは由宇姉の[n]　バイト先だろ？）", "en": "(Whoa, hold on, where am I going?[n]This is where Yu-nee works, isn't it?)"},
 {"id": "076_03_010", "speaker": "タクミ", "box": "message", "jp": "（朝のアレのせいで、由宇姉に[n]　隠しごとしてるのが完全にばれて[n]　しまったからな……）", "en": "(After what happened this morning,[n]Yu-nee knows full well that I'm hiding[n]something from her...)"},
 {"id": "076_03_020", "speaker": "タクミ", "box": "message", "jp": "（今日のところは、下手に[n]　近づかない方が……[n]　て！　ヤバイ！）", "en": "(For today, I'd better not go[n]anywhere near... Crap! Not good!)"},
-{"id": "076_03_027", "speaker": "ユウ", "box": "message", "jp": "@un>!!", "en": ""},
+{"id": "076_03_027", "speaker": "ユウ", "box": "message", "jp": "@un>!!", "en": "@un>!!"},
 {"id": "076_03_030", "speaker": "ユウ", "box": "message", "jp": "あれ？　@un>がいたと[n]思ったんだけどな……[n]気のせいだったのかな？", "en": "Huh? I could have sworn @un>[n]was here... Was it just my[n]imagination?"},
 {"id": "076_03_033", "speaker": "ユウ", "box": "message", "jp": "もう、明日こそは、[n]絶対に白状させてやるんだから。", "en": "Honestly! Tomorrow, I am definitely[n]going to make him confess."},
 {"id": "076_03_046", "speaker": "タクミ", "box": "message", "jp": "（とっさに……隠れないと[n]　確実に見つかってたな……）", "en": "(If I hadn't hidden on the spot... she[n]would've found me for sure...)"},

@@ -40,7 +40,7 @@
 {"id": "msgDialog_043", "box": "msgDialog", "jp": "Wi-Fiコネクション設定を開始します。", "en": "Nintendo Wi-Fi Connection setup will start."},
 {"id": "msgDialog_044", "box": "msgDialog", "jp": "設定を行う前にセーブを行います。", "en": "The game will be saved before setup."},
 {"id": "msgDialog_045", "box": "msgDialog", "jp": "よろしいですか？", "en": "Is this OK?"},
-{"id": "msgDialog_046", "box": "msgDialog", "jp": "Wi-Fiコネクションへ接続します。", "en": "Connecting to Nintendo Wi-Fi Connection."},
+{"id": "msgDialog_046", "box": "msgDialog", "jp": "Wi-Fiコネクションへ接続します。", "en": "You will connect to Nintendo Wi-Fi Connection."},
 {"id": "msgDialog_047", "box": "msgDialog", "jp": "よろしいですか？", "en": "Is this OK?"},
 {"id": "msgDialog_048", "box": "msgDialog", "jp": "Wi-Fiコネクションへ接続に", "en": "Nintendo Wi-Fi Connection:"},
 {"id": "msgDialog_049", "box": "msgDialog", "jp": "接続しています．．．", "en": "Connecting..."},

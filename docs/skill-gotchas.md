@@ -49,4 +49,12 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
   table (`tools/debug/force.lua`).
 - `pipeline.md` Marker: a marker with every line full can be bigger than the cartridge. Fill one dialogue in four.
 - `emulator-qa.md`: several projects may run emulators on one machine. Cap workers at half the cores, and tests that load the ROM
-  at six: fifteen at once ended in MemoryError.
+  at six: fifteen at once ended in MemoryError. Better: size the pool by the free memory (`tools/check.py`).
+- `translation.md` Batches: `batches.py check` passes when a finished batch was never merged (137 lines had no English); only
+  `lint` fails on empty English. Use `lint`, not `check`, as the phase 6 gate.
+- `translation.md` Review: name the review files of a second wave apart from the first (t001.., b001..), and compare the ids of the
+  reports with the script: 3,800 table lines had a translation and no review.
+- `translation.md` Batches: `merge()` copies a changed line to every entry with the same Japanese and the same old English. Short
+  words differ by context (金: Friday, blond): put every such id in the fix with its own English.
+- `translation.md` Story pass: a chapter changed by its own Minor fixes loses its verdict; `tools/review.py fixed` writes it again.
+- `emulator-qa.md`: job labels become folders. "ABC" and "abc" are one folder on Windows, and one run's shots replace the other's.
