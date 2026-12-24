@@ -36,3 +36,6 @@ D1-D8 come from the owner's standing answers in the harness prompt (2026-12-23),
 | D26 | 2026-12-25 | Buttons shown at three quarters of their size: 準備, 戦闘開始 | Get Ready and Start Battle with broken letters, shorter words | Set Up, Start Fight: every letter keeps its strokes at both sizes (not asked). |
 | D27 | 2026-12-25 | Names wider than their plate | cut, thin letters | Bold narrow letters first, thin ones only for the longest (not asked). |
 | D28 | 2026-12-25 | The skill ウサびーむ | Usabeam, Bunny Beam | Bunny Beam: the pun is a rabbit's beam, and it fits the list (not asked). |
+| D29 | 2026-12-25 | Job class ＯＬ | keep "OL", Office Lady | Office Lady: English readers do not know the abbreviation (not asked). |
+| D30 | 2026-12-25 | Contest button 出場 | Go On Stage, Join, Enter | Enter: every letter keeps its bars at three quarters of the size, and the judge asks "Why did you enter this contest?" (not asked). |
+| D31 | 2026-12-25 | 住宅街 on the town map | Residential Area in thin letters, Residential in bold | Residential on the map, like the other one-word labels; Residential Area on the plate and card (not asked). |

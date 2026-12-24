@@ -76,3 +76,4 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
 - `platform-nds.md`: sprites drawn at 75 % lose every fourth row and column: one-pixel strokes vanish.
 - `platform-nds.md`: a name plate can have room on the screen and none in VRAM: the next sprite's tiles start behind it.
 - `pipeline.md` Extract: names that look like developers' labels in map files can be drawn after all, by a goal text's `%s`.
+- `platform-nds.md`: fit the rows and columns a scaled sprite drops to a real shot, pixel by pixel; a formula was off by one (20, not 19).

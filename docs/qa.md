@@ -28,3 +28,6 @@
 - On the unit data page a name of seven sprites wrote into the job icon's tiles.
 - One-pixel strokes vanish on a button that is drawn at three quarters of its size.
 - An emotion mark covers the first letter of a line.
+- A line nobody has seen may only need another way in: two places of the town, the page of a unit not met yet, enemies' weapons and
+  the help of the battle results all turned up once their variable or key was found. Look in the code before waiving one.
+- A black or blank tile next to a good original can be the clock: run the scene again before looking for a bug.

@@ -70,7 +70,7 @@ the network play records, what the scenarios in the "empty" row are for.
 | 21-34 | side stories |
 | 35-38, 50, 52-66 | town set-ups and their place events |
 | 39-49, 51 | empty or near empty |
-| 67 | the town with every place open |
+| 67 | the town; variables 130-143 open its 14 places (line of `posdata`: 1 open, 3 event). 136 (Electric Town) and 142 (Dojo) start closed |
 | 68, 69 | chapter hubs |
 | 70 | delivery man, called from the town: no scene of its own |
 | 72-119 | free-time events |

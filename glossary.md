@@ -145,7 +145,7 @@ is the default.
 | 秋ヶ原電気街 | Akigahara Electric Town | | | |
 | 野川クリーニング | Nogawa Laundry | | card | |
 | 河川敷 | Riverbank / riverbank | | card "Riverbed"; the same on the town map, place plate and card | Riverside |
-| 住宅街 | Residential Area / residential area | | card "Street"; the same on the town map, place plate and card | Residential Street |
+| 住宅街 | Residential Area / residential area | | card "Street"; "Residential" on the town map's label, in full on place plate and card | Residential Street |
 | ゲーマーっす | Gamerssu | | Gajo's shop; plays on the chain Gamers | |
 | ドンキホーテ | Don Quixote | | the cafe where Yu works | |
 | 第一研究所 | First Laboratory | | | |

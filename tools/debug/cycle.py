@@ -3,7 +3,7 @@
     python -X utf8 tools/debug/cycle.py names skills
     python -X utf8 tools/debug/cycle.py skills --only 6      the first six, to try it out
 
-names   the 378 enemies and the 151 lines of namelist_enemy, on the name plate of the party screen: the battle's plate is the same
+names   the 378 enemies, the lines of namelist_enemy and namelist and the contests' 176 contestants, on the name plate of the party screen: the battle's plate is the same
         function, but redraws only for another unit
 skills  the 190 skills, in the battle's skill list with the help open
 effects the details page (X) of the 189 skills in the party's skill list, each in the place of "No Equipment"
@@ -46,6 +46,9 @@ def names(fs):
     for i, raw in enumerate(fs["data/namelist_enemy.dat"].split(b"\r\n")):
         if raw:
             yield f"namelist_enemy_{i:03d}", everyone(raw[:15])
+    for i, raw in enumerate(fs["data/namelist.dat"].split(b"\r\n")):
+        if raw:
+            yield f"namelist_{i:03d}", everyone(raw[:15])
     for i in range(176):
         yield f"contestcharadata_{i:03d}", everyone(fs["data/contestcharadata.dat"][i * 0x20:][:12])
 

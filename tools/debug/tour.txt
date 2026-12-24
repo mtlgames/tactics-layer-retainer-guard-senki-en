@@ -20,13 +20,26 @@ names_contest | contest_05 | 300 -;6 a;60 -;6 a;300 - | 2400 | POKE=[[200fa=5757
 # Play data: every unit and costume (their page is on the top screen), every event title
 page_units | data_units | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 a;250 -;46*(6 down;30 -) | 3720 | shots=2040-3710/36 crop=0,0,256,192 per=12
 page_costumes | data_costumes | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 a;250 -;72*(6 down;30 -) | 4720 | shots=2106-4710/36 crop=0,0,256,192 per=12
-page_events | data_events | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 down;60 -;6 a;250 -;34*(6 down;18 -) | 3000 | shots=2172-2990/168 crop=0,192,256,192 per=12
+page_events | data_events | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 down;60 -;6 a;250 -;34*(6 down;40 -) | 3750 | shots=2172-3740/224 crop=0,192,256,192 per=12
+page_units_new | data_units | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 a;250 -;8*(6 down;50 -) | 2700 | POKE=[[24c96=0000000000000000000000000000000000000000]] shots=2040-2690/60 per=12
+page_costumes_new | data_costumes | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 a;250 -;8*(6 down;50 -) | 2700 | POKE=[[24cc4=0000000000000000000000000000000000000000]] shots=2106-2690/60 per=12
+page_events_new |data_events | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 down;60 -;6 a;250 -;6 y;100 -;34*(6 down;40 -) | 3850 | POKE=[[24d0b=00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000]] shots=2272-3840/224 per=12
 # Town: every place, then the contest list and the free battles, which only open later in the game (force.lua picks them)
-town_places | town_map | 200 -;14*(6 r;54 -) | 1490 | shots=640-1480/60 max=16
-list_contests | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;29*(6 down;30 -) | 2500 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]] shots=1370-2490/36 crop=0,128,256,256 per=12
+town_places | town_map | 200 -;14*(6 r;54 -) | 1490 | SETVARS=[[118=21,0=1,190=1,191=1,136=1,142=1]] shots=640-1480/60 max=16
+# A contest is listed while variable 122 (the calendar) is in its window and its own variable (170-180) is set; 1 to 4 never are
+list_contests_04 | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;17*(6 down;50 -) | 2450 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]] SETVARS=[[118=21,0=1,122=4,170=1,171=1,172=1,173=1,174=1,175=1,176=1,177=1,178=1,179=1,180=1]] shots=1390-2440/56 max=20 crop=0,128,256,256 per=12
+list_contests_07 | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;17*(6 down;50 -) | 2450 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]] SETVARS=[[118=21,0=1,122=7,170=1,171=1,172=1,173=1,174=1,175=1,176=1,177=1,178=1,179=1,180=1]] shots=1390-2440/56 max=20 crop=0,128,256,256 per=12
+list_contests_10 | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;17*(6 down;50 -) | 2450 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]] SETVARS=[[118=21,0=1,122=10,170=1,171=1,172=1,173=1,174=1,175=1,176=1,177=1,178=1,179=1,180=1]] shots=1390-2440/56 max=20 crop=0,128,256,256 per=12
+list_contests_14 | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;17*(6 down;50 -) | 2450 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]] SETVARS=[[118=21,0=1,122=14,170=1,171=1,172=1,173=1,174=1,175=1,176=1,177=1,178=1,179=1,180=1]] shots=1390-2440/56 max=20 crop=0,128,256,256 per=12
 list_battles | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;33*(6 down;30 -) | 2640 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=7]] SETVARS=[[118=21,0=1,190=1,191=1,121=40]] shots=1370-2630/36 crop=0,128,256,256 per=12
 # Equipment details (X): weapon, armour, a skill's numbers
 stats_weapon | party_weapon | 300 -;6 a;150 -;6 down;40 -;6 down;40 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;60 -;6 x;100 -;12*(6 down;30 -) | 1900 | shots=1500-1890/36 max=12
+# The enemies' weapons (82 to 100), which no list holds, on the equipment page of the party's 21 units
+page_arms | party | 300 -;6 a;150 -;20*(6 r;60 -) | 2450 | POKE=[[207bc=5200;20950=5300;20ae4=5400;20c78=5500;20e0c=5600;20fa0=5700;21134=5800;212c8=5900;2145c=5a00;215f0=5b00;21784=5c00;21918=5d00;21aac=5e00;21c40=5f00;21dd4=6000;21f68=6100;220fc=6200;22290=6300;22424=6400]] shots=1040-2440/66 max=22 crop=0,0,256,384 per=12
+# Help on the results of a won battle: the keys of fight_won, then Y
+reward_help | fight_won | 700 -;6 a;60 -;6 a;60 -;6 a;60 -;6 t229,141;200 -;6 left;40 -;6 a;750 -;6 left;40 -;6 a;100 -;6 a;400 -;400 -;6 y;200 - | 3750 | shots=3200-3740/60
+# Help on empty places: "No Equipment" first in the lists of a weapon, five kinds of clothes, a skill and an item
+help_none | party | 300 -;6 a;150 -;8*(6 a;60 -;6 y;60 -;6 y;30 -;6 b;50 -;6 down;50 -) | 3400 | shots=1080-3390/30 max=16
 stats_skill | party_dress_stats | | 1300 | --script=tools/debug/force.lua --debugger FORCE=[[020b528c:r2=1a0]]
 gear_hidden | gamer | 200 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;30 -;6 a;60 -;6 down;30 -;6 a;300 -;6 left;40 -;6 a;200 -;6 up;40 -;6 up;40 -;6 a;100 -;6 x;100 - | 2100 |
 # Screens only an error or a second console brings up (force.lua)
