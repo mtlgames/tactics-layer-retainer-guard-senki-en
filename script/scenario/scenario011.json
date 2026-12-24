@@ -327,7 +327,7 @@
 {"id": "011_04_167", "speaker": "イヌガミ", "box": "message", "jp": "ヒーローになり損ねたな、彼氏！[n]おら、もう一発！", "en": "Too bad you couldn't be the hero,[n]lover boy! Here, have another!"},
 {"id": "011_04_171", "speaker": "シズカ", "box": "message", "jp": "やめろ!!", "en": "Stop it!!"},
 {"id": "011_04_174", "speaker": "イヌガミ", "box": "message", "jp": "ん？　何か言ったか？[n]人にものを頼む態度がなってねぇみ[n]たいだけど？", "en": "Hm? You say somethin'? That don't[n]sound like the way to ask a guy[n]for a favor."},
-{"id": "011_04_178", "speaker": "シズカ", "box": "message", "jp": "@s6>やめ……@w78>@s13>て下さい。@w114>[n]@s10>それ以上、@w18>@s5>@un>を、@w6>[n]@s8>殴らないで……@w66>@s9>下さい。", "en": "@s6>Stop... @w78>@s13>please. @w114>@s10>Do not hit...[n]@w18>@s5>@un>... @w6>@s8>any more... @w66>@s9>please."},
+{"id": "011_04_178", "speaker": "シズカ", "box": "message", "jp": "@s6>やめ……@w78>@s13>て下さい。@w114>[n]@s10>それ以上、@w18>@s5>@un>を、@w6>[n]@s8>殴らないで……@w66>@s9>下さい。", "en": "@s6>Stop... @w78>@s13>please. @w114>@s10>Do not hit...[n]@w18>@s5>@un>... @w6>@s8>any more...[n]@w66>@s9>please."},
 {"id": "011_04_181", "speaker": "イヌガミ", "box": "message", "jp": "そうだよ、それだよ。[n]その言葉が聞きたかったんだよ。", "en": "That's it, that's the stuff. That's[n]what I wanted to hear."},
 {"id": "011_04_183", "speaker": "イヌガミ", "box": "message", "jp": "さ～て、やめて欲しかったら[n]どうしたらいいのかわかるよな？", "en": "Now theeen, you know what[n]you gotta do if you want me to[n]stop, right?"},
 {"id": "011_04_186", "speaker": "タクミ", "box": "message", "jp": "浄華…やめろ……[n]こんな奴、今から俺が……", "en": "Shizuka... don't... I'll take this creep[n]down right now..."},

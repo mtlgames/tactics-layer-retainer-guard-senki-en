@@ -254,14 +254,19 @@ plate_row_end:
     b plate_char
 plate_done:
     add r6, r6, #1
-    ldr r0, lit_big
+; too wide: the bold letters instead of the plate's own, then the small ones
+    ldr r0, lit_small
     cmp r8, r0
-    bne plate_slots
+    beq plate_slots
     ldr r5, lit_pitch
     ldr r1, [r5, #4]
     cmp r6, r1
-    ldrhi r8, lit_small
-    bhi plate_draw
+    bls plate_slots
+    ldr r1, lit_big
+    cmp r8, r1
+    ldreq r8, lit_bold
+    movne r8, r0
+    b plate_draw
 plate_slots:
     ldr r5, lit_pitch
     str r11, [r5]
@@ -355,6 +360,8 @@ lit_strip:
     .word {STRIP}
 lit_big:
     .word {BIG}
+lit_bold:
+    .word {BOLD}
 lit_small:
     .word {SMALL}
 lit_speaker:

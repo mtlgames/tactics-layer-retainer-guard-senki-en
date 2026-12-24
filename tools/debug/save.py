@@ -28,8 +28,8 @@ SIZE = 0x2000 + 0x7A  # the EEPROM and the emulator's footer
 CASES = {
     "start": ["--scenario", "67"],
     "stress_full": ["--all", "--money", "99999999", "--vars", "118=21,0=1,190=1,191=1"],
-    "stress_names": ["--all", "--hero", "ＷＷＷＷＷＷＷＷＷＷ", "--team", "ＷＷＷＷＷＷＷＷＷＷ"],
-    "stress_small": ["--money", "1", "--hero", "あ", "--team", "あ"],
+    "stress_names": ["--all", "--hero", "WWWWWWWW", "--team", "WWWWWWWWWW"],  # the most the English name entry takes
+    "stress_small": ["--money", "1", "--hero", "I", "--team", "I"],
 }
 
 
@@ -72,7 +72,7 @@ def make(a):
     if a.vars:
         cmd += ["--var", f"SETVARS=[[{a.vars}]]"]
     for _ in range(2):
-        rc = run_cmd(cmd, out / "emu.log", 100)
+        rc = run_cmd(cmd, out / "emu.log", 1900)  # emu.py stops after 90 s, but may queue for a slot first
         got = list((out / "run").glob("*.dsv"))
         if rc == 0 and got and got[0].read_bytes()[:12] == b"TACTICSLAYER":
             SAVES.mkdir(parents=True, exist_ok=True)

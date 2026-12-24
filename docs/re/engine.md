@@ -12,7 +12,7 @@ but the string pool alone may pass that.
 | Part | Size |
 |---|---|
 | hooks, entry table first | 0x500 reserved |
-| letter widths, plate lettering (big and small), plate widths, full-width forms | about 17 KB |
+| letter widths, plate lettering (three sizes), plate widths, full-width forms | about 24 KB |
 | string pool: address table and strings | grows with the script |
 | buffers: one expanded line (512 bytes), the plate strip (160 x 16) | 3 KB |
 
@@ -37,7 +37,14 @@ The game loads one 16 x 16 picture file per full-width letter, ten at most (`020
 picture. For a name that starts with a half-width letter, `plate_in` draws the whole name into a strip and hands the game
 as many dummy letters as the strip has slots; `plate_fill` then puts each slot's slice in place of the dummy's pixels before
 they go to VRAM. Letters come from the game's own plate pictures, closer together; the missing signs from `fonts/latin.txt`.
-A name wider than its plate (`PLATES` in engine.py, by the address of the call) is drawn again in Font12 with an outline.
+A name wider than its plate (`PLATES` in engine.py, by the address of the call) is drawn again in Font12 with thick strokes and
+an outline, and if that is too wide too, with thin strokes. A plate with room on the screen can still be short of tiles: on the
+unit data page the job's icon has the tiles of the seventh sprite, so its limit is 84, not 100.
+
+## Party menu
+The box beside the menu is an animation of `Common_Hensei` (310 opens, 312 is the same backwards). The keyboard for the team name
+uses the same one and has no room to its left. So the party menu and its Sort menu show 313 and 315, which nothing used
+(`OV2_SITES`), and `gfx.WIDER` puts a box 16 pixels wider into their cells 199-202.
 
 ## Name entry
 The editor works on two-byte letters. `widen` turns the stored half-width name into full-width when the editor opens, `narrow`

@@ -51,7 +51,7 @@
 {"id": "022_02_079", "speaker": "エイミ", "box": "message", "jp": "え!?[n]……あの……それはちょっと辞退[n]させてもらいたいような……", "en": "Huh!? ...Umm... I'd kinda like to[n]respectfully decline that part..."},
 {"id": "022_02_082", "speaker": "ヌエ", "box": "message", "jp": "そう遠慮することはない。[n]さぁ、中に入ると良い。", "en": "There is no need to hold back. Come,[n]step inside."},
 {"id": "022_02_085", "speaker": "エイミ", "box": "message", "jp": "いや、遠慮とかじゃなくて…[n]…あっ、ちょ、上っち助けて!!", "en": "No, I'm not holding back, I... ...Ah, hey,[n]Kamicchi, help meee!!"},
-{"id": "022_02_088", "speaker": "タクミ", "box": "message", "jp": "（……たぶん、ヌエさん的には[n]　100％好意なんだろうけど……[n]　死んだなあいつ。）", "en": "(...Nue-san prob'ly means it as 100%[n]pure kindness, but... that girl's dead.)"},
+{"id": "022_02_088", "speaker": "タクミ", "box": "message", "jp": "（……たぶん、ヌエさん的には[n]　100％好意なんだろうけど……[n]　死んだなあいつ。）", "en": "(...Nue-san prob'ly means it as 100％[n]pure kindness, but... that girl's dead.)"},
 {"id": "022_02_100", "speaker": "ヌエ", "box": "message", "jp": "今日のところはここまでにしよう。[n]では、またな、２人とも。", "en": "Let us leave it at that for today.[n]Until next time, you two."},
 {"id": "022_02_111", "speaker": "タクミ", "box": "message", "jp": "……大丈夫か映美？", "en": "...You okay, Eimi?"},
 {"id": "022_02_114", "speaker": "エイミ", "box": "message", "jp": "……あたしは死んだ。@w30>[n]ていうか……いっそ殺して……", "en": "...I am dead. @w30>Actually... just kill[n]me already..."},

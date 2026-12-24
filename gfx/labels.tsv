@@ -3,11 +3,11 @@
 common/Common_Battle	176,177	177+13	5,5,30,30	177=177+13/c34	square	big	c	-	Yes
 common/Common_Battle	178,179	190+13	5,5,30,30	177=177+13/c34	square	big	c	-	No
 common/Common_Battle	180,181	203+13	5,5,30,30	177=177+13/c34	square	big	c	-	OK
-common/Common_Battle	182,183	216+13	5,5,30,30	177=177+13/c34	square	small	c	-	Start|Battle
-common/Common_Battle	194,195	251+7	new	-	menu	big/bold	c	66	Options
-common/Common_Battle	196,197	258+7	new	-	menu	bold	c	66	Objectives
-common/Common_Battle	198,199	265+7	new	-	menu	bold	c	66	Suspend
-common/Common_Battle	200,201	272+7	new	-	menu	bold	c	66	To Title
+common/Common_Battle	182,183	216+13	5,5,30,30	177=177+13/c34	square	stamp	c	-	Start|Fight
+common/Common_Battle	194,195	251+7	new	-	menu	bold	c	54	Options
+common/Common_Battle	196,197	258+7	new	-	menu	bold	c	54	Goals
+common/Common_Battle	198,199	265+7	new	-	menu	bold	c	54	Suspend
+common/Common_Battle	200,201	272+7	new	-	menu	bold	c	54	To Title
 common/Common_Battle	211,212	289+7	26,2,28,12	r222222222222	skip	bold/small	c	-	Skip
 common/Common_Battle	213,214	296+16	button	r444444448884	button	bold	c	-	B: Back
 common/Common_Battle	215,216	312+5	new	-	button	bold/small	l	34	Cancel
@@ -29,28 +29,31 @@ common/Common_Contest	239	255+18	12,4,64,13	p12:4	button	bold	c	-	Entry Gift
 common/Common_Contest	239	273+18	12,4,64,13	239=255+18/p12:4	button	bold	c	-	First Prize
 common/Common_Contest	239	202+40	77,25,8,7	c75	price	sign	c	-	\
 common/Common_Contest	240,241	291+16	7,17,36,12	p39:4	button	bold	c	-	Enter
-common/Common_Contest	249,250	310+13	5,5,30,30	179=115+13/c34	square	small	c	-	Go On|Stage
-common/Common_Contest	251,252	323+13	5,5,30,30	179=115+13/c34	square	small	c	-	Get|Ready
-common/Common_Contest	265,266	415+16	button	r555555558885	button	bold/small	c	-	A: Kiss
-common/Common_Contest	267,268	431+16	button	r555555558885	button	bold/small	c	-	B: Flip
-common/Common_Contest	269,270	447+16	button	r555555558885	button	bold/small	c	-	X: Smile
-common/Common_Contest	271,272	463+16	button	r555555558885	button	bold/small	c	-	Y: Dance
-common/Common_Contest	282,283	500+13	5,5,30,30	179=115+13/c34	square	small	c	-	Start|Battle
+common/Common_Contest	249,250	310+13	5,5,30,30	179=115+13/c34	square	stamp	c	-	Go On|Stage
+common/Common_Contest	251,252	323+13	5,5,30,30	179=115+13/c34	square	stamp	c	-	Set|Up
+common/Common_Contest	265,266	415+16	3,4,49,12	r555555558885	button	bold	c	-	A: Kiss
+common/Common_Contest	267,268	431+16	3,4,49,12	r555555558885	button	bold	c	-	B: Flip
+common/Common_Contest	269,270	447+16	3,4,49,12	r555555558885	button	bold	c	-	X: Smile
+common/Common_Contest	271,272	463+16	3,4,49,12	r555555558885	button	bold	c	-	Y: Dance
+common/Common_Contest	282,283	500+13	5,5,30,30	179=115+13/c34	square	stamp	c	-	Start|Fight
 # --- party screens
 common/Common_Hensei	191,192	166+13	5,5,30,30	191=166+13/c34	square	big	c	-	Yes
 common/Common_Hensei	193,194	179+13	5,5,30,30	191=166+13/c34	square	big	c	-	No
-common/Common_Hensei	208,209	214+7	new	-	menu	big/bold	c	66	Outfit
-common/Common_Hensei	210,211	221+5	new	-	menu	big/bold	c	66	Items
-common/Common_Hensei	212,213	226+7	new	-	menu	big/bold	c	66	Sort
-common/Common_Hensei	214,215	233+7	new	-	menu	bold	c	66	Team Name
-common/Common_Hensei	216,217	240+5	new	-	menu	bold	c+5	66	Farewell
-common/Common_Hensei	218,219	245+7	new	-	menu	bold/small	c	66	Unit Number
-common/Common_Hensei	222,223	257+7	new	-	menu	bold/small	c	66	Manual Sort
-common/Common_Hensei	228,229	270+4	new	-	menu	big	c	66	ABC
-common/Common_Hensei	230,231	274+4	new	-	menu	big	c	66	abc
-common/Common_Hensei	232,233	278+4	new	-	menu	big	c	66	123
-common/Common_Hensei	234,235	282+4	new	-	menu	big	c	66	Delete
-common/Common_Hensei	236,237	286+4	new	-	menu	big	c	66	OK
+common/Common_Hensei	208,209	214+7	new	-	menu	bold	m16	73	Outfit
+common/Common_Hensei	210,211	221+5	new	-	menu	bold	m16	73	Items
+common/Common_Hensei	212,213	226+7	new	-	menu	bold	m16	73	Sort
+common/Common_Hensei	214,215	233+7	new	-	menu	bold	m16	73	Team Name
+common/Common_Hensei	216,217	240+5	new	-	menu	bold	m16	73	Farewell
+common/Common_Hensei	218,219	245+7	new	-	menu	bold	m16	73	Unit Number
+common/Common_Hensei	220,221	252+5	new	-	menu	bold	m16	73	Level
+common/Common_Hensei	222,223	257+7	new	-	menu	bold	m16	73	Manual Sort
+common/Common_Hensei	224,225	264+3	new	-	menu	bold	m16	73	HP
+common/Common_Hensei	226,227	267+3	new	-	menu	bold	m16	73	MP
+common/Common_Hensei	228,229	270+4	new	-	menu	bold	l	54	ABC
+common/Common_Hensei	230,231	274+4	new	-	menu	bold	l	54	abc
+common/Common_Hensei	232,233	278+4	new	-	menu	bold	l	54	123
+common/Common_Hensei	234,235	282+4	new	-	menu	bold	l	54	Delete
+common/Common_Hensei	236,237	286+4	new	-	menu	bold	l	54	OK
 common/Common_Hensei	253,254	340+16	button	r444444448884	button	bold	c	-	B: Back
 common/Common_Hensei	257,258	356+5	new	-	button	bold/small	l	34	Undo
 common/Common_Hensei	259,260	374+16	button	r444444448884	button	bold	c	-	Y: Help
@@ -62,7 +65,7 @@ common/Common_Hensei	555-557	774+18	26,6,33,11	c25	forget	small	c	-	Forget
 common/Common_Shop	138,139	117+13	5,5,30,30	138=117+13/c34	square	big	c	-	Yes
 common/Common_Shop	140,141	130+13	5,5,30,30	138=117+13/c34	square	big	c	-	No
 common/Common_Shop	142,143	143+13	5,5,30,30	138=117+13/c34	square	big	c	-	Buy
-common/Common_Shop	144,145	156+13	5,5,30,30	138=117+13/c34	square	bold	c	-	Sell
+common/Common_Shop	144,145	156+13	5,5,30,30	138=117+13/c34	square	big	c	-	Sell
 common/Common_Shop	146,147	169+13	5,5,30,30	138=117+13/c34	square	big	c	-	OK
 common/Common_Shop	157,158	195+16	button	r444444448884	button	bold	c	-	B: Back
 common/Common_Shop	159,160	211+5	new	-	button	bold/small	l	34	Cancel
@@ -97,36 +100,36 @@ common/Common_Title	297	461+7	new	-	stat	bold	l	110	Total Losses
 common/Common_Title	297	452+9	new	-	stat	bold	l	110	Best Win Streak
 common/Common_Title	297	447+5	new	-	stat	bold	l	110	Win Rate
 common/Common_Title	297	445+2	new	-	stat	bold	l	10	(none)
-common/Common_Title	308	516+5	new	-	class	bold/small/tiny	c	68	Grade Schooler
-common/Common_Title	309	521+5	new	-	class	bold/small/tiny	c	68	Middle Schooler
-common/Common_Title	310	526+5	new	-	class	bold/small/tiny	c	68	High Schooler
-common/Common_Title	311	531+5	new	-	class	bold/small/tiny	c	70	College Student
-common/Common_Title	312	536+5	new	-	class	bold/small/tiny	c	68	Photo Club
-common/Common_Title	313	541+5	new	-	class	bold/small/tiny	c	68	Art Club
-common/Common_Title	314	546+5	new	-	class	bold/small/tiny	c	68	Rich Girl
-common/Common_Title	315	551+4	new	-	class	bold/small/tiny	c	68	Shrine Maiden
-common/Common_Title	316	555+6	new	-	class	bold/small/tiny	c	68	Idol
-common/Common_Title	317	561+4	new	-	class	bold/small/tiny	c	68	Teacher
-common/Common_Title	318	565+5	new	-	class	bold/small/tiny	c	68	Nurse
-common/Common_Title	319	570+5	new	-	class	bold/small/tiny	c	68	Police Officer
-common/Common_Title	320	575+4	new	-	class	bold/small/tiny	c	68	Librarian
-common/Common_Title	322	583+5	new	-	class	bold/small/tiny	c	68	Part-Timer
-common/Common_Title	323	588+4	new	-	class	bold/small/tiny	c	68	Doctor
-common/Common_Title	324	592+4	new	-	class	bold/small/tiny	c	68	Housewife
-common/Common_Title	325	596+5	new	-	class	bold/small/tiny	c	68	Black Knight
-common/Common_Title	326	601+4	new	-	class	bold/small/tiny	c	68	Tyrant
-common/Common_Title	327	605+4	new	-	class	bold/small/tiny	c	68	Chaos
-common/Common_Title	328	609+4	new	-	class	bold/small/tiny	c	68	Asura
-common/Common_Title	329	613+4	new	-	class	bold/small/tiny	c	68	Glutton
-common/Common_Title	330	617+4	new	-	class	bold/small/tiny	c	68	Gale
-common/Common_Title	331	621+4	new	-	class	bold/small/tiny	c	68	Schemer
-common/Common_Title	332	625+4	new	-	class	bold/small/tiny	c	68	Enchantress
+common/Common_Title	308	516+5	new	-	class	bold/small/tiny	l	68	Grade Schooler
+common/Common_Title	309	521+5	new	-	class	bold/small/tiny	l	68	Middle Schooler
+common/Common_Title	310	526+5	new	-	class	bold/small/tiny	l	68	High Schooler
+common/Common_Title	311	531+5	new	-	class	bold/small/tiny	l	70	College Student
+common/Common_Title	312	536+5	new	-	class	bold/small/tiny	l	68	Photo Club
+common/Common_Title	313	541+5	new	-	class	bold/small/tiny	l	68	Art Club
+common/Common_Title	314	546+5	new	-	class	bold/small/tiny	l	68	Rich Girl
+common/Common_Title	315	551+4	new	-	class	bold/small/tiny	l-4	68	Shrine Maiden
+common/Common_Title	316	555+6	new	-	class	bold/small/tiny	l-3	68	Idol
+common/Common_Title	317	561+4	new	-	class	bold/small/tiny	l-3	68	Teacher
+common/Common_Title	318	565+5	new	-	class	bold/small/tiny	l	68	Nurse
+common/Common_Title	319	570+5	new	-	class	bold/small/tiny	l	68	Police Officer
+common/Common_Title	320	575+4	new	-	class	bold/small/tiny	l-3	68	Librarian
+common/Common_Title	322	583+5	new	-	class	bold/small/tiny	l-5	68	Part-Timer
+common/Common_Title	323	588+4	new	-	class	bold/small/tiny	l-3	68	Doctor
+common/Common_Title	324	592+4	new	-	class	bold/small/tiny	l-3	68	Housewife
+common/Common_Title	325	596+5	new	-	class	bold/small/tiny	l	68	Black Knight
+common/Common_Title	326	601+4	new	-	class	bold/small/tiny	l-4	68	Tyrant
+common/Common_Title	327	605+4	new	-	class	bold/small/tiny	l-4	68	Chaos
+common/Common_Title	328	609+4	new	-	class	bold/small/tiny	l-4	68	Asura
+common/Common_Title	329	613+4	new	-	class	bold/small/tiny	l-4	68	Glutton
+common/Common_Title	330	617+4	new	-	class	bold/small/tiny	l-4	68	Gale
+common/Common_Title	331	621+4	new	-	class	bold/small/tiny	l-4	68	Schemer
+common/Common_Title	332	625+4	new	-	class	bold/small/tiny	l-4	68	Enchantress
 common/Common_Title	334,335	631+13	5,5,30,30	187=169+13/c34	square	big	c	-	OK
 # --- wireless battle
 common/Common_Wireless	220,221	177+13	5,5,30,30	220=177+13/c34	square	big	c	-	Yes
 common/Common_Wireless	222,223	190+13	5,5,30,30	220=177+13/c34	square	big	c	-	No
 common/Common_Wireless	224,225	203+13	5,5,30,30	220=177+13/c34	square	big	c	-	OK
-common/Common_Wireless	226,227	216+13	5,5,30,30	220=177+13/c34	square	small	c	-	Start|Battle
+common/Common_Wireless	226,227	216+13	5,5,30,30	220=177+13/c34	square	stamp	c	-	Start|Fight
 common/Common_Wireless	264,265	239+4	new	-	button	bold/small	l	34	Back
 common/Common_Wireless	266,267	256+5	new	-	button	bold/small	l	34	Cancel
 common/Common_Wireless	268,269	261+5	new	-	button	bold/small	l	34	Undo
@@ -159,11 +162,11 @@ common/Common_World	243-245,262	488+12	7,4,54,18	225=429+12/p50:5	world	bold/sma
 common/Common_World	243-245,262	488+12	0,5,7,16	225=429+12/s	world	small	l	-	(none)
 common/Common_World	246-248,263	508+12	7,4,53,18	225=429+12/p50:5	world	bold/small	c	-	Contest
 common/Common_World	249-257,264	541+12	7,4,53,18	225=429+12/p50:5	world	big	c	-	Dojo
-common/Common_World	279,280	579+4	new	-	menu	big	l	66	ABC
-common/Common_World	281,282	583+4	new	-	menu	big	l	66	abc
-common/Common_World	283,284	587+4	new	-	menu	big	l	66	123
-common/Common_World	285,286	591+4	new	-	menu	big	l	66	Delete
-common/Common_World	287,288	595+4	new	-	menu	big	l	66	OK
+common/Common_World	279,280	579+4	new	-	menu	bold	l	54	ABC
+common/Common_World	281,282	583+4	new	-	menu	bold	l	54	abc
+common/Common_World	283,284	587+4	new	-	menu	bold	l	54	123
+common/Common_World	285,286	591+4	new	-	menu	bold	l	54	Delete
+common/Common_World	287,288	595+4	new	-	menu	bold	l	54	OK
 # --- contest, lower screen
 common/Sub_Contest	170	103+5	new	-	class	bold/small/tiny	l	68	Grade Schooler
 common/Sub_Contest	171	108+5	new	-	class	bold/small/tiny	l	68	Middle Schooler
@@ -224,8 +227,8 @@ common/Subcommon	207	425+2	new	-	option	bold	c	32	Low
 common/Subcommon	207	427+2	new	-	option	bold	c	32	Fast
 common/Subcommon	207	429+2	new	-	option	bold	c	32	Slow
 common/Subcommon	207	431+7	new	-	option	bold	l	64	Message
-common/Subcommon	216	448+4	new	-	option	bold/small	l	64	Up-Right
-common/Subcommon	217	452+4	new	-	option	bold/small	l	64	Up-Left
+common/Subcommon	216	448+4	new	-	option	bold/small	c	52	Up-Right
+common/Subcommon	217	452+4	new	-	option	bold/small	c	52	Up-Left
 common/Subcommon	229,230	478+16	button	r444444448884	button	bold	c	-	B: Back
 common/Subtitle	117	137+28	4,4,64,18	r2222222226767a7622	panel	big/bold	c	-	Actions
 common/Subtitle	117	137+28	6,22,24,13	r2222222222226	panel	small	l	-	Left
@@ -259,8 +262,8 @@ common/Subtitle	151	487+2	new	-	option	bold	c	32	Low
 common/Subtitle	151	489+2	new	-	option	bold	c	32	Fast
 common/Subtitle	151	491+2	new	-	option	bold	c	32	Slow
 common/Subtitle	151	493+7	new	-	option	bold	l	64	Message
-common/Subtitle	160	510+4	new	-	option	bold/small	l	64	Up-Right
-common/Subtitle	161	514+4	new	-	option	bold/small	l	64	Up-Left
+common/Subtitle	160	510+4	new	-	option	bold/small	c	52	Up-Right
+common/Subtitle	161	514+4	new	-	option	bold/small	c	52	Up-Left
 common/Subtitle	173,174	540+16	button	r444444448884	button	bold	c	-	B: Back
 common/Subtitle	175,179	556+8	new	-	stat	big	l	120	Battle Record
 common/Subtitle	175,178	564+11	new	-	stat	big	l	120	Event Data

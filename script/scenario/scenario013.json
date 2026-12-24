@@ -62,7 +62,7 @@
 {"id": "013_03_041", "speaker": "タクミ", "box": "message", "jp": "おう！", "en": "Yeah, see you!"},
 {"id": "013_04_005", "speaker": "ユカ", "box": "message", "jp": "あ…あの…[n]…@un>君。", "en": "U-Um... ...@un>-kun."},
 {"id": "013_04_007", "speaker": "タクミ", "box": "message", "jp": "どうしたんだ、結花？", "en": "What's up, Yuka?"},
-{"id": "013_04_009", "speaker": "ユカ", "box": "message", "jp": "えと……@un>君は、@w30>@f0404>@i32>[n]……この後何か……用事ある？", "en": "Um... @un>-kun, @w30>@f0404>@i32>...after this... do[n]you have... any plans?"},
+{"id": "013_04_009", "speaker": "ユカ", "box": "message", "jp": "えと……@un>君は、@w30>@f0404>@i32>[n]……この後何か……用事ある？", "en": "Um... @un>-kun, @w30>@f0404>@i32>...after this...[n]do you have... any plans?"},
 {"id": "013_04_012", "speaker": "タクミ", "box": "message", "jp": "用事か……", "en": "Plans, huh..."},
 {"id": "013_04_014", "speaker": "(choice)", "box": "choice", "jp": "デートの誘いを受ける[n]デートの誘いを断わる", "en": "Accept the date[n]Turn down the date"},
 {"id": "013_04_018", "speaker": "タクミ", "box": "message", "jp": "特に……ねぇな。", "en": "Nothing... special."},

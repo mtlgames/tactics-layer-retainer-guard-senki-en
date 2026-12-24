@@ -30,6 +30,9 @@ CODE_BASE = {"arm9": 0x02000000, "ov0": 0x02084380, "ov1": 0x02084380, "ov2": 0x
 TRANSLATED_KINDS = ("text", "wifi")  # of code_strings.tsv; the others are never drawn, or compared with a key press
 FIELD_NAMES = (0x020BB698, 0x020BB748)  # ov2: battlefield names, 16-byte slots
 MESSAGE_BYTES, CHOICE_BYTES = 63, 33  # longest line the parsers of commands 01 and 02 keep
+# The names the player enters, put into a dialogue line before it is shown: 8 and 10 letters, two bytes each when they come from a
+# Japanese save. A line that then has 64 bytes hangs the game (seen with view.py: 63 is fine).
+NAME_BYTES = {b"@un>": 16, b"@tn>": 20}
 PLATES = ("namelist", "namelist_enemy", "enemydata.name")  # drawn from one picture per letter (docs/re/text.md, Name plate)
 UNUSED = ("data/msg/msgWiFi.dat",)
 # Developer's labels of units, sprites and scenery ("出撃配置", "EV_リサ", "S18-石柱"): loaded, never drawn. docs/re/tables.md
@@ -48,7 +51,11 @@ CODE_BOXES = (
     ("ov2", 0x020BC4DC, 0x020BC4DC, "event_title"),
     ("ov2", 0x020BC87E, 0x020BC87E, "hero"), ("ov2", 0x020BC885, 0x020BC885, "team"),
     ("ov2", 0x020BC95B, 0x020BC99B, "notice"))
-LIST_BYTES = {"namelist": 20, "namelist_enemy": 15}  # copied to fixed buffers: 0201f568, 0209ef00 in ov1
+# Lists whose lines are copied to fixed buffers and cut there: the size every caller of the line reader 0201dc78 asks for, less
+# the final NUL (docs/re/tables.md). msgDataError, msgMission and msgWireless are read another way.
+LIST_BYTES = {"namelist": 20, "namelist_enemy": 15, "msgNonEquip.equip": 15, "msgNonEquip": 31, "msgPursuit1": 31,
+              "msgPursuit2": 31, "msgRange": 31, "msgStatus": 31, "msgJudge": 32, "msgData": 39, "stagename": 39,
+              "chapter_title": 39, "mapname": 39, "msgDialog": 40, "msgWorldMap": 40, "msgDataOption": 63, "prologue": 63}
 LINE_BOXES = {  # lists whose lines go to different places: last line number of each box
     "msgNonEquip": ((13, "equip"), (15, "hidden"), (16, "reward"), (19, "reward_help"), (21, "learned"), (22, "no_skill")),
     "msgStatus": ((3, "number"), (13, "label"), (17, "label_low"), (18, "range"), (19, "area"), (20, "cost"), (21, "effect"),
@@ -145,8 +152,10 @@ def list_slots(name, d):
     o = 0
     for i, line in enumerate(d.split(b"\r\n")):
         part = next((f".{b}" for last, b in LINE_BOXES.get(stem, ()) if i <= last), "")
-        yield Slot(f"{stem}_{i:03d}", f"msg/{stem}", name, stem + part, [(o, o + len(line))],
-                   LIST_BYTES.get(stem, 0x400))
+        limit = LIST_BYTES.get(stem + part, LIST_BYTES.get(stem, 0x400))
+        if len(line) > limit and stem == "msgDialog":  # line 6 loses its last character in the original too
+            limit = len(line)
+        yield Slot(f"{stem}_{i:03d}", f"msg/{stem}", name, stem + part, [(o, o + len(line))], limit)
         o += len(line) + 2
 
 
@@ -237,6 +246,14 @@ def plate_problem(text, letters):
     return f"no name-plate picture for {no}, the game freezes (all half-width, or full-width letters it has)" if no else ""
 
 
+def shown_bytes(line):
+    """The bytes of a dialogue line with its codes and the longest names in it."""
+    raw = line.encode("cp932", "replace")
+    for code, n in NAME_BYTES.items():
+        raw = raw.replace(code, bytes(n))
+    return len(raw)
+
+
 def edits(rom, english, pool=None):
     """{source name: new bytes} for {id: text}; every line that does not fit is named in one ValueError. pool: takes the
     lines too long for their place."""
@@ -249,6 +266,11 @@ def edits(rom, english, pool=None):
         try:
             if s.box in PLATES and text != s.read(fs[s.src]) and (why := plate_problem(text, letters)):
                 raise ValueError(f"{s.id}: {why}")
+            if s.box in ("message", "choice") and text != s.read(fs[s.src]):
+                if "%" in text:
+                    raise ValueError(f"{s.id}: dialogue goes through printf (30% of -> 300f): write the full-width ％")
+                if long := [x for x in text.split(NL) if shown_bytes(x) > MESSAGE_BYTES]:
+                    raise ValueError(f"{s.id}: over {MESSAGE_BYTES} bytes with the longest name, the game hangs: {long[0]}")
             writes.setdefault(s.src, []).extend(s.write(text, pool))
         except ValueError as e:  # UnicodeEncodeError is one too
             bad.append(str(e) if s.id in str(e) else f"{s.id}: {e}")

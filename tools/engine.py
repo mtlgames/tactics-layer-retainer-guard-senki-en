@@ -1,7 +1,7 @@
 """engine.py: the code changes of the translation (docs/re/engine.md). tools/build.py calls install().
 
 - Dialogue advances by the width of each letter (the fonts themselves: tools/nftr.py).
-- Name plates draw half-width names, in the plate's own lettering, or a smaller one when the name is too long.
+- Name plates draw half-width names, in the plate's own lettering, or one of two narrower ones when the name is too long.
 - A string too long for its place in the game's data goes to a pool; a 3-byte token stands in for it (Pool).
 
 asm/hooks.s, its tables and the pool form one block. The ARM9 start-up code copies it to the bottom of the heap (a third
@@ -25,14 +25,14 @@ LINE_ROOM = 512
 BLOCK_MAX = 0x10000
 
 # Pixels of a name plate before its frame ends or the next row's sprites begin, by the address its call returns to. A name
-# past it is drawn in the small lettering. Rows of the four lists have 6 sprites, the other plates 10.
+# past it is drawn in narrower lettering. Rows of the four lists have 6 sprites, the other plates 10.
 SPEAKER = 0x020258A4  # inside 020257ac, which only the dialogue box uses
 PLATES = {SPEAKER: 86, 0x0204FA98: 84, 0x0208E064: 84, 0x0209A8FC: 84, 0x020B2F34: 84,  # lists: party, contest
           0x02085684: 100, 0x02086978: 100, 0x02086B5C: 100, 0x0208774C: 100, 0x02087EAC: 100,  # contest scores
-          0x0209DAB4: 100, 0x0209DC90: 100,  # play data
+          0x0209DAB4: 84, 0x0209DC90: 84,  # unit data: the job's icon has the tiles of the seventh sprite
           0x0209F5A8: 118, 0x0209FFD0: 118,  # team name
           0x02049688: 140, 0x0204A8F4: 140, 0x0204AAC8: 140, 0x0204AC7C: 140,  # name entry
-          0: 110}  # the status screen, and the rest
+          0: 100}  # the status screen, whose slanted edge cuts in at 142, and the rest
 
 # hook number in the entry table of hooks.s
 TYPED, SKIP, BOX, DRAW, PLATE, FILL, WIDEN, NARROW = range(8)
@@ -68,9 +68,18 @@ SITES = [
     (0x02042388, "mov r1, #0xb2", "mov r1, #0xa6"),
     (0x02042524, "mov r1, #0xb2", "mov r1, #0xa6"),
 ]
-OV2_SITES = [  # the same header on the contest's status screen
+OV2_SITES = [
+    # the same header on the contest's status screen
     (0x0208CBAC, "mov r1, #0xb2", "mov r1, #0xa6"),
     (0x0208D334, "mov r1, #0xb2", "mov r1, #0xa6"),
+    # the party screen's menu: the unused animations 313 and 315 (r4 is 1), whose box gfx.WIDER makes wider, in place of 310 and
+    # 312, which the keyboard's box has too
+    (0x020A150C, "ldr r1, [pc, #0x134]", "add r1, r4, #0x138"),
+    (0x020A1514, "moveq r1, #0x138", "addeq r1, r1, #2"),
+    # its Sort menu: when it is made (r5 is 212), when it opens again
+    (0x020A504C, "add r1, r5, #0x62", "add r1, r5, #0x65"),
+    (0x020A6C48, "moveq r1, #0x138", "addeq r1, r1, #2"),
+    (0x020A6DB0, ".word 0x136", ".word 0x139"),
 ]
 OV2 = 0x02084380
 HERO_LETTERS, TEAM_LETTERS = 8, 10
@@ -174,7 +183,8 @@ def plate_table(glyphs, space):
 
 
 def plate_letters(fs):
-    """(big, small) glyph pictures by character: the game's own plate letters, and Font12 with an outline."""
+    """(big, bold, small) glyph pictures by character: the game's own plate letters, Font12 with thick strokes and an outline,
+    Font12 with an outline."""
     lower = {n.lower(): n for n in fs}
     back = {v: i for i, v in enumerate(COLOURS)}
     big = {}
@@ -187,17 +197,18 @@ def plate_letters(fs):
         big[c] = cut(outlined(rows))
     font = nftr.Font(nftr.english(fs["font/Font12.NFTR"], 12))
     small = {chr(c): cut(outlined(["."] * 4 + font.rows(c))) for c in range(0x21, 0x7F)}
-    for px in small.values():
+    bold = {chr(c): cut(outlined(["."] * 4 + nftr.thick(font.rows(c)))) for c in range(0x21, 0x7F)}
+    for px in (*small.values(), *bold.values()):
         del px[16:]
-    return big, small
+    return big, bold, small
 
 
 def block(fs, pool):
     """(bytes of the block at HEAP, size of the zeroed buffers after it, addresses of the hooks)."""
-    big, small = plate_letters(fs)
+    big, bold, small = plate_letters(fs)
     parts, at = {}, HEAP + CODE_ROOM
     tables = [("WIDTHS", nftr.advances(nftr.english(fs["font/Font12.NFTR"], 12))), ("COLOURS", COLOURS),
-              ("BIG", plate_table(big, 5)), ("SMALL", plate_table(small, 4)),
+              ("BIG", plate_table(big, 5)), ("BOLD", plate_table(bold, 4)), ("SMALL", plate_table(small, 4)),
               ("LIMITS", b"".join(struct.pack("<2I", k, v) for k, v in PLATES.items())),
               ("WIDE", b"".join((wide(chr(c)) or BLANK).encode("cp932") for c in range(0x20, 0x7F)))]
     data = b""

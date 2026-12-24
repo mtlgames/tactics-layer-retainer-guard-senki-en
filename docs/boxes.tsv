@@ -30,9 +30,10 @@ staffrolldata.lines	px	120	work/qa/shots/staffrolldata.lines.png	Font12, 9 lines
 posdata.desc	px	240	work/qa/shots/posdata.desc.png	Font10, 2 lines, 240 px: x 4, help of a place in town
 msgWorldMap	px	240	work/qa/shots/msgWorldMap.png	Font12, 1 line, 240 px: x 4 or middle 128, y 154 and 168
 msgMission	px	200	work/qa/shots/msgMission.png	Font12, 1 line, 200 px: middle 144 (to win) and middle 112 (to lose)
+stage.goal	px	84	work/qa/shots/msgMission.png	Font12, 1 line, 84 px: the %s of msgMission
 namelist	px	86	work/qa/shots/message.png	Font12, 1 line, 86 px: speaker plate
-namelist_enemy	px	84	work/qa/shots/namelist_enemy.png	Font12, 1 line, 84 px: plate of a unit, 110 px in battle, 84 px in lists
-enemydata.name	px	84	work/qa/shots/enemydata.name.png	Font12, 1 line, 84 px: plate of a unit, 110 px in battle, 84 px in lists
+namelist_enemy	px	84	work/qa/shots/namelist_enemy.png	Font12, 1 line, 84 px: plate of a unit, 100 px in battle, 84 px in lists
+enemydata.name	px	84	work/qa/shots/enemydata.name.png	Font12, 1 line, 84 px: plate of a unit, 100 px in battle, 84 px in lists
 contestcharadata.name	px	84	work/qa/shots/contestcharadata.name.png	Font12, 1 line, 84 px: plate of a contestant
 contestdata.name	px	96	work/qa/shots/contestdata.name.png	Font12, 1 line, 96 px: x 25, contest list
 contestdata.desc	px	240	work/qa/shots/contestdata.name.png	Font12, 3 lines, 240 px: x 14, help of the contest list

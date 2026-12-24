@@ -1,0 +1,50 @@
+# tour.txt: more scenes for tools/tour.py, in the format of explore.py: label | scene | keys | frames | options
+# Options besides explore.py's: shots=FROM-TO/STEP, max=N (frames kept), crop=x,y,w,h (keeps every frame, twice the size),
+# per=N (tiles a sheet). A key step written N*(..) repeats: 100*(6 down;18 -).
+
+# LOAD in the keys: from power-on to the town of the save in slot 1 (save.py), 2,716 frames, the load screen from 1,860 on.
+
+# Stress saves (save.py --cases): load screen, town, save screen, party, equipment, bag, options
+sav_full_town | - | LOAD;200 -;6 x;60 -;6 a;200 -;6 b;100 -;6 x;60 -;6 up;40 -;6 a;200 - | 3650 | --sav=work/saves/stress_full.dsv shots=1880-3640/80 max=12
+sav_names_town | - | LOAD;200 -;6 x;60 -;6 a;200 -;6 b;100 -;6 x;60 -;6 up;40 -;6 a;200 - | 3650 | --sav=work/saves/stress_names.dsv shots=1880-3640/80 max=12
+sav_small_town | - | LOAD;200 -;6 x;60 -;6 a;200 -;6 b;100 -;6 x;60 -;6 up;40 -;6 a;200 - | 3650 | --sav=work/saves/stress_small.dsv shots=1880-3640/80 max=12
+sav_full_party | - | LOAD;200 -;6 t30,182;400 -;6 x;60 -;6 b;60 -;6 a;150 -;6 r;100 -;6 r;100 -;6 r;100 - | 4000 | --sav=work/saves/stress_full.dsv shots=2900-3990/60 max=12
+sav_names_party | - | LOAD;200 -;6 t30,182;400 -;6 x;60 -;6 b;60 -;6 a;150 -;6 r;100 -;6 r;100 -;6 r;100 - | 4000 | --sav=work/saves/stress_names.dsv shots=2900-3990/60 max=12
+sav_small_party | - | LOAD;200 -;6 t30,182;400 -;6 x;60 -;6 b;60 -;6 a;150 -;6 r;100 -;6 r;100 -;6 r;100 - | 4000 | --sav=work/saves/stress_small.dsv shots=2900-3990/60 max=12
+# The hero's and the team's name at their longest (8 and 10 W), in dialogue, on the plate, in choices and messages
+names_001 | story_001 | | 6000 | --mash=24 POKE=[[200fa=5757575757575757;2010f=57575757575757575757]] shots=700-5980/120 max=12
+names_002 | story_002 | | 6000 | --mash=24 POKE=[[200fa=5757575757575757;2010f=57575757575757575757]] shots=700-5980/120 max=12
+names_009 | story_009 | | 6000 | --mash=24 POKE=[[200fa=5757575757575757;2010f=57575757575757575757]] shots=700-5980/120 max=12
+names_contest | contest_05 | 300 -;6 a;60 -;6 a;300 - | 2400 | POKE=[[200fa=5757575757575757;2010f=57575757575757575757]]
+
+# Play data: every unit and costume (their page is on the top screen), every event title
+page_units | data_units | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 a;250 -;46*(6 down;30 -) | 3720 | shots=2040-3710/36 crop=0,0,256,192 per=12
+page_costumes | data_costumes | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 a;250 -;72*(6 down;30 -) | 4720 | shots=2106-4710/36 crop=0,0,256,192 per=12
+page_events | data_events | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;100 -;6 down;60 -;6 down;60 -;6 a;250 -;34*(6 down;18 -) | 3000 | shots=2172-2990/168 crop=0,192,256,192 per=12
+# Town: every place, then the contest list and the free battles, which only open later in the game (force.lua picks them)
+town_places | town_map | 200 -;14*(6 r;54 -) | 1490 | shots=640-1480/60 max=16
+list_contests | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;29*(6 down;30 -) | 2500 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=6]] shots=1370-2490/36 crop=0,128,256,256 per=12
+list_battles | town_talk | 200 -;6 r;30 -;30 -;6 a;60 -;200 -;6 a;400 -;33*(6 down;30 -) | 2640 | --script=tools/debug/force.lua --debugger FORCE=[[020c99e0:r0=7]] SETVARS=[[118=21,0=1,190=1,191=1,121=40]] shots=1370-2630/36 crop=0,128,256,256 per=12
+# Equipment details (X): weapon, armour, a skill's numbers
+stats_weapon | party_weapon | 300 -;6 a;150 -;6 down;40 -;6 down;40 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;60 -;6 x;100 -;12*(6 down;30 -) | 1900 | shots=1500-1890/36 max=12
+stats_skill | party_dress_stats | | 1300 | --script=tools/debug/force.lua --debugger FORCE=[[020b528c:r2=1a0]]
+gear_hidden | gamer | 200 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;6 r;30 -;30 -;6 a;60 -;6 down;30 -;6 a;300 -;6 left;40 -;6 a;200 -;6 up;40 -;6 up;40 -;6 a;100 -;6 x;100 - | 2100 |
+# Screens only an error or a second console brings up (force.lua)
+error_save | title_logo | | 1100 | --script=tools/debug/force.lua --debugger FORCE=[[020a998c:r0=1]]
+error_load | title_logo | | 1100 | --script=tools/debug/force.lua --debugger FORCE=[[020a99ac:r0=1]]
+wireless_room | title_menu | 900 -;6 start;300 -;6 down;40 -;6 down;40 -;6 down;40 -;6 a;300 - | 2000 | --script=tools/debug/force.lua --debugger FORCE=[[020a8b00:r0=6]]
+health_notice | title_logo | 100 - | 260 | shots=100-250/30
+prologue_all | prologue | | 7000 | shots=1700-6980/160 max=24
+options_all | title_options | 900 -;6 start;300 -;6 up;40 -;6 a;200 -;6 down;60 -;6 down;60 -;6 down;60 -;6 right;60 -;6 left;60 -;6 down;60 -;6 right;60 -;6 left;60 - | 2350 | shots=1780-2340/33 max=12
+staff_roll_all | staff_roll | | 9000 | shots=700-8980/180 max=40
+free_battle_look | battle_50 | 700 -;6 a;60 -;6 a;60 -;6 a;60 -;6 t229,141;200 -;6 left;40 -;6 a;750 -;6 b;60 -;50 left;6 -;8 up;8 -;50 right;6 -;8 up;8 -;50 left;6 -;8 up;8 - | 2700 |
+
+# Lists paged through with the help open, one frame per entry
+list_weapons | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;6 up;40 -;6 up;40 -;6 up;40 -;6 a;60 -;6 y;100 -;102*(6 down;18 -) | 3760 | shots=1260-3730/24 crop=0,144,256,192 per=12
+list_gear_4 | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;4*(6 up;40 -);6 a;60 -;6 y;100 -;70*(6 down;18 -) | 3020 | shots=1306-3010/24 crop=0,144,256,192 per=12
+list_gear_5 | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;5*(6 up;40 -);6 a;60 -;6 y;100 -;70*(6 down;18 -) | 3066 | shots=1352-3056/24 crop=0,144,256,192 per=12
+list_gear_6 | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;6*(6 up;40 -);6 a;60 -;6 y;100 -;70*(6 down;18 -) | 3112 | shots=1398-3102/24 crop=0,144,256,192 per=12
+list_gear_7 | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;7*(6 up;40 -);6 a;60 -;6 y;100 -;70*(6 down;18 -) | 3158 | shots=1444-3148/24 crop=0,144,256,192 per=12
+list_gear_8 | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;8*(6 up;40 -);6 a;60 -;6 y;100 -;70*(6 down;18 -) | 3204 | shots=1490-3194/24 crop=0,144,256,192 per=12
+list_items | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;6 up;40 -;6 up;40 -;6 a;60 -;6 y;100 -;52*(6 down;18 -) | 2500 | shots=1210-2470/24 crop=0,144,256,192 per=12
+list_clothes | party | 200 -;6 x;60 -;6 down;30 -;6 a;200 -;6 up;40 -;6 a;60 -;6 y;100 -;72*(6 down;18 -) | 2930 | shots=1160-2900/24 crop=0,144,256,192 per=12

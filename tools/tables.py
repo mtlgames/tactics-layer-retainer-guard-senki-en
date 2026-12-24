@@ -27,6 +27,9 @@ TABLES = {
 # data/stage/stage*.dat: 16-byte developer label (S2, F1:..., not seen on screen), header, unit count at 0x25, then
 # 25-byte units, u8 object count, 15-byte objects. Units and objects start with a 12-byte name.
 STAGE_COUNT, STAGE_UNITS, STAGE_UNIT, STAGE_OBJECT, STAGE_NAME = 0x25, 0x26, 25, 15, 12
+# The goals to win and to lose: u8 kind, u8 unit number from 1 (more numbers follow). Kind 2 is "Defeat %s" and "%s retreats",
+# kind 4 to win "%s is next to the boulder", with the unit's name from this file.
+STAGE_GOALS = {0x18: (2, 4), 0x1D: (2,)}
 
 # One string per CRLF-ended line, addressed by line number.
 LISTS = ["data/namelist.dat", "data/namelist_enemy.dat"] + [f"data/msg/{n}.dat" for n in (
@@ -103,7 +106,8 @@ def fields(name, d):
         end = STAGE_UNITS + d[STAGE_COUNT] * STAGE_UNIT  # of the units; the object count is here
         if end + 1 + d[end] * STAGE_OBJECT != len(d):
             raise ValueError(f"{name}: objects do not end the file")
-        at = [(i, "name", STAGE_UNITS + i * STAGE_UNIT) for i in range(d[STAGE_COUNT])]
+        seen = {d[g + 1] - 1 for g, kinds in STAGE_GOALS.items() if d[g] in kinds}  # units the goals name on screen
+        at = [(i, "goal" if i in seen else "name", STAGE_UNITS + i * STAGE_UNIT) for i in range(d[STAGE_COUNT])]
         at += [(i, "object", end + 1 + i * STAGE_OBJECT) for i in range(d[end])]
         return [(-1, "label", 0, 0, d[:16])] + [(i, f, 0, o, d[o:o + STAGE_NAME]) for i, f, o in at]
     if not layout(name):

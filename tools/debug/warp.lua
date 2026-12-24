@@ -148,7 +148,20 @@ local function spec(name)
   end
 end
 
-local sc
+-- STATES=[[label=scene[+NAME:value,..] ...]], STATES_DIR=[[DIR/]]: no scene to look at, but a state of each one, DIR/<label>.dst,
+-- taken when it is up and before any key. From there the emulator plays without a script, many times faster (tools/tour.py).
+-- NAME:value sets an option for one scene (SETVARS, POKE, ALL; LATE is a POKE once the scene is up, only here). Cheats need the script and don't last.
+local sc, batch, titled
+local function nextState()
+  local item, rest = STATES:match("^(%S+)%s*(.*)$")
+  if not item then batch = nil; return false end
+  STATES = rest
+  local label, scene, opts = item:match("^([^=]+)=([%w_]+)%+?(.*)$")
+  batch, SCENE, SETVARS, POKE, LATE, ALL = label, scene, nil, nil, nil, nil
+  for k, v in opts:gmatch("(%u+):([^,]+)") do _G[k] = v:gsub("|", ",") end
+  return true
+end
+if STATES then nextState() end
 if SCENE and SCENE ~= "" then sc = spec(SCENE) or error("warp.lua: no scene " .. SCENE) end
 
 -- Party and bag. G_BAG: owned and equipped bytes for each weapon, armour, item, skill and cloth, in that order.
@@ -194,12 +207,16 @@ local function battle(m, age)
   end
 end
 
+local function pokes(g, list)
+  for at, hex in (list or ""):gmatch("(%x+)=(%x+)") do
+    for j = 0, #hex / 2 - 1 do w8(g + tonumber(at, 16) + j, tonumber(hex:sub(j * 2 + 1, j * 2 + 2), 16)) end
+  end
+end
+
 local function apply(g, m)
   if ALL or sc.all then all(g) end
   for i, v in (SETVARS or sc.vars or ""):gmatch("(%d+)=(%d+)") do w8(g + G_VAR + i, tonumber(v)) end
-  for at, hex in (POKE or ""):gmatch("(%x+)=(%x+)") do
-    for j = 0, #hex / 2 - 1 do w8(g + tonumber(at, 16) + j, tonumber(hex:sub(j * 2 + 1, j * 2 + 2), 16)) end
-  end
+  pokes(g, POKE)
   if sc.scn then w32(g + G_SCN, sc.scn) end
   if sc.stage then w8(g + G_STAGE, sc.stage) end
   if sc.contest then w16(g + G_CONTEST, sc.contest) end
@@ -220,6 +237,7 @@ local function where(a, g, m)
 end
 
 local function press(keys)
+  if batch then return end
   for step in keys:gmatch("[^;]+") do
     local n, k = step:match("^%s*(%d+)%s+(%S+)%s*$")
     if n then L.press(k, tonumber(n)) elseif step:match("%S") then error("warp.lua: bad key step '" .. step .. "'") end
@@ -243,11 +261,29 @@ local dumps = {}
 for f in (DUMPS or ""):gmatch("%d+") do dumps[tonumber(f)] = true end
 
 local PROOFS = SCENE_FLAG and SCENE and dofile(ROOT .. "tools/debug/proofs.lua") or {} -- more words per menu scene
-local phase, t0, lastOk = "boot", 0
+local phase, t0, late, lastOk = "boot", 0, 0
 L.on_frame(function(n)
   local g, m = r32(G_PTR), r32(M_PTR)
   if not ptr(g) or not ptr(m) then return end
   local cur, nxt = r32(m + M_CUR), r32(m + M_NEXT)
+  if batch and phase == "scene" then -- up since the last frame
+    pokes(g, LATE)
+    L.save_state(STATES_DIR .. batch .. ".dst")
+    L.log("STATE " .. batch .. " " .. (n - late) .. " " .. (sc.keys or "")) -- the frame it would be from a cold boot
+    if nextState() then
+      sc = spec(SCENE) or error("warp.lua: no scene " .. SCENE)
+      phase, t0, late = "boot", n, n - titled
+      L.load_state(STATES_DIR .. "title.dst")
+    else
+      L.stop()
+      phase = "end"
+    end
+    return
+  end
+  if batch and phase == "boot" and cur == TITLE and nxt == 0 and not titled then
+    titled = n
+    L.save_state(STATES_DIR .. "title.dst")
+  end
   if sc and phase == "boot" and cur == TITLE and nxt == 0 then
     phase, t0 = "title", n
     if sc.title then

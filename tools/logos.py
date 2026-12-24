@@ -17,6 +17,7 @@ def strip(n):
 def title(c, name, env):
     c.heal((15, 77, 85, 87), near=[(74, 148, 214, 110)])
     c.heal((66, 118, 184, 136), near=[(66, 74, 148, 130)])
+    c.text("TACTICS LAYER", 50, 82, 6, w=64, font="round", fill=(74, 165, 239), strokes=[(1.2, (90, 41, 33))])
     c.text("Litina Guard Senki", 124, 127, 9, w=112, fill=(57, 49, 123), strokes=[(1.3, (255, 239, 247))])
 
 
@@ -28,9 +29,9 @@ SLATE = (24, 74, 74)
 @board(1)
 def _(c, name, env):
     c.clear([(0, 8), (90, 8), (90, 24), (76, 25), (0, 33)])
-    c.fill(SLATE, [(4, 35), (76, 27), (91, 27), (91, 37), (151, 37), (150, 82), (118, 82), (104, 79), (99, 76), (83, 76), (66, 79),
-                   (42, 83), (14, 86)])
-    c.heal((4, 74, 82, 89), (100, 74, 156, 89), near=[(140, 214, 255, 100)])
+    # down to the ledge, around the books on it
+    c.fill(SLATE, [(4, 35), (40, 29), (90, 26), (91, 37), (152, 37), (150, 78), (148, 88), (135, 87), (120, 85), (105, 83), (99, 83),
+                   (99, 77), (82, 77), (82, 83), (70, 83), (55, 83), (40, 85), (25, 87), (13, 89), (10, 75)])
     c.line((99, 107, 115), [(2, 34), (40, 28), (90, 25)])
     c.line((181, 198, 198), [(2, 35), (40, 29), (90, 26)])
     c.text("Class 2-B", 46, 37, 11, w=66, font="wave", fill=CHALK, strokes=[(1, (49, 115, 189))], turn=6)
@@ -51,6 +52,7 @@ GOLD, BROWN = [(255, 247, 148), (239, 206, 66)], (140, 49, 33)
 
 @board(2)
 def _(c, name, env):
+    c.clear((129, 50, 142, 60), (9, 74, 15, 82))
     c.heal((14, 36, 76, 56), (12, 54, 140, 96))
     c.text("Onee-sama", 56, 49, 15, w=94, font="wave", fill=GOLD, strokes=[(2, BROWN)], turn=3)
     c.text("Battle", 78, 77, 29, w=112, font="wave", fill=GOLD, strokes=[(2.5, BROWN)], turn=4)
@@ -70,7 +72,7 @@ FIRE, DEEP, DUSK = [(198, 49, 33), (255, 140, 82)], [(49, 74, 206), (165, 173, 2
 @board(3)
 def _(c, name, env):
     c.clear((2, 58, 35, 71))
-    c.heal([(4, 32), (110, 32), (110, 58), (90, 69), (36, 69), (4, 58)], [(70, 67), (100, 57), (126, 57), (144, 62), (144, 101), (68, 101)])
+    c.heal((66, 27, 81, 40), [(4, 32), (110, 32), (110, 58), (90, 69), (36, 69), (4, 58)], [(70, 67), (100, 57), (126, 57), (144, 62), (144, 101), (68, 101)])
     c.text("Curvy", 54, 47, 22, w=94, font="wave", fill=FIRE, strokes=[(3, DUSK), (1.8, WHITE)], turn=3)
     c.text("Slim", 106, 82, 23, w=66, font="wave", fill=DEEP, strokes=[(3, DUSK), (1.8, WHITE)], turn=3)
 
@@ -110,6 +112,7 @@ def breeze(n, word, fill, rim, edge, width, right=142, left=12, thing=None):
 
     @strip(n)
     def _(c, name, env):
+        c.heal((left - 6, 1, left + 3, 31), near=[(*k, 60) for k in (*fill, edge)], solid=True)  # ends of strokes
         c.heal((left + 2, 1, 77, 31), solid=True)
         c.text(word, 44, 9, 10, w=min(58, width * 0.62), font="wave", fill=fill, strokes=[(1.4, rim)])
         c.text("Breeze", 49, 22, 10, w=56, font="wave", fill=fill, strokes=[(1.4, rim)])
@@ -161,8 +164,7 @@ def _(c, name, env):
 @strip(11)
 def _(c, name, env):
     c.fill((41, 33, 24), (10, 7, 79, 24))
-    c.text("Gorgeous", 44, 11, 7, w=56, font="pixel", fill=(222, 156, 33), sharp=True)
-    c.text("Show", 44, 20, 7, w=28, font="pixel", fill=(222, 156, 33), sharp=True)
+    c.text("Gorgeous Show", 44, 15, 10, w=64, font="narrow", fill=(222, 156, 33))
 
 
 # 12 Charm Queen
@@ -212,8 +214,8 @@ def _(c, name, env):
 @strip(14)
 def _(c, name, env):
     c.column((47, 1, 111, 31), 112)
-    c.disc(ORANGE, 27, 15.5, 14.5)
-    c.fill(ORANGE, (14, 3, 40, 6))
+    c.disc((247, 115, 49), 27, 15.5, 16.6)
+    c.px[[0, -1]] = c.jp[[0, -1]]  # the frame
     c.text("Miss", 27, 16, 10, w=23, font="wave", fill=WHITE, strokes=[(1.2, BLACK)], turn=6)
     c.text("Gamerssu", 80, 15, 12, w=58, font="wave", fill=WHITE, strokes=[(1.2, BLACK)])
 
@@ -301,7 +303,8 @@ def _(c, name, env):
 
 @strip(18)
 def _(c, name, env):
-    c.heal((6, 2, 104, 30), solid=True)
+    c.column((3, 1, 84, 31), 2)
+    c.heal((78, 1, 104, 31), solid=True)
     c.text("Man's Dream", 55, 17, 15, w=92, font="brush", fill=BLOOD, strokes=[(1.4, SAND)], turn=2)
 
 
@@ -317,7 +320,7 @@ def _(c, name, env):
 
 @strip(19)
 def _(c, name, env):
-    c.heal((4, 5, 84, 28), solid=True)
+    c.column((3, 1, 84, 31), 2)
     c.text("EDF Entry Exam", 44, 16, 15, w=76, font="narrow", fill=WHITE, strokes=[(1.3, (41, 41, 49))])
 
 

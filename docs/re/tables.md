@@ -39,6 +39,9 @@ the string pool (engine.md); the record keeps its size.
   `S18-石柱`) and stay out of the script (`LABELS` in `tools/script.py`). They are in RAM during a battle, but no plate or text
   showed one: cursor sweeps over stages 0, 13, 36, 41 and 50, and 75 menu scenes. With the object of stage 36 loaded, a read
   watch on its name saw no read. `characterdata` rests on the scenes alone.
+- The exception: the units a stage's goals name (`Defeat %s`, `%s retreats`). The goals stand in the header, to win at 0x18, to
+  lose at 0x1d: u8 kind (line of `msgMission`), u8 unit number from 1. These 31 names are `stage.goal` in the script
+  (`STAGE_GOALS` in `tools/tables.py`). Found by the phase 8 sheets: "Defeat ガラーシャ".
 - The play data takes its names from `Playdata_Chara`, the kana one (`.short`) in the list and on the plate. No screen was seen
   to draw the full name; it stays in the script because it gives the characters' real names.
 - `data/msg/msgWiFi.dat` has no path to it in any code module: never loaded, not in the script.
@@ -46,6 +49,9 @@ the string pool (engine.md); the record keeps its size.
 ## Line lists (`namelist`, `namelist_enemy`, 18 files in `data/msg/`)
 CRLF-separated Shift-JIS, addressed by line number: never add or drop a line. Some hold `%s` and `%d`, and `msgDialog` has
 bare 0x0A bytes as line breaks inside an entry. `namelist` is read as 142 lines into 21-byte slots (`0201f568`).
+Most lists are copied line by line by `0201dc78` (r0 to, r1 size with the NUL, r2 from), which cuts what does not fit. Sizes by
+file, from its 25 callers: `LIST_BYTES` in `tools/script.py`. The build sends longer lines to the string pool (engine.md). The
+original itself loses the last character of `msgDialog` line 6.
 `prologue.dat` has no final CRLF.
 
 ## Strings in code

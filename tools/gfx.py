@@ -19,8 +19,10 @@ gfx/labels.tsv, tab-separated, `#` comments:
             repeated, `r4488` one colour a row, `-` nothing. `225=429+12/p50:5` takes the columns from other sprites
             (cell=tiles) of the original, `225=429+12/s` the same area of them
     style   see STYLES
-    font    big, bold, small, tiny, or several (big/bold): the first that fits. sign, day: gfx/signs.txt
-    align   l, c, r: which edge of the old word stays (new), or where in the area; with an offset: l+2, c-1
+    font    big, bold, small, tiny, or several (big/bold): the first that fits. sign, day: gfx/signs.txt. stamp: two lines on a
+            square button (tools/stamp.py)
+    align   l, c, r: which edge of the old word stays (new), or where in the area; with an offset: l+2, c-1. m16: the middle of
+            the word is column 16 of the cell (new)
     width   most pixels the word may take (new); - for an area
     text    the English; `|` starts a new line in an area; (none) takes the old word out and puts nothing in
 """
@@ -35,6 +37,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import nftr
 import nitro
+import stamp
 
 ROOT = Path(__file__).resolve().parents[1]
 LABELS = ROOT / "gfx" / "labels.tsv"
@@ -52,6 +55,12 @@ STYLES = {
     "world": (13, 11, 9), "forget": (None, 6, 11), "bubble": (2, 10, 5), "panel": (3, 8, 14), "icon": (None, 5, 5),
     "price": (None, 9, 9), "day": (None, 3, 3),
 }
+
+# menu boxes too narrow for the English: {cell to make: cell it is made from}, pixels, tiles of the ends, tiles of the middle.
+# The box beside the keyboard has the cells 195-198 too, and no room: the wide one takes the unused 199-202, which
+# engine.OV2_SITES makes the party screen show. 207-227 are its bars, those from 228 on the keyboard's
+WIDER = {"common/Common_Hensei": ({**{c + 4: c for c in range(195, 199)}, **{c: c for c in range(207, 228)}},
+                                  16, {192, 212}, {194, 198, 206})}
 
 
 class Font:
@@ -83,7 +92,7 @@ class Font:
 
 def fonts(fs):
     import engine
-    big, _ = engine.plate_letters(fs)
+    big = engine.plate_letters(fs)[0]
     out = {"big": Font(big, 5)}
     for name, file, size, heavy in (("bold", "font/Font12.NFTR", 12, True), ("small", "font/Font12.NFTR", 12, False),
                                     ("tiny", "font/Font10.NFTR", 10, False)):
@@ -92,7 +101,7 @@ def fonts(fs):
         for c in range(0x21, 0x7F):
             rows = ["."] + font.rows(c) + ["."]
             if heavy:
-                rows = ["".join("#" if "#" in (r + ".")[max(0, x - 1):x + 1] else "." for x in range(len(r) + 1)) for r in rows]
+                rows = nftr.thick(rows)
             w = max(map(len, rows))
             ink = {(x + 1, y) for y, r in enumerate(rows) for x, v in enumerate(r) if v == "#"}
             near = {(x + i, y + j) for x, y in ink for i in (-1, 0, 1) for j in (-1, 0, 1)}
@@ -241,6 +250,21 @@ class Bank:
             seen.add(t)
             self.put(o, pic[oy - y0:oy - y0 + oh, ox - x0:ox - x0 + ow])
 
+    def widen(self, cells, n, ends, middle):
+        """Menu boxes and their bars n pixels wider to the left: the left ends move, the first middle piece gets a copy."""
+        for c, source in cells.items():
+            objs, out = self.cells[source], []
+            first = {t: min(self.place(o)[0] for o in objs if self.place(o)[4] == t) for t in {self.place(o)[4] for o in objs}}
+            for o in objs:
+                x, _, _, _, t = self.place(o)
+                moved = [o[0], o[1] & ~511 | x - n & 511, o[2]]
+                if x == first[t] and t in ends:
+                    o = moved
+                if x == first[t] and t in middle:
+                    out.append(moved)  # in front: it covers the old left border
+                out.append(o)
+            self.cells[c] = out
+
     def release(self, cells, tiles):
         """Takes the word's sprites out of the cells. {cell: (ids of the sprites behind it, its attributes, ink box)}."""
         out = {}
@@ -296,7 +320,7 @@ class Bank:
             x += size[0]
         for c, (behind, like, (x0, y0, x1, y1)) in places.items():
             at = next((i for i, o in enumerate(self.cells[c]) if id(o) in behind), len(self.cells[c]))
-            left = {"l": x0, "c": (x0 + x1 - w) // 2, "r": x1 - w}[align] + shift
+            left = {"l": x0, "c": (x0 + x1 - w) // 2, "r": x1 - w, "m": -(w // 2)}[align] + shift
             up = (y0 + y1 - caps) // 2 - (top - first)
             objs = []
             for x, o in parts:
@@ -387,6 +411,8 @@ def edits(fs, only=None):
     for name, rows in by_file.items():
         pic, cer = names_of(fs, name)
         bank = Bank(fs[pic], fs[cer])
+        if name in WIDER:
+            bank.widen(*WIDER[name])
         for r in rows:  # first take out every old word, so the new ones find room
             try:
                 r["places"] = bank.release(numbers(r["cells"]), tile_set(r["tiles"])) if r["how"] == "new" else None
@@ -404,8 +430,8 @@ def edits(fs, only=None):
 
 
 def draw(bank, r, all_fonts):
-    m = re.fullmatch(r"([lcr])([+-]\d+)?", r["align"])
-    align, shift = m[1], int(m[2] or 0)
+    m = re.fullmatch(r"([lcr])([+-]\d+)?|(m)(\d+)", r["align"])
+    align, shift = m[1] or m[3], int(m[2] or m[4] or 0)
     nothing = r["text"] == "(none)"
     if r["how"] == "new":
         if nothing:
@@ -418,6 +444,9 @@ def draw(bank, r, all_fonts):
     def image_of(w, h):
         if nothing:
             return np.zeros((1, 1), np.uint8), 0
+        if r["font"] == "stamp":
+            x, y = area[:2]
+            return (stamp.draw(all_fonts["small"], r["text"])[y:y + h, x:x + w] * STYLES[r["style"]][2]).astype(np.uint8), 0
         font = pick(all_fonts, r["font"], r["text"], w, r["style"])
         lines = [paint(font, t, r["style"]) for t in r["text"].split("|")]
         step = font.caps + 4

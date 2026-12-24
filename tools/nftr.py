@@ -119,6 +119,11 @@ def trim(rows):
     return [r[min(ink):] for r in rows], max(ink) - min(ink) + 1
 
 
+def thick(rows):
+    """The rows of a letter with every stroke one pixel wider."""
+    return ["".join("#" if "#" in (r + ".")[max(0, x - 1):x + 1] else "." for x in range(len(r) + 1)) for r in rows]
+
+
 def english(data, size):
     f = Font(data)
     own = art(ART)[str(size)]

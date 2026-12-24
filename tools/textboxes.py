@@ -31,7 +31,8 @@ VALUE = re.compile(r"%[-+0-9.]*[a-zA-Z]")
 # Widest value the game puts in, in pixels of Font12. The hero has 8 letters and the team 10, counted at 6 pixels a letter:
 # a name of eight Ws would still run over. A unit's or item's name: the widest line its own box allows.
 HERO, TEAM, NAME, NUMBER = 48, 60, 82, 18
-VALUE_FROM = {"msgStatus.effect": "msgPursuit1", "msgStatus.special": "msgPursuit2", "msgStatus.shape": "msgRange"}  # %s here
+VALUE_FROM = {"msgStatus.effect": "msgPursuit1", "msgStatus.special": "msgPursuit2", "msgStatus.shape": "msgRange",
+              "msgMission": "stage.goal"}  # %s here
 JP_OVER = {  # id: why its Japanese may be wider than the box. Seen in the original with view.py
     "arm9_0205d708": "ends in seven blanks",
     "msgDialog_006": "fills the band to the edges of the screen",

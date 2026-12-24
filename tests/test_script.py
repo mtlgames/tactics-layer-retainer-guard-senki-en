@@ -10,6 +10,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import build
+import engine
 import script
 import tables
 import unpack
@@ -127,6 +128,33 @@ def test_a_changed_line_lands_and_the_rest_stays(rom, fs):
     got = {r["id"]: r["jp"] for rows in script.entries(new).values() for r in rows}
     want = {r["id"]: r["jp"] for rows in script.entries(rom).values() for r in rows}
     assert got == want | english
+
+
+def test_a_list_line_the_game_would_cut_goes_to_the_pool(rom, fs):
+    """0201dc78 cuts a line at its caller's size, 41 with the NUL for msgDialog. A %s line cannot go to the pool: refused."""
+    line = "Nintendo Wi-Fi Connection setup will start."
+    with pytest.raises(ValueError, match="at most 40"):
+        script.edits(rom, {"msgDialog_043": line})
+    got = script.edits(rom, {"msgDialog_043": line}, engine.Pool())["data/msg/msgDialog.dat"].split(b"\r\n")
+    assert len(got[43]) == 3 and got[43][0] == engine.TOKEN
+    with pytest.raises(ValueError, match="format string"):
+        script.edits(rom, {"msgDialog_026": "%s" + "x" * 40}, engine.Pool())
+    jp = fs["data/msg/msgDialog.dat"].split(b"\r\n")
+    assert [i for i, x in enumerate(jp) if len(x) > script.LIST_BYTES["msgDialog"]] == [6]
+
+
+def test_dialogue_with_a_half_width_percent_sign_is_refused(rom):
+    """The dialogue renderer formats its text: "30% of" came out as "300f" in the viewer. The original's own line may keep its."""
+    with pytest.raises(ValueError, match="full-width"):
+        script.edits(rom, {"052_03_017": "about 30% of all"})
+    script.edits(rom, {"052_03_017": "about 30％ of all"})
+
+
+def test_a_line_has_room_for_the_longest_name(rom):
+    """64 bytes with the hero's name in hang the game. The name may have eight two-byte letters."""
+    script.edits(rom, {"103_13_072": "x" * 47 + "@un>"})
+    with pytest.raises(ValueError, match="hangs"):
+        script.edits(rom, {"103_13_072": "x" * 48 + "@un>"})
 
 
 def test_lines_that_cannot_go_in_are_all_named(rom):

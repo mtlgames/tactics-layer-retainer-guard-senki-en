@@ -14,13 +14,14 @@ import art
 import build
 import engine
 import gfx
+import marks
 import repack
 import script
 import unpack
 
 pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
 
-JAPANESE = re.compile(r"[\u3000-\u30ff\u4e00-\u9fff\uff00-\uffef]")
+JAPANESE = re.compile(r"[\u3000-\u30ff\u4e00-\u9fff\uff00-\uff04\uff06-\uffef]")  # not the full-width ％, which dialogue needs
 CODE = ("arm9", "ov0", "ov1", "ov2")
 TOKEN = re.compile("%c(.)(.)" % engine.TOKEN)
 
@@ -60,7 +61,7 @@ def test_only_the_files_we_edit_differ_and_all_of_them_do(old, new, strings):
     want = {s.src for s in strings[1] if script_of.get(s.id, ("", ""))[1] not in ("", script_of.get(s.id, ("", ""))[0])}
     want = want - set(CODE) - {"banner"} | set(build.FONTS)
     pictures = {n for r in gfx.labels() for n in gfx.names_of(fs, r["file"])[:2 if r["how"] == "new" else 1]}  # cells: only new sprites
-    pictures |= {art.Picture(fs, n).file for n in art.names()}
+    pictures |= {art.Picture(fs, n).file for n in art.names()} | set(marks.moves(fs))
     changed = {n for n in fs if fs[n] != fs_new[n]}
     assert sorted(changed - want - pictures) == []
     assert sorted((want | pictures) - changed) == []

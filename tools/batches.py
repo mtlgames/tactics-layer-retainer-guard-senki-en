@@ -123,8 +123,8 @@ def width_problems(entry, en):
     box, advance = measure()
     out = [m for _, m in textboxes.problems([{"id": entry["id"], "box": entry["box"], "en": en}], advance, "en", box)]
     if entry["box"] == "message":
-        out += [f"{len(line)} bytes with codes, a line holds {script.MESSAGE_BYTES}: {line}" for line in en.split(NEWLINE)
-                if len(line) > script.MESSAGE_BYTES]
+        out += [f"{script.shown_bytes(line)} bytes with codes and the longest name, a line holds {script.MESSAGE_BYTES}: {line}"
+                for line in en.split(NEWLINE) if script.shown_bytes(line) > script.MESSAGE_BYTES]
     return out
 
 
@@ -141,7 +141,8 @@ def wrap(entry, en):
         out = []
         for word in en.split(" "):
             joined = f"{out[-1]} {word}" if out else word
-            if out and width(joined, entry) <= limit and (entry["box"] != "message" or len(joined) <= script.MESSAGE_BYTES):
+            if out and width(joined, entry) <= limit and (entry["box"] != "message" or
+                                                         script.shown_bytes(joined) <= script.MESSAGE_BYTES):
                 out[-1] = joined
             elif out:
                 out.append(word)
@@ -176,8 +177,9 @@ def story(synopsis):
 
 
 def encodable(char):
-    """ASCII. @ starts a code: one left over after the codes are taken out would swallow text up to the next >."""
-    return " " <= char <= "~" and char != "@"
+    """ASCII, and the full-width ％ for dialogue, which goes through printf. @ starts a code: one left over after the codes are
+    taken out would swallow text up to the next >."""
+    return " " <= char <= "~" and char != "@" or char == "％"
 # ---- end of ADAPTER ----
 
 

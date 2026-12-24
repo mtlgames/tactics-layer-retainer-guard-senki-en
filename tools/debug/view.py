@@ -1,35 +1,49 @@
-"""view.py ID.. [--rom ROM] [--out DIR] [--shots] [--sheet]: show any script line in the game's own box, no playing.
+"""view.py ID.. [--rom ROM] [--out DIR] [--sheet]: show any script line in the game's own box, no playing.
 
-    python -X utf8 tools/debug/view.py 005_01_068 --shots        one line (scenario_event_command, as extracted)
-    python -X utf8 tools/debug/view.py 005 122 --shots           every message and choice of those scenarios
-    python -X utf8 tools/debug/view.py all                       the whole script (18,509 lines, about 0.9 M frames)
-    python -X utf8 tools/debug/view.py --file my.tsv --shots     your own text: id<TAB>line<TAB>line<TAB>line
+    python -X utf8 tools/debug/view.py 005_01_068            one line (scenario_event_command, as extracted)
+    python -X utf8 tools/debug/view.py 005 122 --sheet       every message and choice of those scenarios
+    python -X utf8 tools/debug/view.py all --sheet --check   the whole script (18,509 lines)
+    python -X utf8 tools/debug/view.py contest --sheet       what is said in contests (TALK): the same box and font, but questions,
+                                                             judges and lines are drawn at random, so no tour meets them all
+    python -X utf8 tools/debug/view.py --file my.tsv         your own text: id<TAB>line<TAB>line<TAB>line
 
-Each block of lines is one cold boot (tools/debug/view.lua), blocks run in parallel, a stalled emulator is killed and its
-block retried once. Story scenarios (0-119) go through the game's loader; battle scripts (120-193) and TYPED ones are
-read from the ROM and typed into the box of battle_01. A block whose shots show no box fails too. Exit 1 lists every id the game did not draw. DIR/<block>/log.txt has the TEXT lines
-textcover.py reads; with --shots the shots are DIR/<block>/<id>.png."""
+Messages: one cold boot (tools/debug/view.lua) types them, with their speaker, into the message objects of story scenario 2 and
+saves a state per block of 240 lines. Each block then runs from its state without a script, which draws only the frames that
+are shot: fifteen times faster. So battle scripts show up in the same box as the story. Choices go through the game's own
+loader, one boot per scenario. Shots: DIR/<block>/<id>.png.
+--check compares each message box with its line, glyph by glyph in the built font: the right line, whole, at its place. Exit 1
+lists every id that has no shot or does not match."""
 import argparse
+import hashlib
+import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
+from itertools import repeat
 from pathlib import Path
 
 import ndspy.rom
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import engine  # noqa: E402
 import tables  # noqa: E402
 import unpack  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
 sys.path.append(SCRIPTS)
-from pool import run_cmd, run_pool  # noqa: E402
+from pool import current, run_cmd, run_pool  # noqa: E402
 
-BLOCK = 120  # lines per cold boot
-STEP, BOOT = 48, 5000  # frames per line, at most this many before the first (a run ends itself after its last line)
+BLOCK = 240  # messages per state
+STEP = 48  # frames per message: A takes the last one away, A completes this one, the shot is on the last frame
+ROUTE = f"4 a;6 -;4 a;{STEP - 14} -"
+HOST = "story_002"  # the scenario with the most message objects (845)
 BATTLES = 120  # the first battle script
-TYPED = (70, 110)  # story scripts with no picture of their own (the town calls them): typed in like the battle scripts
-HOST = {0: "story_000", 82: "story_082_03"}  # where the first event with a line doesn't open its own picture
+TYPED = (70, 110)  # story scripts with no picture of their own: the town calls them
+HOSTS = {0: "story_000", 82: "story_082_03"}  # choices: where the first event with a line doesn't open its own picture
 SKIP = "0=102"  # the progress variable that makes scenario 0 ask its only question, whether to skip chapter 1
+TALK = ("contestdata.intro", "judge.intro", "judge.comment", "msgJudge", "questiondata.question", "questiondata.answer1",
+        "questiondata.answer2", "questiondata.answer3")
+WAIT = 2400 # seconds a run may queue for one of the machine's emulator slots (emu.py) and then run
 
 
 def script(rom):
@@ -43,118 +57,191 @@ def script(rom):
     return out
 
 
+def arguments(rom):
+    """{message id: (arguments of the speaker command before it, arguments of the message)}, both in hex."""
+    out = {}
+    for name, d in unpack.files(rom).items():
+        if name.startswith("scenario/scenario"):
+            for e, (_, cmds) in enumerate(tables.scenario(d)):
+                who = b""
+                for c, (op, _, a) in enumerate(cmds):
+                    who = a if op == 4 else who
+                    if op == 1:
+                        out[f"{name[-7:-4]}_{e:02d}_{c:03d}"] = who.hex(), a[1].hex()
+    return out
+
+
 def host(n, ls):
     """The warp scene that shows scenario n's first line."""
-    return HOST.get(n) or f"story_{next(i for i, op, _ in ls if op == 1)[:6]}"
+    return HOSTS.get(n) or f"story_{next(i for i, op, _ in ls if op == 1)[:6]}"
 
 
-def blocks(lines, wanted):
-    """[(block name, scene, first, last, rows)]: rows are None for scenarios the game loads itself."""
-    out, typed = [], []
-    for n, ls in sorted(lines.items()):
-        hit = [i for i, l in enumerate(ls) if wanted(l[0])]
-        if n >= BATTLES or n in TYPED:
-            typed += [ls[i] for i in hit]
-            continue
-        while hit:
-            end = max(i for i in hit if i < hit[0] + (BLOCK if n else 1))  # 0: the question opens its answers by itself
-            out.append((ls[hit[0]][0], host(n, ls), hit[0], end, None, [ls[i][0] for i in hit if i <= end]))
-            hit = [i for i in hit if i > end]
-    for i in range(0, len(typed), BLOCK):
-        part = typed[i:i + BLOCK]
-        out.append((part[0][0], "battle_01", 0, len(part) - 1, part, [l[0] for l in part]))
-    return out
+def emu(rom, out, *args):
+    return [sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(rom), "--out", str(out), *map(str, args)]
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--file")
-    ap.add_argument("--rom", default=str(unpack.ROM))
+    ap.add_argument("--rom", default=str(ROOT / "build/tactics-layer_en.nds"))
     ap.add_argument("--out", default=str(ROOT / "work/qa/view"))
-    ap.add_argument("--shots", action="store_true")
-    ap.add_argument("--sheet", action="store_true", help="contact sheets of the bottom screens, DIR/<block>.png")
+    ap.add_argument("--sheet", action="store_true", help="contact sheets of the boxes, DIR/sheets/<first id>.png")
+    ap.add_argument("--check", action="store_true", help="compare every message box with its line")
+    ap.add_argument("--resume", action="store_true", help="skip blocks that passed with the same text, fonts and code")
+    ap.add_argument("--workers", type=int, default=5)
     a = ap.parse_args()
+    rom = ndspy.rom.NintendoDSRom(Path(a.rom).read_bytes())
+    asks = {}
     if a.file:
         rows = [l.split("\t") for l in Path(a.file).read_text(encoding="utf-8").splitlines() if l.strip()]
-        lines = {BATTLES: [(r[0], 1, [x.encode("cp932") for x in (r[1:] + ["", ""])[:3]]) for r in rows]}
-        todo = blocks(lines, lambda i: True)
+        talk = [(r[0], [x.encode("cp932") for x in (r[1:] + ["", ""])[:3]], "", "") for r in rows]
+    elif a.ids == ["contest"]:
+        import script as text
+        rows = [r for rows in text.load().values() for r in rows if r["en"] and r["box"] in TALK]
+        talk = [(r["id"], [x.replace("%s", "Reinaria").encode("cp932") for x in (r["en"].split(text.NL) + ["", ""])[:3]], "", "")
+                for r in rows]
     else:
-        lines = script(ndspy.rom.NintendoDSRom(Path(a.rom).read_bytes()))
         if not a.ids:
             ap.error("give ids, scenario numbers, all, or --file")
-        todo = blocks(lines, lambda i: "all" in a.ids or any(i == w or i.startswith(w + "_") for w in a.ids))
-    long = [(i, len(x)) for ls in lines.values() for i, _, t in ls for x in t if len(x) > 63]
-    if long:
+        lines, args = script(rom), arguments(rom)
+        wanted = [(n, *l) for n, ls in sorted(lines.items()) for l in ls
+                  if "all" in a.ids or any(l[0] == w or l[0].startswith(w + "_") for w in a.ids)]
+        talk = [(i, t, *args[i]) for _, i, op, t in wanted if op == 1]
+        for n, i, op, _ in wanted:
+            if op == 2:
+                asks.setdefault(f"choice_{n:03d}", (host(n, lines[n]), []))[1].append(i)
+    if long := [(i, len(x)) for i, t, *_ in talk for x in t if len(x) > 63]:
         sys.exit(f"over 63 bytes, the game cuts them: {long[:20]}")
-    if not todo:
+    if not talk and not asks:
         sys.exit("no such line")
-    jobs = {b[0]: b for b in todo}
+    blocks = {talk[i][0]: talk[i:i + BLOCK] for i in range(0, len(talk), BLOCK)}
     out = Path(a.out).resolve()
+    ids = {**{b: [r[0] for r in rows] for b, rows in blocks.items()}, **{c: v[1] for c, v in asks.items()}}
+    key = keys(rom, blocks, asks)
 
-    def run(name):
-        _, scene, lo, hi, rows, ids = jobs[name]
-        d = out / name
-        d.mkdir(parents=True, exist_ok=True)
-        for f in [*d.glob("*.png"), d / "log.txt"]:
+    fresh = [b for b in ids if not (a.resume and current(out / b / "done", key[b]))]
+    for b in fresh:
+        (out / b).mkdir(parents=True, exist_ok=True)
+        for f in [*(out / b).glob("*.png"), out / b / "done"]:
             f.unlink(missing_ok=True)
-        frames = BOOT + STEP * (hi - lo + 1)
-        cmd = [sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), a.rom, "--out", str(d), "--frames", str(frames),
-               "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE=[[{scene}]]",
-               "--script", str(ROOT / "tools/debug/view.lua"), "--var", "VIEW=1", "--timeout", "120"]
-        if rows:
-            t = d / "lines.tsv"
-            t.write_text("".join("\t".join([i, *(x.hex() for x in ls)]) + "\n" for i, _, ls in rows), encoding="utf-8")
-            cmd += ["--var", f"VIEW_FILE=[[{t}]]"]
-        else:
-            cmd += ["--var", f"VIEW_FROM={lo}", "--var", f"VIEW_TO={hi}"]
-        if scene == "story_000":
-            cmd += ["--var", f"SETVARS=[[{SKIP}]]"]
-        if a.shots or a.sheet:
-            cmd += ["--var", "VIEW_SHOTS=1"]
-        rc = run_cmd(cmd, d / "emu.log", 130)
-        return rc or (1 if set(ids) - drawn(d) or blank(d) else 0)
+    if todo := [b for b in fresh if b in blocks]:
+        prep = out / "states"
+        prep.mkdir(exist_ok=True)
+        for b in todo:
+            (prep / f"{b}.dst").unlink(missing_ok=True)
+            (prep / f"{b}.tsv").write_text("".join("\t".join([i, *(x.hex() for x in t), who, kind]) + "\n" for i, t, who, kind in
+                                                   blocks[b]), encoding="utf-8")
+        rc = run_cmd(emu(a.rom, prep, "--frames", 3000, "--script", ROOT / "tools/debug/warp.lua", "--var", f"SCENE=[[{HOST}]]",
+                         "--script", ROOT / "tools/debug/view.lua", "--var", f"VIEW_STATES=[[{' '.join(todo)}]]", "--var",
+                         f"VIEW_DIR=[[{prep.as_posix()}/]]", "--timeout", 600), prep / "emu.log", WAIT)
+        if rc or not all((prep / f"{b}.dst").exists() for b in todo):
+            sys.exit(f"no states (exit {rc}): {prep / 'emu.log'}")
 
-    res = run_pool(list(jobs), run, workers=10, cost=lambda n: jobs[n][3] - jobs[n][2])
-    want = [i for b in todo for i in b[5]]
-    got = set().union(*(drawn(out / n) for n in jobs))
-    miss = [i for i in want if i not in got]
-    print(f"{len(want) - len(miss)}/{len(want)} lines drawn, {len(jobs)} blocks -> {out}")
-    for n, r in res.items():
-        if r not in ("ok", "skipped"):
-            print("BLOCK", n, r)
+    def run(b):
+        d = out / b
+        if b in asks:
+            rc = run_cmd(emu(a.rom, d, "--frames", 8000, "--script", ROOT / "tools/debug/warp.lua", "--var",
+                             f"SCENE=[[{asks[b][0]}]]", "--script", ROOT / "tools/debug/view.lua", "--var", "VIEW=1", "--var",
+                             "VIEW_SHOTS=1", "--var", f"VIEW_ONLY=[[{' '.join(ids[b])}]]", "--timeout", 400,
+                             *(["--var", f"SETVARS=[[{SKIP}]]"] if asks[b][0] == "story_000" else [])), d / "emu.log", WAIT)
+        else:
+            n = len(ids[b])
+            rc = run_cmd(emu(a.rom, d, "--state-in", out / "states" / f"{b}.dst", "--route-str", ";".join([ROUTE] * n), "--frames",
+                             n * STEP, "--shot-every", STEP, "--timeout", 300), d / "emu.log", WAIT)
+            for k, i in enumerate(ids[b], 1):
+                if (f := d / f"f{k * STEP:06d}.png").exists():
+                    f.replace(d / f"{i}.png")
+            (out / "states" / f"{b}.dst").unlink(missing_ok=rc != 0)
+        return rc or int(any(not (d / f"{i}.png").exists() for i in ids[b]) or bool(blank(d, ids[b])))
+
+    res = run_pool(fresh, run, workers=a.workers, retries=0, cost=lambda b: len(ids[b]), key=key.get,
+                   marker=lambda b: out / b / "done")
+    miss = [i for b in ids for i in ids[b] if not (out / b / f"{i}.png").exists()]
+    with ProcessPoolExecutor(6) as ex:
+        dark = [i for found in ex.map(blank, [out / b for b in ids], ids.values()) for i in found]
+    total = sum(map(len, ids.values()))
+    print(f"{total - len(miss)}/{total} lines shot, {len(ids)} blocks -> {out}")
+    print("\n".join(f"BLOCK {b} {r}" for b, r in res.items() if r not in ("ok", "skipped")), end="")
     if miss:
         print("MISSED", len(miss), " ".join(miss[:40]))
-    dark = [i for n in jobs for i in blank(out / n)]
     if dark:
         print("NO BOX ON SCREEN", " ".join(dark[:40]))
+    wrong = {}
+    if a.check:
+        import glyphs
+        wrong = glyphs.check(rom, [(out / b / f"{r[0]}.png", r) for b, rows in blocks.items() for r in rows])
+        print(f"{len(talk) - len(wrong)}/{len(talk)} boxes match their line")
+        (out / "mismatch.tsv").write_text("".join(f"{i}\t{why}\n" for i, why in wrong.items()), encoding="utf-8")
+        for i, why in list(wrong.items())[:40]:
+            print("MISMATCH", i, why)
     if a.sheet:
-        sheets(out, jobs)
-    return 1 if miss or dark else 0
+        choices = set().union(*(v[1] for v in asks.values())) if asks else set()
+        (out / "sheets").mkdir(exist_ok=True)
+        with ProcessPoolExecutor(6) as ex:
+            list(ex.map(sheets, repeat(out), ids, ids.values(), repeat(choices)))
+    return int(bool(miss or dark or wrong))
 
 
-def blank(d):
-    """Shots without a message box: the game ran the line, but nothing shows it (a script that needs a scene around it)."""
+def blank(d, ids):
+    """Shots without a message box."""
     from PIL import Image
-    shots = [p for p in d.glob("*.png") if p.stem != "final"]
-    box = {p.stem: Image.open(p).convert("RGB").crop((0, 320, 256, 384)).getcolors(16384) for p in shots}
-    return [i for i, c in sorted(box.items()) if len(c) < 4] or ([] if shots else [f"{d.name}: no shot"])
+    box = {i: Image.open(p).convert("RGB").crop((0, 320, 256, 384)).getcolors(16384) for i in ids if (p := d / f"{i}.png").exists()}
+    return [i for i, c in box.items() if c and len(c) < 4]
 
 
-def drawn(d):
-    log = d / "log.txt"
-    return {l.split()[1] for l in log.read_text(errors="replace").splitlines() if l.startswith("TEXT ")} if log.exists() else set()
+def sheets(out, b, ids, choices):
+    """Contact sheets of a block at twice the size, each tile under its id: DIR/sheets/<first id>.png has the message boxes, 30 a
+    sheet, <first id>_choice.png the whole bottom screen of the choices, 12 a sheet."""
+    from PIL import Image, ImageDraw
+    for kind, box, cols, most in (("", (0, 312, 256, 384), 3, 30), ("_choice", (0, 192, 256, 384), 3, 12)):
+        have = [i for i in ids if (i in choices) == bool(kind) and (out / b / f"{i}.png").exists()]
+        w, h = 2 * (box[2] - box[0]), 2 * (box[3] - box[1])
+        for at in range(0, len(have), most):
+            part = have[at:at + most]
+            sheet = Image.new("RGB", ((w + 4) * cols, (h + 14) * ((len(part) + cols - 1) // cols)), "#402")
+            draw = ImageDraw.Draw(sheet)
+            for k, i in enumerate(part):
+                x, y = k % cols * (w + 4), k // cols * (h + 14)
+                draw.text((x + 2, y + 1), i, fill="white")
+                im = Image.open(out / b / f"{i}.png").convert("RGB").crop(box)
+                sheet.paste(im.resize((w, h), Image.NEAREST), (x, y + 13))
+            sheet.save(out / "sheets" / f"{part[0]}{kind}.png")
 
 
-def sheets(out, jobs, cols=4):
-    from PIL import Image
-    for n, b in jobs.items():
-        ims = [Image.open(p).convert("RGB").crop((0, 192, 256, 384)) for p in (out / n / f"{i}.png" for i in b[5]) if p.exists()]
-        if ims:
-            sheet = Image.new("RGB", (256 * cols, 192 * ((len(ims) + cols - 1) // cols)))
-            for k, im in enumerate(ims):
-                sheet.paste(im, (k % cols * 256, k // cols * 192))
-            sheet.save(out / f"{n}.png")
+def pool(rom):
+    """(address of the string pool's table, address of its first string, [string]) of a built ROM (engine.Pool). Found by a
+    string that is always in it; the table's entries point into the same section."""
+    s, k = next((x, k) for x in rom.loadArm9().sections if (k := x.data.find(b"Initializing the save data")) >= 0)
+    at = s.data.find((s.ramAddress + k).to_bytes(4, "little"))
+    while 0 < int.from_bytes(s.data[at - 4:at], "little") - s.ramAddress < len(s.data):
+        at -= 4
+    first = int.from_bytes(s.data[at:at + 4], "little") - s.ramAddress
+    ends = [int.from_bytes(s.data[p:p + 4], "little") - s.ramAddress for p in range(at, first, 4)]
+    return s.ramAddress + at, s.ramAddress + first, [bytes(s.data[o:s.data.index(0, o)]) for o in ends]
+
+
+def keys(rom, blocks, asks):
+    """{block: hash of what its shots depend on}: its own lines, the fonts, the plates' names, our code and the script that
+    shows it. The code comes from its sources: the built ARM9 also holds the string pool, which changes with every long name of
+    an item and never shows in dialogue."""
+    fs, strings = unpack.files(rom), pool(rom)[2]
+    base = hashlib.sha1(b"".join((ROOT / p).read_bytes() for p in ("asm/hooks.s", "tools/engine.py")))
+    for name in sorted(n for n in fs if n.startswith("font/")):
+        base.update(fs[name])
+    for name in sorted(n for n in fs if n.startswith("data/namelist")):
+        for line in fs[name].split(b"\r\n"):
+            if line[:1] == bytes((engine.TOKEN,)):
+                line = strings[(line[1] - 0x21) * 94 + line[2] - 0x21]
+            base.update(line + b"\n")
+    base.update((ROOT / "tools/debug/view.lua").read_bytes() + repr((STEP, ROUTE, HOST, HOSTS, SKIP)).encode())
+    out = {}
+    for b, what in {**blocks, **asks}.items():
+        h = base.copy()
+        h.update(repr(what).encode())
+        h.update(fs[f"scenario/scenario{b[-3:]}.dat"] if b in asks else b"")
+        out[b] = h.hexdigest()
+    return out
 
 
 if __name__ == "__main__":
