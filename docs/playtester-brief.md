@@ -17,11 +17,11 @@ and return the report.
 
 ## The loop
 ```sh
-python -X utf8 C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/play.py SESSION --rom build/tactics-layer_en.nds --wait 1350
-python -X utf8 C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/play.py SESSION --rom build/tactics-layer_en.nds --state work/playtest/starts/story_002.dst --wait 120
-python -X utf8 C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/play.py SESSION a
-python -X utf8 C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/play.py SESSION a a a a --gap 150 --every 60
-python -X utf8 C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/play.py SESSION --back 2
+python -X utf8 "$(python tools/skill.py)/scripts/play.py" SESSION --rom build/tactics-layer_en.nds --wait 1350
+python -X utf8 "$(python tools/skill.py)/scripts/play.py" SESSION --rom build/tactics-layer_en.nds --state work/playtest/starts/story_002.dst --wait 120
+python -X utf8 "$(python tools/skill.py)/scripts/play.py" SESSION a
+python -X utf8 "$(python tools/skill.py)/scripts/play.py" SESSION a a a a --gap 150 --every 60
+python -X utf8 "$(python tools/skill.py)/scripts/play.py" SESSION --back 2
 ```
 Each call prints one PNG path (or contact sheets first when `--every` is used). Read that PNG, then decide the next
 press. Never read a PNG in the same batch of tool calls as the command that makes it.

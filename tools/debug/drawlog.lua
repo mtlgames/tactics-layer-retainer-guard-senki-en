@@ -11,6 +11,16 @@ local r8, r32, reg = memory.readbyte, memory.readdword, memory.getregister
 local seen = {}
 local function s32(v) return v >= 0x80000000 and v - 0x100000000 or v end
 
+-- once per run, but every time under humanqa (L.event), so text drawn again counts as read again
+local function log(line)
+  if L.event then
+    L.event(line)
+  elseif not seen[line] then
+    seen[line] = true
+    L.log(line)
+  end
+end
+
 L.on_exec(0x0202595c, function()
   local at, sp, hex = reg("arm9.r1"), reg("arm9.r13"), {}
   if at < 0x01ff8000 or at >= 0x02800000 then return end
@@ -23,10 +33,7 @@ L.on_exec(0x0202595c, function()
   local caller = r32(sp + 0x128 - 0x24)
   if caller ~= 0x020258a4 then caller = r32(sp + 0x138 - 0x24) end
   local line = string.format("PLATE %08x %s", caller, table.concat(hex))
-  if #hex > 0 and not seen[line] then
-    seen[line] = true
-    L.log(line)
-  end
+  if #hex > 0 then log(line) end
 end)
 
 L.on_exec(0x02037bc4, function()
@@ -43,8 +50,5 @@ L.on_exec(0x02037bc4, function()
   local chars = r32(canvas)
   local line = string.format("DRAW %d %d %x %x %x %d %d %s", s32(reg("arm9.r1")), s32(reg("arm9.r2")), flags, r32(canvas + 4),
     r32(chars), r32(chars + 4), r32(chars + 8), table.concat(hex))
-  if not seen[line] then
-    seen[line] = true
-    L.log(line)
-  end
+  log(line)
 end)

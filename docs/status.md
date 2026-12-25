@@ -3,7 +3,7 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release: passed 2026-12-25: `python -X utf8 tools/release.py --version 1.0 --force` exits 0, producing verified
-  `release/TacticsLayer_EN_v1.0.zip` (`TacticsLayer_EN_v1.0.xdelta` + `README.txt`). Not published (`gh release create` not run).
+  `release/TacticsLayer_EN_v1.0.zip` (`TacticsLayer_EN_v1.0.xdelta` + `README.txt`). Published 2026-12-25 as GitHub release v1.0 (D34).
   The phase 6 check (`tools/review.py check`) reads the review reports and verdicts in `work/` (not in git);
   a clone without them has to run `tools/review.py batches` and `story` again. After any text change run `tools/review.py fixed`,
   and `story CHAPTER` for the chapters it names: chapters 24 and 25 hold all tables and take the longest.
@@ -60,7 +60,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     data) and wrote `release/TacticsLayer_EN_v1.0.zip` (SHA-1 `5f6f9071c1f03a2457fb1a1f3f10475fac421871`; patch SHA-1
     `19d6436b51f724ed1f4aa35343598f23e502676d`; patched ROM CRC32 `12812273`, SHA-1 `436d50d7ad201f630ecca2f7a81f2c9b1997622d`).
     `README.md` updated with base ROM hashes and final status; 4 verified screenshots added to `docs/screenshots/`.
-- **Next:** all 9 phases are complete. Ready for the user to playtest and publish `release/TacticsLayer_EN_v1.0.zip` if desired.
+- **Next:** all 9 phases are complete and v1.0 is out. Player reports come in as GitHub issues.
+- **Human QA:** the user played the opening on 2026-12-25 and filed no reports. To start a session, run
+  `python -X utf8 tools/textcov.py`, then the skill's `humanqa.py serve --orca --rom build/tactics-layer_en.nds` with
+  `--play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/drawlog.lua --play-arg=--hook=tools/debug/msglog.lua
+  --play-arg=--text-convert=tools/textcov.py:convert`: reports then name the script lines on screen.
 - **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`): the 947 KB of dialogue may grow by about
   a third. The build stops with an error when the image is too big. `script.edits` names every line that does not fit.
 - **For phase 6 and later:**
@@ -77,5 +81,3 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Waiting on the user:** nothing blocks.
   - Title spelling: the game's own location cards write リティナ as "Litina", so in-game text will use Litina (D9). Should the
     repo and README title change from "Ritina Guard Senki" to "Litina Guard Senki" as well? Until answered they stay.
-  - Not tried by hand: keyboard input in the emulator window (scripted input works). To check: open the DeSmuME.exe under
-    `tools/desmume/`, load the ROM, press Start on the title.
