@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 (QA in the emulator) passed 2026-12-25: `python -X utf8 tools/qa.py` exits 0
-  (9/9 parts passed). The phase 6 check (`tools/review.py check`) reads the review reports and verdicts in `work/` (not in git);
+- **Phase:** 9. Release: passed 2026-12-25: `python -X utf8 tools/release.py --version 1.0 --force` exits 0, producing verified
+  `release/TacticsLayer_EN_v1.0.zip` (`TacticsLayer_EN_v1.0.xdelta` + `README.txt`). Not published (`gh release create` not run).
+  The phase 6 check (`tools/review.py check`) reads the review reports and verdicts in `work/` (not in git);
   a clone without them has to run `tools/review.py batches` and `story` again. After any text change run `tools/review.py fixed`,
   and `story CHAPTER` for the chapters it names: chapters 24 and 25 hold all tables and take the longest.
 - **Done:**
@@ -47,9 +48,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`docs/text_unshown.tsv`): 30 full names of units in the play data for which no screen was found (the short names are shown;
     not proven that none exists), the rest unlisted contests, an empty battle record, the console's own menu title and "Ma". How to run it
     all again after a change: `docs/qa.md` (about an hour and a half, plus the review of the sheets that changed).
-- **Next, phase 9** (skill: `references/pipeline.md` §Release): `tools/release.py` from the skill's `assets/release.py`, the agent
-  playtest of every chapter (`references/emulator-qa.md` §Agent playtest), README with the ROM hashes, then the verified zip.
-  Do not publish it. A text change after this point needs `review.py fixed` and new shots: collect the fixes, then shoot once.
+  - Phase 9: all 20 main chapters (`ch01`–`ch20`), cold boot / Title / Options / Name Entry (custom name `Alex`) / Prologue /
+    Battle 1, Town / Shops (Gamerssu & Nogawa Laundry) / Save & Load roundtrip, Party / Equip / Bag / Sort / Team Name (`Ace`) /
+    Farewell, Contest (full Spring Breeze run), Side Stories A (21) & B (27), Stress-Save Continue (`WWWWWWWW` / `WWWWWWWWWW`),
+    and full Staff Roll / Credits through `FIN` were playtested turn by turn (`play.py`, 300 steps across 28 sessions on build
+    sha1 `436d50d7ad20`). All 3 report lines were verified against the original Japanese ROM and ruled in `docs/bugs.md`.
+    `tools/release.py --version 1.0 --force` passed every gate (build, 74 tests, smoke, `tools/check_jp.py`, all 4 `qa_gate`
+    manifests with 0 scenes to re-tour in `scope`, `cover.py`, `textboxes.py`, `docs/polish.md`, `README.md`, `debug_off`,
+    xdelta3 patch + clean re-apply + `patchaudit.py` with 1.8 MB carried / 1.3 MB patch and 0 original data) and wrote
+    `release/TacticsLayer_EN_v1.0.zip` (SHA-1 `7c3c832c74a67fa66b85ea8d2323d07f14caafb2`; patch SHA-1
+    `19d6436b51f724ed1f4aa35343598f23e502676d`; patched ROM CRC32 `12812273`, SHA-1 `436d50d7ad201f630ecca2f7a81f2c9b1997622d`).
+    `README.md` updated with base ROM hashes and final status; 4 verified screenshots added to `docs/screenshots/`.
+- **Next:** all 9 phases are complete. Ready for the user to playtest and publish `release/TacticsLayer_EN_v1.0.zip` if desired.
 - **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`): the 947 KB of dialogue may grow by about
   a third. The build stops with an error when the image is too big. `script.edits` names every line that does not fit.
 - **For phase 6 and later:**

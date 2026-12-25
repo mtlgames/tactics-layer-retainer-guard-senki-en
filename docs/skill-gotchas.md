@@ -77,3 +77,4 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
 - `platform-nds.md`: a name plate can have room on the screen and none in VRAM: the next sprite's tiles start behind it.
 - `pipeline.md` Extract: names that look like developers' labels in map files can be drawn after all, by a goal text's `%s`.
 - `platform-nds.md`: fit the rows and columns a scaled sprite drops to a real shot, pixel by pixel; a formula was off by one (20, not 19).
+- `pipeline.md` Release: put `--force` in `docs/status.json`'s phase 9 check (`tools/release.py --version X.Y --force`) so a harness re-running the check after a passing release does not fail on existing files in `release/`.
