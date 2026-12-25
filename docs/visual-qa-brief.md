@@ -53,9 +53,12 @@ Not a defect, `ok`:
 - honorifics (-san, -neesama, -neechan) and "~", which are wanted; a sentence that goes on in the next box ("...");
 - the short costume names Space Murasame, Space Masamune and Earth Defenders;
 - a line that ends early before the hero's or the team's name: the player may enter a longer one, up to eight letters;
-- a portrait that belongs to someone else than the plate says, or an empty plate, in these lines of the original: 002_03_073,
-  016_06_174, 018_05_071 to 018_05_092, 019_03_183 to 019_03_207, 020_01_272, 020_01_296, 029_02_008, 052_09_029, 059_04_018,
-  103_09_053, 119_07_034, 119_14_020;
+- a portrait that belongs to someone else than the plate says (or a generic NPC portrait shared across minor characters), or an
+  empty plate, in these lines of the original: 002_03_073, 016_06_174, 018_05_071 to 018_05_092, 019_03_183 to 019_03_207,
+  020_01_272, 020_01_296, 029_01_108, 029_02_008, 029_02_015, 029_02_019, 052_09_029, 059_04_018, 083_03_008, 083_03_011,
+  103_09_053, 106_01_016, 119_07_034, 119_14_020;
+- in 001_02_145 (dialogue), the blue tremble mark (`@i18>`, mes_efe_18) at the far left edge of the portrait, partly off-screen:
+  the original animation alternates between the portrait's top right and far left edge;
 - short tails: in the game's font "p" and "q" go one pixel below the line, "g" and "y" up to three. Not cut, in any row: a
   tool has compared every letter of these boxes with the font, pixel by pixel;
 - "p", "q", "g" and "y" that stand on the line without any tail in the small font (help texts, lists, descriptions, prompts): capitals
@@ -63,8 +66,13 @@ Not a defect, `ok`:
 - a town map label that jumps in smaller or thinner than it stands later, with a column of pixels missing: a quarter of a second,
   the original's do the same;
 - "No Save Data" beside a name in the save slots of `sav_*`: these test saves are in episode 0, which no real save is; the empty slot
-  says "No data", as in the original;
+  says "No data", as in the original; in `sav_*` the "Actions Left" plate on the town map also has no number (variable 117 is 0
+  in these test saves, same as the original), the X menu ("Save / Load / Options") draws its labels a few frames before its brown
+  frame opens (e.g. f002920, same as the original), and the "original" tiles are black because the Japanese ROM cannot load saves
+  whose hero or team name is in half-width ASCII;
 - the row of brown marks along the lower (and upper) edge of the data pages: the painted edge of the paper;
+- in `names*` the tile namelist_001, a lone "s": the hero's place in the list, `%s`, which the game replaces with the player's name;
+- "MOV+1" and "JMP+1" without a space (skilldata_131, 132): the original's own text of two skills called "Unused";
 - "Electric Town" left of the middle of its place: the map ends at its right;
 - a last line with only the hero's name in it (Takumi, Takumi-kun, Takumi-senpai): the player may enter eight wide letters, and
   the line above has no room for those;

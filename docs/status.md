@@ -2,10 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 (insert, fit, check) passed 2026-12-24: `python -X utf8 tools/check.py`
-  exits 0. The phase 6 check (`tools/review.py check`) reads the review reports and verdicts in `work/` (not in git); a clone
-  without them has to run `tools/review.py batches` and `story` again. After any text change run `tools/review.py fixed`, and
-  `story CHAPTER` for the chapters it names: chapters 24 and 25 hold all tables and take the longest.
+- **Phase:** 9. Release: not started. Phase 8 (QA in the emulator) passed 2026-12-25: `python -X utf8 tools/qa.py` exits 0
+  (9/9 parts passed). The phase 6 check (`tools/review.py check`) reads the review reports and verdicts in `work/` (not in git);
+  a clone without them has to run `tools/review.py batches` and `story` again. After any text change run `tools/review.py fixed`,
+  and `story CHAPTER` for the chapters it names: chapters 24 and 25 hold all tables and take the longest.
 - **Done:**
   - Phase 0: repo, build, check, emulator.
   - Phase 1: notes in `docs/re/` (index: `docs/re/README.md`). Text is plain Shift-JIS in named files, the scenarios are
@@ -40,12 +40,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     changes only at listed places, every string reads back as its English, no Japanese is left in them. The costume name in the
     status header no longer runs under its icon (`docs/re/engine.md`; seen in party, battle and contest). "Actions Left" is
     right with its number (variable 117). The three short costume names stay (D21).
-- **Next, phase 8** (skill: `references/emulator-qa.md`):
-  1. Tour every scene of `tools/debug/scenes.tsv` and the dialogue in the game's box; sheets to the review agent
-     (`qa_gate.py`, `vqa.py`), then set the real command as the phase's check in `docs/status.json`.
-  2. The four stress saves (`tools/debug/save.py --cases`), `inkbox.py` for centred boxes, `textcover.py` for unseen strings.
-  3. Not seen yet: the costume labels of `common/Common_Title` (cells 308-, dark letters, still centred on the old word), and
-     `Stag Beetle 1 Arms` on an enemy's status screen (83 px, wider than the lists' 82 but it shows only there).
+  - Phase 8: `tools/qa.py` judges the shots, sheets and verdicts of the current build (about a minute; they are in `work/`, not in
+    git). All 18,509 dialogue and 635 contest lines were shot and stand in their box letter by letter, 871 screen runs passed
+    (English beside the original, four stress saves included), every enemy, skill, effect, episode title and message was shown
+    (`cycle.py`, `swap.py`). `cover.py`: 22,272 strings seen, 41 waived, never seen on a screen
+    (`docs/text_unshown.tsv`): 30 full names of units in the play data for which no screen was found (the short names are shown;
+    not proven that none exists), the rest unlisted contests, an empty battle record, the console's own menu title and "Ma". How to run it
+    all again after a change: `docs/qa.md` (about an hour and a half, plus the review of the sheets that changed).
+- **Next, phase 9** (skill: `references/pipeline.md` §Release): `tools/release.py` from the skill's `assets/release.py`, the agent
+  playtest of every chapter (`references/emulator-qa.md` §Agent playtest), README with the ROM hashes, then the verified zip.
+  Do not publish it. A text change after this point needs `review.py fixed` and new shots: collect the fixes, then shoot once.
 - **Putting edits in:** longer files are fine, up to 309 KB in all (`docs/re/layout.md`): the 947 KB of dialogue may grow by about
   a third. The build stops with an error when the image is too big. `script.edits` names every line that does not fit.
 - **For phase 6 and later:**

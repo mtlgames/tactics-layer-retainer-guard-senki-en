@@ -70,7 +70,7 @@ def jobs():
         out[label] = j
     for n in sorted({s[6:9] for s in out if s.startswith("story_")}):  # each story scenario played on from its start
         out[f"play_{n}"] = dict(scene=f"story_{n}", keys="", frames=6000, extra=["--mash=24"], shots="700-5980/240", max=12)
-    for n in sorted(set(range(73)) - set(TALKS)):  # the page of a suspended battle: its stage number is changed before the save
+    for n in sorted(set(range(72)) - set(TALKS)):  # the page of a suspended battle: its stage number is changed before the save
         out[f"resume_{n:02d}"] = dict(scene="fight_resume", keys="", frames=5000, extra=[f"LATE=[[51c={n:02x}]]"],
                                       shots="4990-4990/1", max=1, crop="0,0,256,192", into="resume")
     return out
