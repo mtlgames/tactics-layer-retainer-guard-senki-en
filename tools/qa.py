@@ -22,9 +22,10 @@ from skill import SCRIPTS  # noqa: E402
 PY = [sys.executable, "-X", "utf8"]
 ROM = "build/tactics-layer_en.nds"
 GATE = [*PY, str(Path(SCRIPTS) / "qa_gate.py")]
-# manifest dir: dirs with sheets
-MANIFESTS = {"dlg": ["work/qa/dlg/sheets"], "tour": ["work/qa/tour/sheets"],
-             "tables": ["work/qa/contest/sheets", "work/qa/cycle/sheets", "work/qa/swap/sheets"]}
+MANIFEST = "work/qa/manifest.tsv"
+VERDICTS = "work/qa/verdicts"
+SHEET_DIRS = ["work/qa/tour/sheets", "work/qa/dlg/sheets",
+              "work/qa/contest/sheets", "work/qa/cycle/sheets", "work/qa/swap/sheets"]
 
 
 def run(cmd):
@@ -40,22 +41,15 @@ def same_build():
     return 0, "build/ is what the sources make"
 
 
-def manifest(n):
-    return f"work/qa/{n}/manifest.tsv"
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--init", action="store_true")
     a = ap.parse_args()
     if a.init:
-        bad = 0
-        for n, dirs in MANIFESTS.items():
-            (ROOT / manifest(n)).parent.mkdir(parents=True, exist_ok=True)
-            rc, text = run([*GATE, "init", manifest(n), *dirs, "--glob", "*.png", "--build", ROM])
-            print(f"{n}: {text[-300:]}")
-            bad |= rc
-        return bad
+        (ROOT / MANIFEST).parent.mkdir(parents=True, exist_ok=True)
+        rc, text = run([*GATE, "init", MANIFEST, *SHEET_DIRS, "--glob", "*.png", "--build", ROM])
+        print(f"sheets: {text[-300:]}")
+        return rc
     parts = {
         "build": same_build,
         "smoke": lambda: run([*PY, str(Path(SCRIPTS) / "emu.py"), ROM, "--out", "work/qa/smoke", "--route",
@@ -64,8 +58,7 @@ def main():
         "contest": lambda: run([*PY, "tools/debug/view.py", "contest", "--out", "work/qa/contest", "--check", "--resume"]),
         "cover": lambda: run([*PY, "tools/cover.py"]),
         "centre": lambda: run([*PY, "tools/centre.py"]),
-        **{f"sheets {n}": lambda n=n: run([*GATE, "check", manifest(n), f"work/qa/{n}/verdicts", "--polish", "docs/polish.md"])
-           for n in MANIFESTS}}
+        "sheets": lambda: run([*GATE, "check", MANIFEST, VERDICTS, "--polish", "docs/polish.md"])}
     bad = 0
     with ThreadPoolExecutor(4) as ex:
         for name, (rc, text) in zip(parts, ex.map(lambda f: f(), parts.values())):

@@ -53,10 +53,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Farewell, Contest (full Spring Breeze run), Side Stories A (21) & B (27), Stress-Save Continue (`WWWWWWWW` / `WWWWWWWWWW`),
     and full Staff Roll / Credits through `FIN` were playtested turn by turn (`play.py`, 300 steps across 28 sessions on build
     sha1 `436d50d7ad20`). All 3 report lines were verified against the original Japanese ROM and ruled in `docs/bugs.md`.
-    `tools/release.py --version 1.0 --force` passed every gate (build, 74 tests, smoke, `tools/check_jp.py`, all 4 `qa_gate`
-    manifests with 0 scenes to re-tour in `scope`, `cover.py`, `textboxes.py`, `docs/polish.md`, `README.md`, `debug_off`,
-    xdelta3 patch + clean re-apply + `patchaudit.py` with 1.8 MB carried / 1.3 MB patch and 0 original data) and wrote
-    `release/TacticsLayer_EN_v1.0.zip` (SHA-1 `7c3c832c74a67fa66b85ea8d2323d07f14caafb2`; patch SHA-1
+    `tools/release.py --version 1.0 --force` passed every gate (build, 74 tests, smoke, `tools/check_jp.py`, `qa_gate` on
+    `work/qa/manifest.tsv` (1,327 sheets, consolidated from the retired `dlg`/`tour`/`tables` manifests) and
+    `work/qa/story/manifest.tsv` (25 chapters) with 0 scenes to re-tour in `scope`, `cover.py`, `textboxes.py`, `docs/polish.md`,
+    `README.md`, `debug_off`, xdelta3 patch + clean re-apply + `patchaudit.py` with 1.8 MB carried / 1.3 MB patch and 0 original
+    data) and wrote `release/TacticsLayer_EN_v1.0.zip` (SHA-1 `5f6f9071c1f03a2457fb1a1f3f10475fac421871`; patch SHA-1
     `19d6436b51f724ed1f4aa35343598f23e502676d`; patched ROM CRC32 `12812273`, SHA-1 `436d50d7ad201f630ecca2f7a81f2c9b1997622d`).
     `README.md` updated with base ROM hashes and final status; 4 verified screenshots added to `docs/screenshots/`.
 - **Next:** all 9 phases are complete. Ready for the user to playtest and publish `release/TacticsLayer_EN_v1.0.zip` if desired.

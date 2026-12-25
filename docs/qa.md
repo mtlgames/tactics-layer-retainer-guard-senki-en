@@ -10,7 +10,7 @@
 | `tools/debug/swap.py` | messages of rare moments: dialogs, shopkeepers, goals, save and Wi-Fi messages, episode titles | 30 min |
 | `tools/tour.py` | every scene of `scenes.tsv` and `tour.txt`, the English frame over the original's | 1 h |
 | `tools/tour.py --log` | the same scenes on the slow core, with a log of every string drawn, for `tools/cover.py` | 1-2 h |
-| `tools/qa.py --init`, then the skill's `qa_gate.py todo` and `vqa.py` with `docs/visual-qa-brief.md` | a reviewer's verdict on each sheet | |
+| `tools/qa.py --init`, then the skill's `qa_gate.py todo work/qa/manifest.tsv work/qa/verdicts` and `vqa.py` with `docs/visual-qa-brief.md` | a reviewer's verdict on each sheet (`work/qa/manifest.tsv` + `work/qa/verdicts/`) | |
 
 - Start the long ones detached: the machine's ten emulator slots are shared with other projects.
 - Each tool skips what is still valid. Dialogue depends on its own lines, the fonts, the plates' names and our code, not on the

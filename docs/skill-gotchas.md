@@ -78,3 +78,4 @@ Facts worth moving into the translate-retro-game skill. Each line names the refe
 - `pipeline.md` Extract: names that look like developers' labels in map files can be drawn after all, by a goal text's `%s`.
 - `platform-nds.md`: fit the rows and columns a scaled sprite drops to a real shot, pixel by pixel; a formula was off by one (20, not 19).
 - `pipeline.md` Release: put `--force` in `docs/status.json`'s phase 9 check (`tools/release.py --version X.Y --force`) so a harness re-running the check after a passing release does not fail on existing files in `release/`.
+- `emulator-qa.md` Visual QA: keep all visual-QA sheets under one top-level `work/qa/manifest.tsv` + `work/qa/verdicts/` (not split subdirs like `work/qa/{dlg,tour,tables}/manifest.tsv`), or `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` fails with `manifest empty`.
