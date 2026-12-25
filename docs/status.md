@@ -60,7 +60,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     data) and wrote `release/TacticsLayer_EN_v1.0.zip` (SHA-1 `5f6f9071c1f03a2457fb1a1f3f10475fac421871`; patch SHA-1
     `19d6436b51f724ed1f4aa35343598f23e502676d`; patched ROM CRC32 `12812273`, SHA-1 `436d50d7ad201f630ecca2f7a81f2c9b1997622d`).
     `README.md` updated with base ROM hashes and final status; 4 verified screenshots added to `docs/screenshots/`.
-- **Next:** all 9 phases are complete and v1.0 is out. Player reports come in as GitHub issues.
+- **Next:** all 9 phases are complete and v1.0 is out. Player reports come in as GitHub issues. `tools/clean.py` was run after
+  publishing: before new work, fetch the emulator and xdelta3 again (AGENTS.md, Fresh clone) and build. The tour, viewer and
+  cover shots are gone too, so a new release has to make them again.
 - **Human QA:** the user played the opening on 2026-12-25 and filed no reports. To start a session, run
   `python -X utf8 tools/textcov.py`, then the skill's `humanqa.py serve --orca --rom build/tactics-layer_en.nds` with
   `--play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/drawlog.lua --play-arg=--hook=tools/debug/msglog.lua
